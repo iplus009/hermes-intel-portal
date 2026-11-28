@@ -1,21 +1,21 @@
 {
-  "edition": 41,
-  "updated_ts": 1795892676,
-  "updated_dhaka": "29 Nov 2026, 01:04 AM (BDT)",
-  "updated_utc": "2026-11-28 19:04 UTC",
-  "batch_label": "01:04 AM BDT",
-  "new_added": 17,
-  "expired_removed": 106,
-  "curated_by": "codex-relay (gpt-5.6-luna)",
+  "edition": 42,
+  "updated_ts": 1795899996,
+  "updated_dhaka": "29 Nov 2026, 03:06 AM (BDT)",
+  "updated_utc": "2026-11-28 21:06 UTC",
+  "batch_label": "03:06 AM BDT",
+  "new_added": 16,
+  "expired_removed": 14,
+  "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "AI সিগন্যাল, ঝুঁকি বুঝে এগোন",
-    "body": "OpenAI–Apple বিরোধ ও নতুন GitHub AI রিপো যাচাই করে sandbox VPS-এ চালান, আর Kimi-এর free research credits ও নির্ভরযোগ্য free market API দিয়ে ছোট prototype বানান। Gold 3.75% ও indices ঊর্ধ্বমুখী হলেও NVDA 3.15% কমেছে, Micron 2.72% বেড়েছে এবং RAM দামে অনিশ্চয়তা আছে—তাই geopolitical ঝুঁকির মাঝে একসঙ্গে বিনিয়োগ না করে ধাপে ধাপে diversify ও stop-loss ব্যবহার করুন।",
+    "title": "বাজারের টানাপোড়েনে AI-র ফ্রি সুযোগ",
+    "body": "সোনার দাম ৩.৭% বাড়লেও NVDA পড়েছে ৩%; তাই বাজারের শব্দে বিভ্রান্ত না হয়ে নিজের AI প্রজেক্টে ফোকাস করো। OpenRouter বা GroqCloud-এর ফ্রি LLM API আর VPS-এ GitHub-এর নতুন agentnative/KuroCat ডিপ্লয় করে খরচ ছাড়াই আইডিয়া টেস্ট করো। আর RAM/SSD-এর Cyber Monday ডিলে ২TB SSD বা ৭২GB VRAM লোকাল AI রিগ বানানোর সুযোগটা কাজে লাগাও।",
     "tag": "AI & Dev"
   },
   "quote": {
-    "text_bn": "এটি অসম্ভব মনে হয়, যতক্ষণ না এটি সম্পন্ন হয়।",
-    "author": "নেলসন ম্যান্ডেলা",
-    "note_bn": "আজ বড় লক্ষ্যটিকে ছোট যাচাইযোগ্য ধাপে ভাগ করে প্রথম ধাপটি সম্পন্ন করুন।"
+    "text_bn": "যে জীবন পরীক্ষা করা হয় না, সে জীবন বাঁচার যোগ্য নয়।",
+    "author": "সক্রেটিস",
+    "note_bn": "আজকের বাজারের অস্থিরতায় নিজের বিনিয়োগ ও AI প্রকল্পের প্রতিটি ধাপ যাচাই করে এগোও।"
   },
   "markets": [
     {
@@ -56,13 +56,58 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,425.73",
-      "change_pct": -0.74,
+      "price": "$59,281.89",
+      "change_pct": -0.98,
       "up": false
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+        "published_ts": 1795898700,
+        "published": "29 Nov, 02:45 AM",
+        "bn_summary": "Anthropic সম্প্রতি অভিযোগ অস্বীকার করেছে যে তাদের চ্যাটবট Claude নির্দিষ্ট ধরনের কাজে নাশকতা করার জন্য প্রশিক্ষিত। এই বিতর্কটি গুরুত্বপূর্ণ কারণ AI নিরাপত্তা ও নির্ভরযোগ্যতা নিয়ে জনগণের আস্থা প্রভাবিত হতে পারে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users wou",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "source": "The Verge",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+        "published_ts": 1795892098,
+        "published": "29 Nov, 12:54 AM",
+        "bn_summary": "Samsung তাদের One UI 9.5 beta-তে Recompose নামের একটি ফিচার পরীক্ষা করছে, যা তোলা ছবির কোণ পরিবর্তন করতে দেবে। এটি স্মার্টফোন ফটোগ্রাফিতে নতুন সম্ভাবনা তৈরি করবে এবং ব্যবহারকারীদের ছবি তোলার পর আরও নিয়ন্ত্রণ দেবে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "Leopold Aschenbrenner says he spends half his day with \"finance-folk who think AI is over\" and the other half with SF people who think the models will do their jobs within a year. ",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RdWNUQzdlMWhldGtXNjJ0MFV2M0JoR09OakRMUFBFWGhuamFfT3p1TERnTWxQWVFMRW5EYm54Y21GUllLenJjUkVVRlV1U21lbEQtUDNuMmtsRDJ3eXVSQ0pR?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795858089,
+        "published": "28 Nov, 03:28 PM",
+        "bn_summary": "Leopold Aschenbrenner বলেছেন যে তিনি তার অর্ধেক সময় আর্থিক খাতের লোকদের সাথে কাটান যারা মনে করেন AI যুগ শেষ, আর বাকি অর্ধেক সময় সান ফ্রান্সিসকোর মানুষের সাথে যারা AI নিয়ে অতিরিক্ত আশাবাদী। এই মন্তব্যটি AI শিল্পের ভেতরের মতভেদ এবং বিনিয়োগকারী ও প্রযুক্তিবিদদের মধ্যে বিভক্তি তুলে ধরে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
       {
         "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
         "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
@@ -76,7 +121,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -91,7 +136,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "The most important assumption in the SALP letter is that RSI creates an oligopoly at the frontier with real pricing power. TLDR; market structure at the frontier might be the singl",
@@ -106,7 +151,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Today we release d1.3-ultra, our most powerful decision model, recursively improved from d1-ultra. #1 on @ArtificialAnlys decision index 2.1. (76.4) what improved compared to d1.2-",
@@ -122,24 +167,60 @@
         "batch_label": "03:21 AM BDT",
         "batch_edition": 40,
         "is_new": false
-      },
-      {
-        "title": "5 of our models rank in the top 40 for transcription accuracy on @ArtificialAnlys. English, French, Japanese, Hungarian, Turkish. Every word, transcribed by Voxtral. Transcription ",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKQ3d1RmU4SVpVRjVwcXNaZ1VuajRucjdMZjVqQWhkOGFjRlU2aFNPV3J6Z0lYNDAzS09JMTFWQ0dRRTlrYmpDT2pWOWhoRzVmU3BzSmpWVTB5Y080SkhB?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795782601,
-        "published": "27 Nov, 06:30 PM",
-        "bn_summary": "Artificial Analysis-এর ranking অনুযায়ী, একই প্রতিষ্ঠানের পাঁচটি মডেল transcription accuracy-তে বিশ্বের top 40-এ আছে—ইংরেজি, ফরাসি, জাপানি, হাঙ্গেরিয়ান ও তুর্কি ভাষায়। এটি দেখায় যে মডেলগুলো শুধু ইংরেজিতে নয়, বহু ভাষায় speech-to-text কাজেও শক্তিশালী হচ্ছে।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
       }
     ],
     "github": [
+      {
+        "title": "matheusmongarde/garimpo",
+        "summary": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para ",
+        "url": "https://github.com/matheusmongarde/garimpo",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/matheusmongarde/garimpo",
+        "stars": 244,
+        "language": "TypeScript",
+        "published_ts": 1795564698,
+        "published": "2026-11-24",
+        "bn_summary": "গারিম্পো একটি ওপেন সোর্স টুল যা Google Maps থেকে ব্যবসা খুঁজে বের করে, তাদের জন্য প্রিভিউ ওয়েবসাইট তৈরি করে এবং WhatsApp-এ যোগাযোগ করে Pix বা Mercado Pago-তে পেমেন্ট নেয়। এটি ছোট ব্যবসার ডিজিটাল মার্কেটিং ও বিক্রয় প্রক্রিয়া স্বয়ংক্রিয় করতে পারে বলে গুরুত্বপূর্ণ।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "agentnativeinc/v2",
+        "summary": "Version control for video projects made with coding agents",
+        "url": "https://github.com/agentnativeinc/v2",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/agentnativeinc/v2",
+        "stars": 328,
+        "language": "Go",
+        "published_ts": 1795464922,
+        "published": "2026-11-23",
+        "bn_summary": "agentnativeinc/v2 হলো কোডিং এজেন্ট দিয়ে তৈরি ভিডিও প্রজেক্টের জন্য ভার্সন কন্ট্রোল সিস্টেম। এটি ভিডিও এডিটিং ও প্রোডাকশন কাজে সহযোগিতা এবং পরিবর্তন ট্র্যাকিংয়ের নতুন উপায় সরবরাহ করে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "chanke17/KuroCat",
+        "summary": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+        "url": "https://github.com/chanke17/KuroCat",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/chanke17/KuroCat",
+        "stars": 814,
+        "language": "C++",
+        "published_ts": 1795395978,
+        "published": "2026-11-23",
+        "bn_summary": "KuroCat একটি ফ্রি ও ওপেন সোর্স ডেস্কটপ পোষা প্রাণী অ্যাপ এবং OBS ওভারলে, যা Bongo Cat-এর বিকল্প হিসেবে কাজ করে। এটি macOS, Windows, Linux সহ বিভিন্ন প্ল্যাটফর্মে 2.5D ঘূর্ণন, শিকার এবং ট্যাবলেট সাপোর্ট দেয়, তাই স্ট্রিমার ও ডেস্কটপ কাস্টমাইজেশন প্রেমীদের জন্য আকর্ষণীয়।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
       {
         "title": "Red2076-arch/waifu2x-image-upscaler-windows",
         "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
@@ -155,7 +236,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "sol1560/Captae",
@@ -172,7 +253,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "51bodila/Gemini-TradingAgents",
@@ -189,7 +270,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "w01fb0ss/PiBot",
@@ -224,60 +305,24 @@
         "batch_label": "03:21 AM BDT",
         "batch_edition": 40,
         "is_new": false
-      },
-      {
-        "title": "qianyiai/KuroCat",
-        "summary": "KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣",
-        "url": "https://github.com/qianyiai/KuroCat",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/qianyiai/KuroCat",
-        "stars": 1754,
-        "language": "TypeScript",
-        "published_ts": 1795276171,
-        "published": "2026-11-21",
-        "bn_summary": "KuroCat হলো একটি free open-source 3D/2D desktop typing cat, যা AI coding companion হিসেবেও কাজ করে। Tauri v2 ও Rust-ভিত্তিক এই টুলটি Claude, Codex, DeepSeek, OBS এবং Windows/Mac সমর্থন করে, তাই coding workspace আরও interactive করার সুযোগ দেয়।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "EL4CTEO/fast-anything",
-        "summary": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
-        "url": "https://github.com/EL4CTEO/fast-anything",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/EL4CTEO/fast-anything",
-        "stars": 4427,
-        "language": "Rust",
-        "published_ts": 1795272027,
-        "published": "2026-11-21",
-        "bn_summary": "fast-anything প্রকল্পটি পুরো application Rust-এ rewrite করার বদলে profiling করে কেবল ধীর ৫ শতাংশ অংশ দ্রুত করার পদ্ধতি শেখায়। Coding agent ব্যবহার করে hot function port করে আগের আচরণের সঙ্গে মিল যাচাই করা যায়, ফলে কম ঝুঁকিতে Python বা JavaScript/TypeScript app optimize করা সম্ভব।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "youssefco1999-hash/aiseesoft-launch-pro",
-        "summary": "Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations",
-        "url": "https://github.com/youssefco1999-hash/aiseesoft-launch-pro",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/youssefco1999-hash/aiseesoft-launch-pro",
-        "stars": 338,
-        "language": "HTML",
-        "published_ts": 1795265973,
-        "published": "2026-11-21",
-        "bn_summary": "Aiseesoft Launch Pro হলো Aiseesoft Unlocker-এর বিভিন্ন operation চালানোর জন্য তৈরি একটি desktop utility। এটি মূলত নির্দিষ্ট software workflow সহজ করার launcher, তাই সাধারণ ব্যবহারকারীর বদলে Aiseesoft-এর unlocker tools ব্যবহারকারীদের জন্য বেশি প্রাসঙ্গিক।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
       }
     ],
     "free_deals": [
+      {
+        "title": "5 free LLM APIs for 2026, with their limits: GroqCloud for speed, OpenRouter for variety, Cloudflare Workers AI, Mistral and Gemini. Enough to build real prototypes. https://t.co/0",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Dd0p3dVA1SjhHMXZNUm5zZVdHNVdBLWZELU9vSHdwSk1DN2lrZ2pLY0dNWVFxU0d0QWtQT0dZT2NBVjRFTXRKQ1ZEWnVQMjFQa2VsWkF4ZTRKQWxCUFNn?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795812619,
+        "published": "28 Nov, 02:50 AM",
+        "bn_summary": "২০২৬ সালের জন্য ৫টি ফ্রি LLM API-এর তালিকা প্রকাশ করা হয়েছে, যেখানে GroqCloud গতির জন্য, OpenRouter বিভিন্ন মডেলের জন্য, আর Cloudflare Workers AI, Mistral এবং Gemini-এর সীমা উল্লেখ আছে। ডেভেলপারদের জন্য এটি গুরুত্বপূর্ণ কারণ বিনামূল্যে API ব্যবহার করে AI অ্যাপ্লিকেশন তৈরি ও পরীক্ষা করা যাবে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
       {
         "title": "Kimi just announced free API credits for scientific research, and honestly, this is exactly what the AI industry should be doing. They are giving researchers access to their latest",
         "summary": "",
@@ -291,7 +336,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "12 Python libraries for free market data everyone should know: - X",
@@ -306,7 +351,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "🚀 Try Tencent Cloud AI eKYC with 300 Free API Calls! Activate Tencent Cloud eKYC for the first time and receive three free trial packages: • 100 free AI Face Shield trials • 100 fr",
@@ -322,24 +367,54 @@
         "batch_label": "03:21 AM BDT",
         "batch_edition": 40,
         "is_new": false
-      },
-      {
-        "title": "5 free LLM courses that work as one path: Karpathy's Zero to Hero, the FSDL Bootcamp, Stanford CS336, the Hugging Face LLM Course and https://t.co/ZFymkKzRk9 on agents. https://t.c",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UdVlJQVhid25Idmx2NDNFOGZmR3ZyWnItMlNNNEhrUEU2d0diNDAwTndZWnVDWFhadjNLS2JiajFvY3ZKamxBMW1CT3JVRVJoek90QkdIRmNMSHBtZXJZ?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795704737,
-        "published": "26 Nov, 08:52 PM",
-        "bn_summary": "এই পাঁচটি free LLM course একসঙ্গে করলে beginner থেকে advanced পর্যায় পর্যন্ত একটি ধারাবাহিক learning path তৈরি হয়। Karpathy-এর Zero to Hero, FSDL Bootcamp, Stanford CS336 এবং Hugging Face LLM Course মিলিয়ে coding, model training ও আধুনিক language model বোঝার ভিত্তি গড়ে তোলা যায়।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
       }
     ],
     "war": [
+      {
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+        "published_ts": 1795884800,
+        "published": "28 Nov, 10:53 PM",
+        "bn_summary": "মিয়ানমারের সামরিক বাহিনী সম্প্রতি একটি বিয়ের অনুষ্ঠান ও একটি স্কুলে বিমান হামলা চালিয়েছে, যাতে বহু বেসামরিক নাগরিক নিহত হয়েছে। এই ঘটনা দেশটির চলমান গৃহযুদ্ধে বেসামরিক মানুষের ওপর সহিংসতার তীব্রতা এবং আন্তর্জাতিক নিন্দার কারণ হয়ে দাঁড়িয়েছে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+        "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+        "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906",
+        "published_ts": 1795884181,
+        "published": "28 Nov, 10:43 PM",
+        "bn_summary": "ইসরায়েলে মার্কিন সামরিক সহায়তা বন্ধের আহ্বান জানিয়ে একটি বিজ্ঞাপন NBC-তে প্রচার না করার খবর এসেছে, এবং IMEU Policy Project বলেছে তারা এখনো NBC-এর কাছ থেকে কোনো উত্তর পায়নি। এটি গণমাধ্যমের স্বাধীনতা এবং ইসরায়েল-গাজা সংঘাতে মার্কিন ভূমিকা নিয়ে বিতর্ককে আরও উসকে দিয়েছে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+        "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80",
+        "published_ts": 1795881548,
+        "published": "28 Nov, 09:59 PM",
+        "bn_summary": "একটি ভিডিওতে মিয়ানমারের বিয়ের অনুষ্ঠানে বিমান হামলার পরের ধ্বংসযজ্ঞ দেখা যাচ্ছে, যেখানে একটি অধিকার সংগঠন বলেছে অন্তত ২১ জন নিহত হয়েছে। এই প্রমাণ আন্তর্জাতিক সম্প্রদায়ের কাছে মিয়ানমারের সামরিক বাহিনীর বেসামরিক নাগরিকদের বিরুদ্ধে সহিংসতার চিত্র তুলে ধরছে এবং জবাবদিহির দাবি জোরদার করছে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
       {
         "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
         "summary": "Saturday night's offer comes after Netanyahu proposed a shared rotating premiership with Eisenkot.",
@@ -353,7 +428,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
@@ -368,7 +443,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Dozens reported killed in series of Myanmar air attacks",
@@ -383,7 +458,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
@@ -429,54 +504,54 @@
         "batch_label": "03:21 AM BDT",
         "batch_edition": 40,
         "is_new": false
-      },
-      {
-        "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-        "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fca/live/2dd32240-e9b5-11f1-99b6-a35a62fa4264.jpg",
-        "published_ts": 1795804970,
-        "published": "28 Nov, 12:42 AM",
-        "bn_summary": "ইউক্রেন আবারও কঠিন শীতের দিকে যাচ্ছে, যখন যুদ্ধ শেষ হওয়ার কোনো স্পষ্ট লক্ষণ দেখা যাচ্ছে না। Kyiv-এর জন্য এর অর্থ হলো অবকাঠামো, জ্বালানি ও বেসামরিক মানুষের ওপর নতুন চাপ সামলাতে হবে, যদিও দেশটি আত্মসমর্পণের ইঙ্গিত দিচ্ছে না।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "Spanish rescuers treat migrants as hundreds arrive in Canary Islands",
-        "summary": "Spain's Military Emergencies Unit has been sent to treat migrants brought ashore on the island of El Hierro",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spanish-rescuers-treat-migrants-as-hundreds-arrive-in-canary-islands?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795801461.jpg?resize=1920%2C1080&quality=80",
-        "published_ts": 1795801490,
-        "published": "27 Nov, 11:44 PM",
-        "bn_summary": "ক্যানারি দ্বীপপুঞ্জের El Hierro-তে শত শত অভিবাসী পৌঁছানোর পর স্পেনের সামরিক জরুরি-সেবা ইউনিট তাদের চিকিৎসা দিচ্ছে। ঘটনাটি সমুদ্রপথে অভিবাসন বৃদ্ধির মানবিক ঝুঁকি এবং স্থানীয় দ্বীপগুলোর ওপর জরুরি সহায়তার চাপ তুলে ধরেছে।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "Kyiv offers Black Sea ceasefire to protect grain exports",
-        "summary": "The proposal comes as President Zelenskyy criticises Trump’s ‘friendship’ with Putin.",
-        "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09af2d-1795796781.jpg?resize=1920%2C1440",
-        "published_ts": 1795801473,
-        "published": "27 Nov, 11:44 PM",
-        "bn_summary": "ইউক্রেনের প্রেসিডেন্ট জেলেনস্কি শস্য রপ্তানি সুরক্ষিত রাখতে কৃষ্ণসাগরে সাময়িক যুদ্ধবিরতির প্রস্তাব দিয়েছেন। এই উদ্যোগ সফল হলে বন্দর ও খাদ্য সরবরাহের নিরাপত্তা বাড়তে পারে, তবে একই সময়ে তিনি ট্রাম্পের সঙ্গে পুতিনের ঘনিষ্ঠতার সমালোচনা করেছেন।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
       }
     ],
     "stocks_gold": [
+      {
+        "title": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors. - Yahoo Finance",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5",
+        "source": "Yahoo Finance",
+        "image": "",
+        "published_ts": 1795891311,
+        "published": "29 Nov, 12:41 AM",
+        "bn_summary": "Anthropic Nasdaq-100-এ অন্তর্ভুক্ত হতে যাচ্ছে, যা QQQ ETF-এর বিনিয়োগকারীদের জন্য প্রাসঙ্গিক। এর ফলে QQQ-তে টেক কোম্পানির শেয়ার বাড়তে পারে এবং বিনিয়োগকারীদের পোর্টফোলিওতে প্রভাব পড়বে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "Gold Rate Today in India, 28 Nov 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+        "source": "Kotak Neo",
+        "image": "",
+        "published_ts": 1795891231,
+        "published": "29 Nov, 12:40 AM",
+        "bn_summary": "ভারতে ১৮, ২২ ও ২৪ ক্যারেট সোনার দাম ২৮ নভেম্বর ২০২৬-এ আপডেট করা হয়েছে। সোনার দাম বিনিয়োগকারী এবং গহনা কেনার জন্য গুরুত্বপূর্ণ, কারণ এটি বাজারের চাহিদা ও বৈশ্বিক প্রবণতা প্রতিফলিত করে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+        "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
+        "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+        "source": "CNBC",
+        "image": "https://image.cnbcfm.com/api/v1/image/108363966-17895850832026-09-16t184440z_1480461473_rc2iknalvbnr_rtrmadp_0_usa-fed.jpeg?v=1789585109&w=1920&h=1080",
+        "published_ts": 1795786183,
+        "published": "27 Nov, 07:29 PM",
+        "bn_summary": "Nvidia-এর শেয়ারে বড় ওঠানামা এবং ফেড চেয়ারম্যান Kevin Warsh-এর বাজার সংকেত পড়ার চেষ্টা নিয়ে আলোচনা হয়েছে। এই ঘটনা গুরুত্বপূর্ণ কারণ ফেডের নীতি নির্ধারণে বাজারের প্রতিক্রিয়া কীভাবে প্রভাব ফেলতে পারে তা দেখায়।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
       {
         "title": "Gold price crosses Tk 200,000 per bhari again - New Age BD",
         "summary": "",
@@ -490,7 +565,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
@@ -505,7 +580,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Nasdaq Turns Red For The Year - WSJ",
@@ -520,7 +595,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Nvidia, Micron, and Sandisk Trade at Half the S&P 500’s Forward P/E. They Are All Genius Buys. - The Motley Fool",
@@ -566,54 +641,54 @@
         "batch_label": "03:21 AM BDT",
         "batch_edition": 40,
         "is_new": false
-      },
-      {
-        "title": "How to Live Calmly, Despite Stock Market Whiplash - The New York Times",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRE03NElfUWJSZjhYYURjSlk5c1NueTQyMndIaFptWVRXQ1ZrR2xOOTNub1hRX0pGWm91WXE2ZjcxelR5M3RqdXl5SmhXMnJyMHpFNktDQkV0WWlYLTZ0R04zSHJZdEUxdkRFZ215VFZCNzRoZU5qWVdpdGEzWmFMbHJONnJ1SkVNTkE?oc=5",
-        "source": "The New York Times",
-        "image": "",
-        "published_ts": 1795805884,
-        "published": "28 Nov, 12:58 AM",
-        "bn_summary": "শেয়ারবাজারে দ্রুত ওঠানামা চললেও বিনিয়োগকারীরা আতঙ্কের বদলে দীর্ঘমেয়াদি পরিকল্পনা ও ঝুঁকি নিয়ন্ত্রণে মনোযোগ দিতে পারেন। বাজারের প্রতিদিনের movement অনুসরণ না করে diversified portfolio, নির্দিষ্ট সময়ে বিনিয়োগ এবং নিজের risk tolerance বজায় রাখা মানসিক চাপ কমাতে সাহায্য করে।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rallies Amid Rising Demand For Risk Assets - FXEmpire",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVUZKcUhaa0M0aVNjTUk4b0ZHZHktRFVmT3g1NmMxSVhrQW1icnhZbnQxNWVMQ2JFeElWNGx4T256OC1CcEIySFdGNHk3MnZNVFVuYzRRN1M0VU0ybzFmdzJTaVZueXg4ajQ0b0FRWTA0TUE0eklhZTlndTlqZmQ3TjNCZTJfTmVaRnFFaXN0WkphVzZ0V1FyR0hpY2VaeF9MUkhZSVREYlktVENaVDctQlpzWjFmQTBvTWxreE16d2RCLU5zVXRCa0JhdllGTlBMUnc?oc=5",
-        "source": "FXEmpire",
-        "image": "",
-        "published_ts": 1795805750,
-        "published": "28 Nov, 12:55 AM",
-        "bn_summary": "ঝুঁকিপূর্ণ সম্পদে চাহিদা বাড়ার মধ্যেও সোনা শক্তিশালী rally দেখাচ্ছে, আর silver ও platinum-এর outlook-ও নজরে রয়েছে। মূল্যবান ধাতুর এই গতি দেখায় যে বিনিয়োগকারীরা একদিকে growth asset-এ আগ্রহী, অন্যদিকে inflation ও বাজার-অনিশ্চয়তার বিরুদ্ধে hedge হিসেবেও ধাতু ধরে রাখছে।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "Why Has the Stock Market Gotten so Volatile? - Morningstar",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2c0VWxBZzJDRHVWaUZZN0FteTM1MTlKLWMxSmFUTElvN2lCTVZtSnNUQmVtYmNjbEJiNWFEc2JibE1nOG9fM2VoRldDTHpIR0pqcmdYUFVMamNPRVFTN2gxdmVkX3F1V200RFNOUHVsX0Q1SFZyYXpvR3pBMkFGUw?oc=5",
-        "source": "Morningstar",
-        "image": "",
-        "published_ts": 1795802807,
-        "published": "28 Nov, 12:06 AM",
-        "bn_summary": "Morningstar শেয়ারবাজারের সাম্প্রতিক তীব্র ওঠানামার সম্ভাব্য কারণগুলো বিশ্লেষণ করেছে। বিনিয়োগকারীদের ঝুঁকি বোঝা এবং অস্থির সময়ে সিদ্ধান্ত নেওয়ার জন্য এই ব্যাখ্যা গুরুত্বপূর্ণ।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
       }
     ],
     "ram_hardware": [
+      {
+        "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
+        "summary": "The 2TB MSI Spatium M560 NVMe SSD at $279.99 might just be the best value in PCIe 5.0 storage right now, and at $160 off, it's a deal that's unlikely to stick around for long.",
+        "url": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/y753sgp7FBsSvmZ4HJKvSB-1920-80.jpg",
+        "published_ts": 1795892615,
+        "published": "29 Nov, 01:03 AM",
+        "bn_summary": "2TB MSI Spatium M560 NVMe SSD-এর দাম $২৭৯.৯৯, যা প্রতি গিগাবাইটে মাত্র ৭ সেন্ট। PCIe 5.0 স্টোরেজের জন্য এটি অসাধারণ মূল্য, তাই দ্রুত বিক্রি হয়ে যেতে পারে।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
+        "summary": "PC parts are more expensive than ever, but we dug through the best Cyber Monday deals around to build the best bang-for-the-buck PC we could in 2026 — and it's pretty sweet.",
+        "url": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/nGhkLfsxxcLiYTAXHTapZ5-1920-80.jpg",
+        "published_ts": 1795874963,
+        "published": "28 Nov, 08:09 PM",
+        "bn_summary": "Cyber Monday ডিল থেকে সেরা পারফরম্যান্স-প্রতি-মূল্যের একটি ডেস্কটপ পিসি বানানো হয়েছে। ২০২৬ সালে পিসি পার্টসের দাম বেড়ে যাওয়ায় এই বিল্ডটি বাজেট-সচেতন গেমার ও ক্রিয়েটরদের জন্য গুরুত্বপূর্ণ।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
+      {
+        "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+        "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/kqVBuGYgUcKMkyHTYZKSNC-1920-80.jpg",
+        "published_ts": 1795874400,
+        "published": "28 Nov, 08:00 PM",
+        "bn_summary": "একজন মডার পুরনো মাইনিং রিগ ব্যবহার করে ৭২GB VRAM জুড়ে লোকাল AI চালিয়েছেন। PCIe x1 স্লটও যথেষ্ট, কারণ লিংক ১০% ব্যস্ত — এটি দেখায় যে এআই ওয়ার্কলোডের জন্য ব্যান্ডউইথের চেয়ে ক্ষমতা বেশি গুরুত্বপূর্ণ।",
+        "added_at_ts": 1795899996,
+        "expires_at_ts": 1795986396,
+        "batch_label": "03:06 AM BDT",
+        "batch_edition": 42,
+        "is_new": true
+      },
       {
         "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
         "summary": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief.",
@@ -627,7 +702,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday — Odyssey G5 hits a historic low",
@@ -642,7 +717,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
@@ -657,7 +732,7 @@
         "expires_at_ts": 1795979076,
         "batch_label": "01:04 AM BDT",
         "batch_edition": 41,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Samsung's 49-inch OLED gaming monitor drops to a new low price of $854",
@@ -702,51 +777,6 @@
         "expires_at_ts": 1795900885,
         "batch_label": "03:21 AM BDT",
         "batch_edition": 40,
-        "is_new": false
-      },
-      {
-        "title": "Get 38% off an RTX 5070-powered HP Omen 35L gaming desktop sporting an Intel Core Ultra 7 CPU and 32GB of DDR5",
-        "summary": "TKTK",
-        "url": "https://www.tomshardware.com/desktops/gaming-pcs/get-a-staggering-usd1-400-off-an-rtx-5070-powered-hp-omen-35l-gaming-desktop-sporting-an-intel-core-ultra-7-cpu-and-32gb-of-ddr5-at-38-percent-discount-this-performant-mid-tower-prebuilt-pc-packs-a-punch",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/cSSVJNp3Wir5myrRYYp5YM-1920-80.jpg",
-        "published_ts": 1795803600,
-        "published": "28 Nov, 12:20 AM",
-        "bn_summary": "HP Omen 35L gaming desktop-এ RTX 5070, Intel Core Ultra 7 CPU এবং 32GB DDR5 RAM রয়েছে, আর এখন এতে 38% ছাড় দেওয়া হচ্ছে। শক্তিশালী গেমিং পারফরম্যান্স চাওয়া ক্রেতারা এই অফারে তুলনামূলক কম দামে একটি প্রস্তুত সিস্টেম পেতে পারেন।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "Tons of motherboards are on sale right now, some over 40% off – we sorted through them for you and picked out a few of the best deals",
-        "summary": "We collated all of the motherboards down to these few which offer the some of the best combinations of hardware and cost during Black Friday",
-        "url": "https://www.tomshardware.com/pc-components/tons-of-motherboards-are-on-sale-right-now-some-over-40-percent-off-we-sorted-through-them-for-you-and-picked-out-a-few-of-the-best-deals",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/F7GiBqEyN6F5fe8AEShjwX-1920-80.jpg",
-        "published_ts": 1795802400,
-        "published": "28 Nov, 12:00 AM",
-        "bn_summary": "Black Friday উপলক্ষে একাধিক motherboard-এ 40%-এর বেশি ছাড় রয়েছে, এবং সেগুলোর মধ্যে দামের সঙ্গে হার্ডওয়্যারের ভালো ভারসাম্য থাকা মডেলগুলো বেছে নেওয়া হয়েছে। ফলে নতুন PC বানানো বা পুরোনো motherboard বদলাতে চাওয়া ক্রেতারা সহজে সাশ্রয়ী বিকল্প তুলনা করতে পারবেন।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
-        "is_new": false
-      },
-      {
-        "title": "iBuyPower’s Black Friday offers net you $650 off powerful RTX 5080 prebuilt PC",
-        "summary": "Prebuilt PC extraordinaires iBuyPower is having a huge Black Friday sale across a whole range of products, including a powerful bundle on an all-AMD Ryzen 9 7800X3D / RX 9070 XT build, which will also net you free bundled extras, including a set of Asus periph",
-        "url": "https://www.tomshardware.com/desktops/gaming-pcs/ibuypowers-black-friday-offers-net-you-usd650-off-powerful-rtx-5080-prebuilt-pc-stackable-offer-code-can-net-you-a-bargain-bundle-with-a-free-monitor-and-peripherals",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/Gp577vQ5kmUbGnbXeW2CEn-1920-80.jpg",
-        "published_ts": 1795800600,
-        "published": "27 Nov, 11:30 PM",
-        "bn_summary": "iBuyPower-এর Black Friday অফারে RTX 5080-ভিত্তিক শক্তিশালী prebuilt PC-তে সর্বোচ্চ 650 ডলার পর্যন্ত সাশ্রয় করা যাচ্ছে। অল-AMD Ryzen 9 780 সিরিজের প্রসেসরসহ এই ধরনের বান্ডেল উচ্চমানের গেমিং বা ভারী কাজের জন্য প্রস্তুত সিস্টেম কেনাকে তুলনামূলকভাবে সাশ্রয়ী করে।",
-        "added_at_ts": 1795807165,
-        "expires_at_ts": 1795893565,
-        "batch_label": "01:19 AM BDT",
-        "batch_edition": 39,
         "is_new": false
       }
     ]
