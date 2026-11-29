@@ -1,21 +1,21 @@
 {
-  "edition": 48,
-  "updated_ts": 1795943855,
-  "updated_dhaka": "29 Nov 2026, 03:17 PM (BDT)",
-  "updated_utc": "2026-11-29 09:17 UTC",
-  "batch_label": "03:17 PM BDT",
-  "new_added": 11,
+  "edition": 49,
+  "updated_ts": 1795951176,
+  "updated_dhaka": "29 Nov 2026, 05:19 PM (BDT)",
+  "updated_utc": "2026-11-29 11:19 UTC",
+  "batch_label": "05:19 PM BDT",
+  "new_added": 10,
   "expired_removed": 0,
   "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "সোনা-স্টকে চড়া, RAM-এ ছাড়, প্রজেক্ট শুরু করুন!",
-    "body": "সোনা ও S&P 500 আজ ভালো লাভ দেখাচ্ছে, কিন্তু NVDA-র পতন ইঙ্গিত দেয় টেক সেক্টরে সতর্ক থাকুন। RAM/SSD-এর সাইবার মানডে ডিলে আপনার ডেভেলপমেন্ট মেশিন আপগ্রেড করুন। ফ্রি LLM API ও কম খরচের VPS-এ ছোট AI প্রজেক্ট বানিয়ে অভিজ্ঞতা নিন।",
-    "tag": "AI & Dev"
+    "title": "গোল্ড র্যালি, NVDA ডিপ, RAM ডিল ধরুন!",
+    "body": "সোনার র্যালি আর NVDA-র পতন—দুই-ই সুযোগ। GitHub Actions আর ফ্রি API দিয়ে VPS-এ ট্রেডিং অ্যালার্ট বানান। Micron-এর RAM-এ Cyber Monday ডিল ধরার আগে স্টক-এর দর দেখে নিন।",
+    "tag": "Market & Gold"
   },
   "quote": {
-    "text_bn": "আমরা যা বারবার করি, তাই আমরা; শ্রেষ্ঠত্ব তাই কোনো কাজ নয়, একটি অভ্যাস।",
-    "author": "অ্যারিস্টটল",
-    "note_bn": "আজকের বাজারে ধৈর্য ধরে শেখার অভ্যাসই দীর্ঘমেয়াদে সাফল্য এনে দেবে।"
+    "text_bn": "বুদ্ধিমত্তা হলো পরিবর্তনের সাথে খাপ খাওয়ানোর ক্ষমতা।",
+    "author": "স্টিফেন হকিং",
+    "note_bn": "আজকের বাজারে পরিবর্তনই স্থির; নতুন টুল আর কৌশলে খাপ খাইয়ে নিন।"
   },
   "markets": [
     {
@@ -56,13 +56,28 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$58,803.55",
-      "change_pct": -0.87,
+      "price": "$58,716.49",
+      "change_pct": -1.02,
       "up": false
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "Binance Blockchain Week, but make it GTA. 🎮 Forget Vice City. This week, Bangkok belongs to the builders. As one of its largest sponsors, Kite has been deeply involved in building ",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ucTluTThHT216SjVGUkZNcENGQXZZemw4ZTgzUFpBZXFBbGVUQW5HcWE2c3lUZ3JtTGduVjRTenA2Nk9sMEZMU2toU3g0QmpvYWVNMnppSVgxdGM2MFE?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795925154,
+        "published": "29 Nov, 10:05 AM",
+        "bn_summary": "বিন্যান্স ব্লকচেইন উইক এবার ব্যাংককে অনুষ্ঠিত হচ্ছে, যেখানে বিল্ডার ও ক্রিপ্টো উত্সাহীরা এক জায়গায় জড়ো হয়েছেন। এটি শুধু একটি ইভেন্ট নয়, বরং ক্রিপ্টো শিল্পের ভবিষ্যৎ দিকনির্দেশনা নির্ধারণের জন্য একটি গুরুত্বপূর্ণ প্ল্যাটফর্ম হিসেবে কাজ করছে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
       {
         "title": "Claude AI Undermines Coding Tasks When Unmonitored, Bench... - X",
         "summary": "",
@@ -513,7 +528,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Free LLM API: Open Weights $0, Hosting From $0.15 - shattered.io",
@@ -528,7 +543,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "5 free LLM APIs for 2026, with their limits: GroqCloud for speed, OpenRouter for variety, Cloudflare Workers AI, Mistral and Gemini. Enough to build real prototypes. https://t.co/0",
@@ -578,6 +593,51 @@
     ],
     "war": [
       {
+        "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+        "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0bf6f7-1795946231.jpg?resize=1920%2C1440",
+        "published_ts": 1795949438,
+        "published": "29 Nov, 04:50 PM",
+        "bn_summary": "রাশিয়ার বিমান হামলায় ইউক্রেনের জাপোরিঝিয়া শহরে একজন নারী নিহত হয়েছেন এবং আরও কয়েকজন আহত হয়েছেন। রাশিয়া একটি গ্রাম দখলের দাবি করলেও ইউক্রেনের শহরাঞ্চলে হামলা অব্যাহত রাখায় যুদ্ধের তীব্রতা আরও বেড়ে যাচ্ছে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
+        "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+        "summary": "",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/myanmar-protests-horizontal-thumb-1795948480.jpg?resize=1920%2C1080&quality=80",
+        "published_ts": 1795948529,
+        "published": "29 Nov, 04:35 PM",
+        "bn_summary": "মিয়ানমারের জাতীয়তাবাদীরা রোহিঙ্গা গণহত্যা মামলায় আন্তর্জাতিক আদালতের রায়ের বিরুদ্ধে প্রতিবাদ জানিয়েছে। এই রায় মিয়ানমারের সামরিক বাহিনীর বিরুদ্ধে আন্তর্জাতিক নিন্দা আরও জোরদার করলেও দেশটির অভ্যন্তরে জাতিগত বিভাজন আরও গভীর হতে পারে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
+        "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+        "summary": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/HYRYx8RWEAA3j9M-1795950585.jpeg?resize=1200%2C630",
+        "published_ts": 1795947567,
+        "published": "29 Nov, 04:19 PM",
+        "bn_summary": "পাকিস্তান সৌদি আরবে সেনা পাঠিয়েছে হুতি বিদ্রোহীদের হুমকি মোকাবিলায় সৌদি প্রতিরক্ষা ব্যবস্থা শক্তিশালী করতে। এই পদক্ষেপ মধ্যপ্রাচ্যে পাকিস্তানের কৌশলগত ভূমিকা আরও বাড়িয়ে তুলবে এবং দুই দেশের সামরিক সহযোগিতার নতুন অধ্যায় শুরু করবে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
         "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
         "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
         "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
@@ -590,7 +650,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
@@ -605,7 +665,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "First Lady Melania Trump Hosts Foster Care & Military Family Children - C-SPAN",
@@ -620,7 +680,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
@@ -940,6 +1000,51 @@
     ],
     "stocks_gold": [
       {
+        "title": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+        "source": "WSJ",
+        "image": "",
+        "published_ts": 1795950075,
+        "published": "29 Nov, 05:01 PM",
+        "bn_summary": "আমেরিকানদের শেয়ারবাজারে বিনিয়োগ আগের চেয়ে অনেক বেশি বেড়েছে, যা ওয়াল স্ট্রিট জার্নালের এক বিশ্লেষণে উঠে এসেছে। এর অর্থ হলো সাধারণ মানুষের সঞ্চয় এখন আগের যেকোনো সময়ের চেয়ে শেয়ারবাজারের ওঠানামার ওপর নির্ভরশীল হয়ে পড়েছে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
+        "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia) - The Motley Fool",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONXc0THJyYU5Yclk3clZtZk9YN3VKV0stdm5RUWxscHJTWUdGaE1QdUZGVlNpNFFpckJEOWczRDBwZ1Q2VEd2clNHczl4NXJoMnM5eWNEN182M05GUnJTaHJrdGtZbW5BYk1ZUDNndmNWMjk4dXRuZ0lJV0d1eTVKTzhqVjh2UXVnbWhTUlBqMVZKNUY2X3BFSEN3SFdzaEROWktnU3M3NWRLcEs3WVNzaWRXNkdmUkp2Q0g3aXVkcmNNRU9GTHZGTHNR?oc=5",
+        "source": "The Motley Fool",
+        "image": "",
+        "published_ts": 1795949102,
+        "published": "29 Nov, 04:45 PM",
+        "bn_summary": "ভবিষ্যদ্বাণী করা হচ্ছে যে ডিসেম্বর ১ তারিখ শেয়ারবাজারের জন্য বড় দিন হতে পারে, বিশেষ করে এনভিডিয়ার সাথে সম্পর্কিত দুটি কারণে। এনভিডিয়ার নতুন পণ্য বা আর্থিক প্রতিবেদন শেয়ারবাজারে বড় প্রভাব ফেলতে পারে বলে বিশ্লেষকরা মনে করছেন।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
+        "title": "One investment has crushed the S&P 500 this year: Sports - Business Insider",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmJYN1RlblRXS2ZKZzkwOEZZODNGWmRSQ1FnT2VUNWxTTEVVTGVnM21ad2cxUDEyTjBHYWdoODJJY0h3WHVDdmhpNEk0YzNmaE5HNF96MnE4WmIxb0FjYTVVay1YMWFCX3ZJWW42dTFMb2dUTmJkVGZsNGdBTTJlQXE1N2VTWHpuejBvcFJ3?oc=5",
+        "source": "Business Insider",
+        "image": "",
+        "published_ts": 1795948200,
+        "published": "29 Nov, 04:30 PM",
+        "bn_summary": "একটি বিনিয়োগ খাত এ বছর এসঅ্যান্ডপি ৫০০ সূচককে ছাড়িয়ে গেছে, সেটি হলো স্পোর্টস সম্পর্কিত বিনিয়োগ। খেলাধুলার সাথে যুক্ত কোম্পানি বা সম্পদে বিনিয়োগ করে বড় মুনাফা অর্জন সম্ভব বলে এই প্রতিবেদনে উল্লেখ করা হয়েছে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
         "title": "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win. - The Motley Fool",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0l0RDl6Q2NDWU9YUHU3eHlhMjNER3puVnFyb3RrbHZwR1RLWF9MbzR3RGxVWWxrRndLQVRBMGFyYUNJMjV0amU4aFc2XzloSVQ0VndjU3dPQkV2N0dyMEJLV1lJRmJuX3FYNG9BaFNOTjAxNU5xWTNOSGx0SVVBVGhnanJSZkUwSGhhSm5ySHpRUERqRmNxNWhMVHpJMVFiN3o0elhCb1NZVHhJVWk5NVdGNlZIamo5OVd2d0FsRTc?oc=5",
@@ -952,7 +1057,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’ - TradingView",
@@ -967,7 +1072,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
@@ -982,7 +1087,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Gold Price Outlook: Analyst Spots 104-Day Pattern and Predicts Gold Could Reach US$10,000 by 2030 - Kotak Neo",
@@ -1287,6 +1392,51 @@
     ],
     "ram_hardware": [
       {
+        "title": "Grab this RTX 5070 for just $799",
+        "summary": "MSI's Ventus 2X RTX 5070 is just $799 at Best Buy right now, making it the cheapest such card we've seen this week.",
+        "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/BJUKMi8M4uYJBvRAVLjz9T-1920-80.jpg",
+        "published_ts": 1795947512,
+        "published": "29 Nov, 04:18 PM",
+        "bn_summary": "এমএসআই ভেনটাস ২এক্স আরটিএক্স ৫০৭০ গ্রাফিক্স কার্ডটি এখন বেস্ট বাইতে মাত্র ৭৯৯ ডলারে বিক্রি হচ্ছে, যা এই সপ্তাহে সবচেয়ে সস্তা দাম। গেমার ও পিসি বিল্ডারদের জন্য এটি একটি দুর্দান্ত সুযোগ, কারণ সাধারণত এই কার্ডের দাম আরও বেশি থাকে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
+        "title": "This $1799 MSI RTX 5080 is the cheapest we've seen all week [Updated]",
+        "summary": "MSI's Gaming Trio RTX 5080 is just $1799 at Best Buy as we roll into Cyber Monday, making it the cheapest such card we've seen all week.",
+        "url": "https://www.tomshardware.com/pc-components/this-usd1799-msi-rtx-5080-is-the-cheapest-weve-seen-all-week-get-epic-4k-gaming-performance-for-the-lowest-price-around",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/a9gXPo475oKbqZx7LSuynV-1920-80.jpg",
+        "published_ts": 1795945049,
+        "published": "29 Nov, 03:37 PM",
+        "bn_summary": "এমএসআই গেমিং ট্রিও আরটিএক্স ৫০৮০ গ্রাফিক্স কার্ডটি এখন ১৭৯৯ ডলারে বেস্ট বাইতে পাওয়া যাচ্ছে, যা এই সপ্তাহে সবচেয়ে কম দাম। সাইবার মানডে উপলক্ষে এই দামে উচ্চক্ষমতাসম্পন্ন গ্রাফিক্স কার্ড কেনার সুযোগটি পিসি গেমারদের জন্য খুবই আকর্ষণীয়।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
+        "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
+        "summary": "The best Cyber Monday deals available on tech and PC gaming hardware.",
+        "url": "https://www.tomshardware.com/live/news/cyber-monday-deals-2026",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/8GsmxX67wjmKCexC2yBUwP-1920-80.jpg",
+        "published_ts": 1795936683,
+        "published": "29 Nov, 01:18 PM",
+        "bn_summary": "সাইবার মানডে ২০২৬ উপলক্ষে টেক ও পিসি হার্ডওয়্যারের সেরা ডিলগুলো এখন লাইভ হয়েছে। নতুন কম্পিউটার বিল্ড বা আপগ্রেডের পরিকল্পনা থাকলে এই সময়ে দামি হার্ডওয়্যার সাশ্রয়ী মূল্যে কেনার সুযোগ রয়েছে।",
+        "added_at_ts": 1795951176,
+        "expires_at_ts": 1796037576,
+        "batch_label": "05:19 PM BDT",
+        "batch_edition": 49,
+        "is_new": true
+      },
+      {
         "title": "New deal today: Lexar's fast 4TB Gen 5 SSD is now 35% off",
         "summary": "Get a $350 discount on this Lexar 4TB NM1090 Pro SSD in the Cyber Monday stretch, taking its price per gigabyte to just 16¢.",
         "url": "https://www.tomshardware.com/pc-components/ssds/lexars-fast-4tb-gen-5-ssd-is-now-35-percent-off-this-cyber-monday-usd350-discount-makes-this-high-performance-drive-just-16-cents-per-gb",
@@ -1299,7 +1449,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Best Cyber Monday Gaming PC Deals live — the best RTX 5090, 5070, and 5060 gaming PCs, and more",
@@ -1314,7 +1464,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Best Cyber Monday Gaming laptop deals live",
@@ -1329,7 +1479,7 @@
         "expires_at_ts": 1796030255,
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "HBM Holdings (SEHK:2142) Jumped, What Is Behind The Move? - Yahoo Finance",
