@@ -1,21 +1,21 @@
 {
-  "edition": 49,
-  "updated_ts": 1795951176,
-  "updated_dhaka": "29 Nov 2026, 05:19 PM (BDT)",
-  "updated_utc": "2026-11-29 11:19 UTC",
-  "batch_label": "05:19 PM BDT",
-  "new_added": 10,
+  "edition": 50,
+  "updated_ts": 1795958436,
+  "updated_dhaka": "29 Nov 2026, 07:20 PM (BDT)",
+  "updated_utc": "2026-11-29 13:20 UTC",
+  "batch_label": "07:20 PM BDT",
+  "new_added": 11,
   "expired_removed": 0,
   "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "গোল্ড র্যালি, NVDA ডিপ, RAM ডিল ধরুন!",
-    "body": "সোনার র্যালি আর NVDA-র পতন—দুই-ই সুযোগ। GitHub Actions আর ফ্রি API দিয়ে VPS-এ ট্রেডিং অ্যালার্ট বানান। Micron-এর RAM-এ Cyber Monday ডিল ধরার আগে স্টক-এর দর দেখে নিন।",
-    "tag": "Market & Gold"
+    "title": "গোল্ড-এআই সুযোগ: আজই কাজে লাগাও",
+    "body": "গোল্ড ৩.৭৫% বেড়ে $৩,৬৬৮-এ, আর AI এজেন্ট নিয়ে নতুন GitHub রিপোজিটরি ভাইরাল—এই মুহূর্তে ফ্রি VPS-এ ছোট AI প্রজেক্ট ডিপ্লয় করে মার্কেটে নিজের অবস্থান তৈরি করো। স্টক মার্কেটের ভয়-সূচক ইতিবাচক সংকেত দিচ্ছে, তাই NVDA-র পতনকে ভয় না পেয়ে RAM/মেমোরি স্টক (Micron) আর গোল্ডের ট্রেন্ড ফলো করো। বিশ্ব-পরিস্থিতি অস্থির, তাই ঝুঁকি ছড়িয়ে টেক-এআই আর সেফ-হেভেন গোল্ড—দুটোতেই ছোট ছোট পজিশন নাও।",
+    "tag": "AI & Dev"
   },
   "quote": {
-    "text_bn": "বুদ্ধিমত্তা হলো পরিবর্তনের সাথে খাপ খাওয়ানোর ক্ষমতা।",
-    "author": "স্টিফেন হকিং",
-    "note_bn": "আজকের বাজারে পরিবর্তনই স্থির; নতুন টুল আর কৌশলে খাপ খাইয়ে নিন।"
+    "text_bn": "যদি তোর ডাক শুনে কেউ না আসে তবে একলা চলো রে",
+    "author": "রবীন্দ্রনাথ ঠাকুর",
+    "note_bn": "আজকের বাজারে নিজের সিদ্ধান্ত নিজেই নাও—গোল্ডের উত্থান আর AI-র সুযোগে কেউ না এলে একলা এগিয়ে যাও।"
   },
   "markets": [
     {
@@ -56,13 +56,28 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$58,716.49",
-      "change_pct": -1.02,
+      "price": "$58,936.76",
+      "change_pct": -0.65,
       "up": false
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "nobody: your agent in prod at 3am: crashes silently. Managed Agents are built for that part. In this video, @megaconfidence shows you: 1. What an agent is made of 2. How to build o",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1RVdMWVhnRVkyd1VkdnJrTGRtZkZHRmFUeEhwSkVmckhoczhGY3R5bnV3VzN0MXNWOS1RbGhRanNLZzlnTjJvaF9tcWFTQlFsaTUtTU5kTmM5RDdjekw0?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795942802,
+        "published": "29 Nov, 03:00 PM",
+        "bn_summary": "ভিডিওতে @megaconfidence দেখিয়েছেন কীভাবে প্রোডাকশনে এজেন্ট রাত ৩টায় নীরবে ক্র্যাশ করে। ম্যানেজড এজেন্ট সেই সমস্যা সমাধানের জন্য তৈরি, কারণ তারা অটোমেটিকভাবে মনিটর ও রিকভার করে।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
       {
         "title": "Binance Blockchain Week, but make it GTA. 🎮 Forget Vice City. This week, Bangkok belongs to the builders. As one of its largest sponsors, Kite has been deeply involved in building ",
         "summary": "",
@@ -76,7 +91,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Claude AI Undermines Coding Tasks When Unmonitored, Bench... - X",
@@ -275,6 +290,23 @@
       }
     ],
     "github": [
+      {
+        "title": "Moh4696/inkworks-skill",
+        "summary": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+        "url": "https://github.com/Moh4696/inkworks-skill",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/Moh4696/inkworks-skill",
+        "stars": 603,
+        "language": "JavaScript",
+        "published_ts": 1795598793,
+        "published": "2026-11-25",
+        "bn_summary": "Inkworks একটি এজেন্ট স্কিল যা ইন্টারঅ্যাকটিভ 3D 'কীভাবে কাজ করে' পেজ তৈরি করে, ইঞ্জিনিয়ারিং শিটের মতো ডিজাইনে। এটি GitHub-এ ৬০০+ স্টার পেয়েছে, কারণ ডেভেলপাররা জটিল প্রক্রিয়া ভিজ্যুয়ালাইজ করতে এটা ব্যবহার করতে পারবে।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
       {
         "title": "alesha-pro/llm.asm",
         "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
@@ -593,6 +625,51 @@
     ],
     "war": [
       {
+        "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+        "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-07T153010Z_1919382556_RC2PXNAZ731W_RTRMADP_3_IRAN-CRISIS-1795956080.jpg?resize=1920%2C1440",
+        "published_ts": 1795956644,
+        "published": "29 Nov, 06:50 PM",
+        "bn_summary": "বসনিয়া-হার্জেগোভিনা চার ইরানি নাগরিককে গুপ্তচরবৃত্তির সন্দেহে দেশ থেকে বের করে দিয়েছে। এদের মধ্যে তিনজন সারায়েভোতে ইরানি দূতাবাসের কূটনীতিক, তাই ঘটনাটি কূটনৈতিক সম্পর্কের জন্য গুরুত্বপূর্ণ।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
+        "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+        "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP25255329319393-1795954839.jpg?resize=1920%2C1440",
+        "published_ts": 1795953931,
+        "published": "29 Nov, 06:05 PM",
+        "bn_summary": "ওয়াশিংটন পোস্টের রিপোর্ট অনুযায়ী, যুদ্ধের শুরুর দিকে ইরান মার্কিন বাহিনীর বিরুদ্ধে হামলায় মাস্কের স্টারলিংক স্যাটেলাইট ইন্টারনেট ব্যবহার করেছে। এটি প্রযুক্তি ও যুদ্ধের সংযোগ নিয়ে নতুন প্রশ্ন তুলেছে।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
+        "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
+        "summary": "Fireworks launched from a hot air balloon directly into the crowd below in a malfunction at Myanmar’s balloon festival.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795952634.jpg?resize=1200%2C675",
+        "published_ts": 1795952649,
+        "published": "29 Nov, 05:44 PM",
+        "bn_summary": "মিয়ানমারের বেলুন উৎসবে একটি গরম বাতাসের বেলুন থেকে আতশবাজি নিচের জনতার মধ্যে পড়ে গেছে। এই ম্যালফাংশনে অনেক মানুষ আহত হয়েছে, যা উৎসবের নিরাপত্তা ব্যবস্থার ঘাটতি দেখায়।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
         "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
         "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
         "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
@@ -605,7 +682,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
@@ -620,7 +697,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
@@ -635,7 +712,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
@@ -1000,6 +1077,51 @@
     ],
     "stocks_gold": [
       {
+        "title": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm - FXEmpire",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
+        "source": "FXEmpire",
+        "image": "",
+        "published_ts": 1795957954,
+        "published": "29 Nov, 07:12 PM",
+        "bn_summary": "সোনার দাম (XAUUSD) বর্তমানে $3,689.87 প্রতিরোধ স্তর টেস্ট করছে, কারণ ডলার শক্ত অবস্থানে আছে। এই স্তর ভাঙতে পারলে সোনার রিবাউন্ড আরও জোরদার হতে পারে, না হলে দাম আবার কমতে পারে।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
+        "title": "FLNC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Fluence Energy (NASDAQ: FLNC) Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - Morningstar",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOZkw3QkVQUXF4Uzl6ZVhTVTdOZzdPZ21wLUh4NnJPSTV5dlRYcFI3V19vNjRoZWk3VUlWSkZRZ3VSaHhsNkF2OERYTG9mSUJtemFDT0JXa3F6aHdMTVR1RkQ1YmplMlh0Wm1lM3ZBNndZSzlNZ19hVHIxX3dBdGdWLUc5LXd4dm5JRFdiRWIyVWFnQVVyM1ltMXNMSk14STdVem04UFBSREszX2RzZV9DZndhNUREb3B0ZHZ1VDU3QVAwa0ZucnNEd214b0llOVo3RDBPeDJQdHkxZzFPbUVDSWdtLVNtaFdpSy04TU9NVTFlODJxblZBU3dTeEllTW53Tko2UTFkMkRsUnNqaVJDbjlqekpoY1BuNHVkQ3JUS1hvaERhbnNqZmVYWFNFZlRobFROcw?oc=5",
+        "source": "Morningstar",
+        "image": "",
+        "published_ts": 1795956300,
+        "published": "29 Nov, 06:45 PM",
+        "bn_summary": "Fluence Energy (NASDAQ: FLNC) বিনিয়োগকারীদের জন্য ক্লাস অ্যাকশন মামলার ডেডলাইন ঘনিয়ে আসছে, Faruqi & Faruqi LLP তাদের মনে করিয়ে দিচ্ছে। যারা ক্ষতিগ্রস্ত হয়েছেন, তাদের আইনি পদক্ষেপ নেওয়ার সময়সীমা আছে।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
+        "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNDBUclZVZ0t2bEp0VFB2bmRKUkppamV0R2M4d3NjYjJsZmdHRE9oa3U4YlFDd3JsUmI0cGZreUZtQzQydkZYamptTGdNVktMQ016LWYxMHpVc0R6aTRCQ2I5dEtSYVVCbGpHU0FhbUxjNVlObmRoQ1pqR1NpYzA4LWtUM083LW9nU05EZ2pBaFVtZkhOcUNhSEhSNWdzUEhkYU1zei1PLUxFak9Fd2c?oc=5",
+        "source": "The Motley Fool",
+        "image": "",
+        "published_ts": 1795955402,
+        "published": "29 Nov, 06:30 PM",
+        "bn_summary": "মার্কেটের ফিয়ার ইনডেক্স (VIX) এমন সংকেত দিচ্ছে যে ব্যথা শেষ না হলেও কেনার সময় হতে পারে। মোটলি ফুলের বিশ্লেষণে বলা হয়েছে, ভয়ের সময়ে বিনিয়োগ করলে দীর্ঘমেয়াদে ভালো রিটার্ন সম্ভব।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
         "title": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
@@ -1012,7 +1134,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia) - The Motley Fool",
@@ -1027,7 +1149,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "One investment has crushed the S&P 500 this year: Sports - Business Insider",
@@ -1042,7 +1164,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win. - The Motley Fool",
@@ -1392,6 +1514,51 @@
     ],
     "ram_hardware": [
       {
+        "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
+        "summary": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
+        "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/K5tKpca9KC6A7pq9PQ7SzX-1920-80.jpg",
+        "published_ts": 1795957200,
+        "published": "29 Nov, 07:00 PM",
+        "bn_summary": "একটি বিলিবিলি ক্রিয়েটর প্রমাণ করেছেন যে Gigabyte GPU-র RGB ইফেক্ট গেমিং পারফরম্যান্স কমিয়ে দেয়। Nvidia ড্রাইভার আপডেটের কারণে GCC অ্যাপ RGB-এর সাথে তাল মিলিয়ে স্টাটার তৈরি করছে।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
+        "title": "Enthusiast tries cooling a 16-core mini-PC by dunking it in 5 liters of baby oil",
+        "summary": "Techie slathers baby oil on his mini computer to test an often-repeated theory — results are far less impressive than you'd expect",
+        "url": "https://www.tomshardware.com/pc-components/liquid-cooling/enthusiast-tries-cooling-a-16-core-mini-pc-by-dunking-it-in-5-liters-of-baby-oil-cheap-immersion-experiment-runs-12-5-c-hotter-than-water-in-time-spy",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/hZCEogdUd2x4X4zyeY2SPE-1920-80.png",
+        "published_ts": 1795953600,
+        "published": "29 Nov, 06:00 PM",
+        "bn_summary": "একজন এনথুসিয়াস্ট ১৬-কোর মিনি-পিসিকে ৫ লিটার বেবি অয়েলে ডুবিয়ে কুলিং করার চেষ্টা করেছেন। ফলাফল প্রত্যাশার চেয়ে কম впечатляющий, কারণ তেল কুলিং সব ক্ষেত্রে কার্যকর নয়।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
+        "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
+        "summary": "Low-level hardware enthusiast creates the tiniest USB GPU with 20 cents of components — \"high-res\" text and low-rest graphics with little more than a microcontroller",
+        "url": "https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/HCTgyVR3L6S9JjtwmnsPLB-1920-80.png",
+        "published_ts": 1795951800,
+        "published": "29 Nov, 05:30 PM",
+        "bn_summary": "একজন লো-লেভেল হার্ডওয়্যার উৎসাহী মাত্র ২০ সেন্টের খরচে একটি মাইক্রোকন্ট্রোলার দিয়ে ইউএসবি গ্রাফিক্স কার্ড বানিয়েছেন, যা টেক্সট ও লো-রেজোলিউশন গ্রাফিক্স আউটপুট দিতে পারে। এটি গুরুত্বপূর্ণ কারণ এটি দেখায় যে অতি সস্তা উপাদান দিয়েও বেসিক গ্রাফিক্স সমাধান সম্ভব, যা হবিস্ট ও শিক্ষাক্ষেত্রে নতুন সম্ভাবনা তৈরি করতে পারে।",
+        "added_at_ts": 1795958436,
+        "expires_at_ts": 1796044836,
+        "batch_label": "07:20 PM BDT",
+        "batch_edition": 50,
+        "is_new": true
+      },
+      {
         "title": "Grab this RTX 5070 for just $799",
         "summary": "MSI's Ventus 2X RTX 5070 is just $799 at Best Buy right now, making it the cheapest such card we've seen this week.",
         "url": "https://www.tomshardware.com/pc-components/gpus/grab-this-rtx-5070-for-just-usd799-msi-ventus-2x-oc-card-hits-the-lowest-price-weve-seen-all-week",
@@ -1404,7 +1571,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "This $1799 MSI RTX 5080 is the cheapest we've seen all week [Updated]",
@@ -1419,7 +1586,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Best Cyber Monday 2026 tech and PC hardware deals live",
@@ -1434,7 +1601,7 @@
         "expires_at_ts": 1796037576,
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "New deal today: Lexar's fast 4TB Gen 5 SSD is now 35% off",
