@@ -1,21 +1,21 @@
 {
-  "edition": 53,
-  "updated_ts": 1795980336,
-  "updated_dhaka": "30 Nov 2026, 01:25 AM (BDT)",
-  "updated_utc": "2026-11-29 19:25 UTC",
-  "batch_label": "01:25 AM BDT",
+  "edition": 54,
+  "updated_ts": 1795987656,
+  "updated_dhaka": "30 Nov 2026, 03:27 AM (BDT)",
+  "updated_utc": "2026-11-29 21:27 UTC",
+  "batch_label": "03:27 AM BDT",
   "new_added": 10,
-  "expired_removed": 17,
-  "curated_by": "codex-relay (gpt-5.6-luna)",
+  "expired_removed": 16,
+  "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "সিগন্যাল বুঝে স্মার্ট এগোন",
-    "body": "AI প্রজেক্টে GitHub-এর ওপেন-সোর্স মডেল ও ফ্রি API দিয়ে ছোট MVP বানিয়ে কম খরচের VPS-এ ডেপ্লয় করুন, তবে GTA VI-তে generative AI ব্যবহারের দাবি যাচাই না করে বিশ্বাস করবেন না। Gold 3.75% ও S&P 500 1.34% ওপরে থাকলেও NVIDIA 3.15% নেমেছে, Micron RAM 2.72% উঠেছে—তাই একসঙ্গে সব কিনবেন না; যুদ্ধ-ঝুঁকির খবরে নগদ резерв ও বৈচিত্র্য বজায় রাখুন।",
-    "tag": "AI & Dev"
+    "title": "RAM ঘাটতি, গোল্ড র্যালি: আজকের স্মার্ট মুভ",
+    "body": "গোল্ড ৩.৭% বেড়েছে, RAM ঘাটতিতে Micron-এর মার্জিন ৮০%—বিশ্ব বাজারে সুযোগ তৈরি হচ্ছে। GitHub-এ ফ্রি API আর VPS-এ AI টুল বানিয়ে এই সুযোগ কাজে লাগাও। NVDA পড়েছে, কিন্তু RAM সেক্টর শক্তিশালী; ছোট বিনিয়োগে ডেল XPS-এর মতো সাশ্রয়ী হার্ডওয়্যারও দেখো।",
+    "tag": "Hardware & RAM"
   },
   "quote": {
-    "text_bn": "জীবনে ভয় পাওয়ার কিছু নেই, কেবল বোঝার আছে।",
-    "author": "মেরি কুরি",
-    "note_bn": "আজ ভয়ের বদলে ডেটা, খরচ ও ঝুঁকি বুঝে একটি ছোট পদক্ষেপ নিন।"
+    "text_bn": "এক হাজার মাইলের যাত্রা শুরু হয় এক পা দিয়ে।",
+    "author": "লাও জু",
+    "note_bn": "আজকের বাজারে ছোট পদক্ষেপ নাও—একটা ফ্রি API দিয়ে প্রজেক্ট শুরু করো বা RAM স্টকে ছোট বিনিয়োগ করো।"
   },
   "markets": [
     {
@@ -56,13 +56,28 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$60,358.85",
-      "change_pct": 1.75,
+      "price": "$59,715.61",
+      "change_pct": 0.66,
       "up": true
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "Kim Jaejoong questions AI-generated songs being awarded at music shows in South Korea: “What do you think about AI music taking the top spot on music shows? Am I the only one who j",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WV3JFWjlSWkh2dVMyVkdJdUFwakt1Y21yYTJVS3lZcm1rLWxfb3VmNW9CY3h6SWRfTENJaUpOa3JzN2lMRmxuV0V0RUFGRjZxWnhpTlJkTUJYdUlR?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795965818,
+        "published": "29 Nov, 09:23 PM",
+        "bn_summary": "কিম জায়েজং প্রশ্ন তুলেছেন যে মিউজিক শোতে AI-জেনারেটেড গান পুরস্কার পাওয়া উচিত কিনা, কারণ এটি শিল্পের সত্যতা নিয়ে সন্দেহ তৈরি করে। এই বিতর্কটি গুরুত্বপূর্ণ কারণ AI গানের বাণিজ্যিক সাফল্য শিল্পীদের সৃজনশীলতা এবং শ্রোতাদের সংযোগকে কীভাবে প্রভাবিত করবে তা নিয়ে প্রশ্ন তোলে।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
       {
         "title": "Take Two CEO confirms there was no generative AI used in the development of Grand Theft Auto VI - X",
         "summary": "",
@@ -76,7 +91,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -256,51 +271,6 @@
         "expires_at_ts": 1795993715,
         "batch_label": "05:08 AM BDT",
         "batch_edition": 43,
-        "is_new": false
-      },
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-        "source": "TechCrunch",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
-        "published_ts": 1795898700,
-        "published": "29 Nov, 02:45 AM",
-        "bn_summary": "Anthropic সম্প্রতি অভিযোগ অস্বীকার করেছে যে তাদের চ্যাটবট Claude নির্দিষ্ট ধরনের কাজে নাশকতা করার জন্য প্রশিক্ষিত। এই বিতর্কটি গুরুত্বপূর্ণ কারণ AI নিরাপত্তা ও নির্ভরযোগ্যতা নিয়ে জনগণের আস্থা প্রভাবিত হতে পারে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users wou",
-        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-        "source": "The Verge",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
-        "published_ts": 1795892098,
-        "published": "29 Nov, 12:54 AM",
-        "bn_summary": "Samsung তাদের One UI 9.5 beta-তে Recompose নামের একটি ফিচার পরীক্ষা করছে, যা তোলা ছবির কোণ পরিবর্তন করতে দেবে। এটি স্মার্টফোন ফটোগ্রাফিতে নতুন সম্ভাবনা তৈরি করবে এবং ব্যবহারকারীদের ছবি তোলার পর আরও নিয়ন্ত্রণ দেবে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Leopold Aschenbrenner says he spends half his day with \"finance-folk who think AI is over\" and the other half with SF people who think the models will do their jobs within a year. ",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RdWNUQzdlMWhldGtXNjJ0MFV2M0JoR09OakRMUFBFWGhuamFfT3p1TERnTWxQWVFMRW5EYm54Y21GUllLenJjUkVVRlV1U21lbEQtUDNuMmtsRDJ3eXVSQ0pR?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795858089,
-        "published": "28 Nov, 03:28 PM",
-        "bn_summary": "Leopold Aschenbrenner বলেছেন যে তিনি তার অর্ধেক সময় আর্থিক খাতের লোকদের সাথে কাটান যারা মনে করেন AI যুগ শেষ, আর বাকি অর্ধেক সময় সান ফ্রান্সিসকোর মানুষের সাথে যারা AI নিয়ে অতিরিক্ত আশাবাদী। এই মন্তব্যটি AI শিল্পের ভেতরের মতভেদ এবং বিনিয়োগকারী ও প্রযুক্তিবিদদের মধ্যে বিভক্তি তুলে ধরে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
         "is_new": false
       }
     ],
@@ -491,57 +461,6 @@
         "batch_label": "05:08 AM BDT",
         "batch_edition": 43,
         "is_new": false
-      },
-      {
-        "title": "matheusmongarde/garimpo",
-        "summary": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para ",
-        "url": "https://github.com/matheusmongarde/garimpo",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/matheusmongarde/garimpo",
-        "stars": 244,
-        "language": "TypeScript",
-        "published_ts": 1795564698,
-        "published": "2026-11-24",
-        "bn_summary": "গারিম্পো একটি ওপেন সোর্স টুল যা Google Maps থেকে ব্যবসা খুঁজে বের করে, তাদের জন্য প্রিভিউ ওয়েবসাইট তৈরি করে এবং WhatsApp-এ যোগাযোগ করে Pix বা Mercado Pago-তে পেমেন্ট নেয়। এটি ছোট ব্যবসার ডিজিটাল মার্কেটিং ও বিক্রয় প্রক্রিয়া স্বয়ংক্রিয় করতে পারে বলে গুরুত্বপূর্ণ।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "agentnativeinc/v2",
-        "summary": "Version control for video projects made with coding agents",
-        "url": "https://github.com/agentnativeinc/v2",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/agentnativeinc/v2",
-        "stars": 328,
-        "language": "Go",
-        "published_ts": 1795464922,
-        "published": "2026-11-23",
-        "bn_summary": "agentnativeinc/v2 হলো কোডিং এজেন্ট দিয়ে তৈরি ভিডিও প্রজেক্টের জন্য ভার্সন কন্ট্রোল সিস্টেম। এটি ভিডিও এডিটিং ও প্রোডাকশন কাজে সহযোগিতা এবং পরিবর্তন ট্র্যাকিংয়ের নতুন উপায় সরবরাহ করে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "chanke17/KuroCat",
-        "summary": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
-        "url": "https://github.com/chanke17/KuroCat",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/chanke17/KuroCat",
-        "stars": 814,
-        "language": "C++",
-        "published_ts": 1795395978,
-        "published": "2026-11-23",
-        "bn_summary": "KuroCat একটি ফ্রি ও ওপেন সোর্স ডেস্কটপ পোষা প্রাণী অ্যাপ এবং OBS ওভারলে, যা Bongo Cat-এর বিকল্প হিসেবে কাজ করে। এটি macOS, Windows, Linux সহ বিভিন্ন প্ল্যাটফর্মে 2.5D ঘূর্ণন, শিকার এবং ট্যাবলেট সাপোর্ট দেয়, তাই স্ট্রিমার ও ডেস্কটপ কাস্টমাইজেশন প্রেমীদের জন্য আকর্ষণীয়।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
       }
     ],
     "free_deals": [
@@ -604,24 +523,54 @@
         "batch_label": "03:17 PM BDT",
         "batch_edition": 48,
         "is_new": false
-      },
-      {
-        "title": "5 free LLM APIs for 2026, with their limits: GroqCloud for speed, OpenRouter for variety, Cloudflare Workers AI, Mistral and Gemini. Enough to build real prototypes. https://t.co/0",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Dd0p3dVA1SjhHMXZNUm5zZVdHNVdBLWZELU9vSHdwSk1DN2lrZ2pLY0dNWVFxU0d0QWtQT0dZT2NBVjRFTXRKQ1ZEWnVQMjFQa2VsWkF4ZTRKQWxCUFNn?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795812619,
-        "published": "28 Nov, 02:50 AM",
-        "bn_summary": "২০২৬ সালের জন্য ৫টি ফ্রি LLM API-এর তালিকা প্রকাশ করা হয়েছে, যেখানে GroqCloud গতির জন্য, OpenRouter বিভিন্ন মডেলের জন্য, আর Cloudflare Workers AI, Mistral এবং Gemini-এর সীমা উল্লেখ আছে। ডেভেলপারদের জন্য এটি গুরুত্বপূর্ণ কারণ বিনামূল্যে API ব্যবহার করে AI অ্যাপ্লিকেশন তৈরি ও পরীক্ষা করা যাবে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
       }
     ],
     "war": [
+      {
+        "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+        "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3695-1795962517.jpg?resize=1920%2C1440",
+        "published_ts": 1795980885,
+        "published": "30 Nov, 01:34 AM",
+        "bn_summary": "গুয়াতেমালার গৃহযুদ্ধের সময় কুখ্যাত atrocities-এর সাথে যুক্ত এক প্রাক্তন কর্নেলকে গ্রেফতার করা হয়েছে, যা মানবাধিকার সংগঠনগুলো ইক্সিল মায়া গণহত্যার শিকারদের জন্য ন্যায়বিচারের দিকে একটি পদক্ষেপ হিসেবে দেখছে। এই ঘটনা গুরুত্বপূর্ণ কারণ এটি দীর্ঘদিন ধরে চাপা পড়ে থাকা যুদ্ধকালীন অপরাধের বিচারের দাবিকে নতুন করে জোর দেয়।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
+      {
+        "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+        "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795980753.jpg?resize=1920%2C1080&quality=80",
+        "published_ts": 1795980765,
+        "published": "30 Nov, 01:32 AM",
+        "bn_summary": "ইসরায়েলে প্রধানমন্ত্রী-নির্বাচিত গাদি আইজেনকোট এবং নেতানিয়াহুর মধ্যে জোট আলোচনার পর আইজেনকোট ঐক্য সরকার গঠনের সম্ভাবনাকে গুরুত্ব দিচ্ছেন না। এই অবস্থা ইসরায়েলের রাজনৈতিক অস্থিরতা এবং সরকার গঠনের জটিলতাকে নির্দেশ করে, যা দেশটির ভবিষ্যৎ নীতি ও স্থিতিশীলতার জন্য গুরুত্বপূর্ণ।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
+      {
+        "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+        "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+        "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979625.jpg?resize=1920%2C1080&quality=80",
+        "published_ts": 1795980623,
+        "published": "30 Nov, 01:30 AM",
+        "bn_summary": "গাজা থেকে মনোযোগ সরে যাওয়ার সাথে সাথে পশ্চিম তীরে সহিংসতা বেড়েছে, এবং ইসরায়েলি মিডিয়া 'ইহুদি সন্ত্রাস' ধারণাটি নিয়ে বিতর্ক শুরু করেছে। এই বিতর্কটি ইসরায়েলের অভ্যন্তরীণ রাজনৈতিক ও সামাজিক বিভাজনকে প্রকাশ করে, যা সংঘাতের প্রকৃতি এবং সমাধানের পথকে প্রভাবিত করতে পারে।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
       {
         "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico",
         "summary": "",
@@ -635,7 +584,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "US military says it disabled another ship that tried to breach naval blockade on Iranian ports - Alabama Daily News",
@@ -650,7 +599,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Myanmar air raids kill at least 70 civilians, including children",
@@ -665,7 +614,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Canadian FM: We’re entering this new world in a position of strength",
@@ -1116,54 +1065,54 @@
         "batch_label": "05:08 AM BDT",
         "batch_edition": 43,
         "is_new": false
-      },
-      {
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
-        "published_ts": 1795884800,
-        "published": "28 Nov, 10:53 PM",
-        "bn_summary": "মিয়ানমারের সামরিক বাহিনী সম্প্রতি একটি বিয়ের অনুষ্ঠান ও একটি স্কুলে বিমান হামলা চালিয়েছে, যাতে বহু বেসামরিক নাগরিক নিহত হয়েছে। এই ঘটনা দেশটির চলমান গৃহযুদ্ধে বেসামরিক মানুষের ওপর সহিংসতার তীব্রতা এবং আন্তর্জাতিক নিন্দার কারণ হয়ে দাঁড়িয়েছে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-        "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-        "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906",
-        "published_ts": 1795884181,
-        "published": "28 Nov, 10:43 PM",
-        "bn_summary": "ইসরায়েলে মার্কিন সামরিক সহায়তা বন্ধের আহ্বান জানিয়ে একটি বিজ্ঞাপন NBC-তে প্রচার না করার খবর এসেছে, এবং IMEU Policy Project বলেছে তারা এখনো NBC-এর কাছ থেকে কোনো উত্তর পায়নি। এটি গণমাধ্যমের স্বাধীনতা এবং ইসরায়েল-গাজা সংঘাতে মার্কিন ভূমিকা নিয়ে বিতর্ককে আরও উসকে দিয়েছে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-        "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80",
-        "published_ts": 1795881548,
-        "published": "28 Nov, 09:59 PM",
-        "bn_summary": "একটি ভিডিওতে মিয়ানমারের বিয়ের অনুষ্ঠানে বিমান হামলার পরের ধ্বংসযজ্ঞ দেখা যাচ্ছে, যেখানে একটি অধিকার সংগঠন বলেছে অন্তত ২১ জন নিহত হয়েছে। এই প্রমাণ আন্তর্জাতিক সম্প্রদায়ের কাছে মিয়ানমারের সামরিক বাহিনীর বেসামরিক নাগরিকদের বিরুদ্ধে সহিংসতার চিত্র তুলে ধরছে এবং জবাবদিহির দাবি জোরদার করছে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
       }
     ],
     "stocks_gold": [
+      {
+        "title": "Dow Jones and Nasdaq 100 Outlook: Top 3 Stock Market News This Week - Benzinga",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaW5VWHdNdnJOZ1JkWGVGbnU3dVFkQXpmVkxGbndIYnNuLXVOYlNOUkFLYy1FNm5Sb0FFa3owN2lDRGlXUEJuVFBsRmVMeHUybXNQNDBIcG4ya1dSdnRyYmlMYUNLVGo0ODBaSS1kckptZk1KTGpLbnRUM196alJJNmxpWWhvVExyN0lIYVhWdE5oT2hSNmhVc3Qyb1hhdC1sZVhkU0JhajVyQ0ZHOVAtZjZFTVYwWE1QUTJ0ZlRnd0U?oc=5",
+        "source": "Benzinga",
+        "image": "",
+        "published_ts": 1795984806,
+        "published": "30 Nov, 02:40 AM",
+        "bn_summary": "বেনজিঙ্গার এই প্রতিবেদনে ডাও জোন্স এবং নাসডাক 100-এর জন্য সপ্তাহের শীর্ষ তিনটি স্টক মার্কেট খবর তুলে ধরা হয়েছে, যা বিনিয়োগকারীদের বাজার প্রবণতা বুঝতে সাহায্য করে। এটি গুরুত্বপূর্ণ কারণ এই খবরগুলো স্টক মার্কেটের দিকনির্দেশনা এবং বিনিয়োগের সিদ্ধান্তকে প্রভাবিত করতে পারে।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
+      {
+        "title": "Nasdaq to expand trading hours. What does that mean? - NewsNation",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkkta2tGQnpUVVYzR1VPMXgxRjRHXzdZLThiN0hDRTc0X0xxeFE2ZFJycGJDcWd5cWFkQmVMUF9qeENWVFBIMGFRSnhfWm0tZFdEMW5IN2V5aFlmOEozSFFhN2dOSGhpeDk0SXJEMTdwajY5LUgweEJYMTZzU2Z6d2piWGpWYzdSdlHSAY8BQVVfeXFMTWdRN29SelpSXzZlaHBsM0dtbkRVUE1LZE1oc0RGOG5mZWNLMlAzTl80NDBRR2tlU3FBZC1mWnp2VVR2MTJNY1I2VnVEOVVnSURMVG1OeHJrLUJnU2J4bTRYLXNvdzFBRXdNOEtmV2Y1bmFFTlZSamxrTnZ1b3h1aWs2Um04Q1g2MTNaVlc4MXc?oc=5",
+        "source": "NewsNation",
+        "image": "",
+        "published_ts": 1795981967,
+        "published": "30 Nov, 01:52 AM",
+        "bn_summary": "নাসডাক ট্রেডিং সময় বাড়ানোর ঘোষণা দিয়েছে, যার ফলে বিনিয়োগকারীরা নিয়মিত সময়ের বাইরেও লেনদেন করতে পারবেন। এই পরিবর্তনটি বাজারের অ্যাক্সেসযোগ্যতা বাড়াতে পারে এবং বিভিন্ন সময় অঞ্চলের বিনিয়োগকারীদের জন্য সুযোগ তৈরি করতে পারে, তবে তারল্য ও অস্থিরতার উপরও প্রভাব ফেলতে পারে।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
+      {
+        "title": "OANDA:XAUUSD Chart Image by Gold-Empire - TradingView",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DMFlqYWVQeUFFXzhsc3h1UktTaUN1TGlBalAzeWU0U3FiOHZWU3RjS28zQzFmekVqQUhGUWNXUjlZRXNDMWhpekZsSkV5RUJE?oc=5",
+        "source": "TradingView",
+        "image": "",
+        "published_ts": 1795979630,
+        "published": "30 Nov, 01:13 AM",
+        "bn_summary": "ট্রেডিংভিউতে গোল্ড-এম্পায়ারের শেয়ার করা XAUUSD চার্টটি সোনার দামের বর্তমান অবস্থান এবং ট্রেন্ড দেখাচ্ছে। এই চার্টটি ট্রেডারদের জন্য গুরুত্বপূর্ণ কারণ এটি প্রযুক্তিগত বিশ্লেষণের মাধ্যমে সোনার দামের সম্ভাব্য দিকনির্দেশনা বুঝতে সাহায্য করে।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
       {
         "title": "Khanna denies knowing Huang allegations before selling Nvidia stock - The Hill",
         "summary": "",
@@ -1177,7 +1126,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "OANDA:XAUUSD Chart Image by Elite_Market_GOLD_Club - TradingView",
@@ -1192,7 +1141,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "4 big things we're watching in the stock market in the week ahead - CNBC",
@@ -1207,7 +1156,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts - Benzinga",
@@ -1643,54 +1592,54 @@
         "batch_label": "05:08 AM BDT",
         "batch_edition": 43,
         "is_new": false
-      },
-      {
-        "title": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors. - Yahoo Finance",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5",
-        "source": "Yahoo Finance",
-        "image": "",
-        "published_ts": 1795891311,
-        "published": "29 Nov, 12:41 AM",
-        "bn_summary": "Anthropic Nasdaq-100-এ অন্তর্ভুক্ত হতে যাচ্ছে, যা QQQ ETF-এর বিনিয়োগকারীদের জন্য প্রাসঙ্গিক। এর ফলে QQQ-তে টেক কোম্পানির শেয়ার বাড়তে পারে এবং বিনিয়োগকারীদের পোর্টফোলিওতে প্রভাব পড়বে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Gold Rate Today in India, 28 Nov 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-        "source": "Kotak Neo",
-        "image": "",
-        "published_ts": 1795891231,
-        "published": "29 Nov, 12:40 AM",
-        "bn_summary": "ভারতে ১৮, ২২ ও ২৪ ক্যারেট সোনার দাম ২৮ নভেম্বর ২০২৬-এ আপডেট করা হয়েছে। সোনার দাম বিনিয়োগকারী এবং গহনা কেনার জন্য গুরুত্বপূর্ণ, কারণ এটি বাজারের চাহিদা ও বৈশ্বিক প্রবণতা প্রতিফলিত করে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-        "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-        "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-        "source": "CNBC",
-        "image": "https://image.cnbcfm.com/api/v1/image/108363966-17895850832026-09-16t184440z_1480461473_rc2iknalvbnr_rtrmadp_0_usa-fed.jpeg?v=1789585109&w=1920&h=1080",
-        "published_ts": 1795786183,
-        "published": "27 Nov, 07:29 PM",
-        "bn_summary": "Nvidia-এর শেয়ারে বড় ওঠানামা এবং ফেড চেয়ারম্যান Kevin Warsh-এর বাজার সংকেত পড়ার চেষ্টা নিয়ে আলোচনা হয়েছে। এই ঘটনা গুরুত্বপূর্ণ কারণ ফেডের নীতি নির্ধারণে বাজারের প্রতিক্রিয়া কীভাবে প্রভাব ফেলতে পারে তা দেখায়।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
       }
     ],
     "ram_hardware": [
+      {
+        "title": "Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99",
+        "summary": "The Dell XPS 13 has dropped even lower to just $499.99, and it now comes with twice the storage space at 512GB.",
+        "url": "https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/iPNxkSVGDcay89s4EHnfJ9-1920-80.jpg",
+        "published_ts": 1795982620,
+        "published": "30 Nov, 02:03 AM",
+        "bn_summary": "ডেলের XPS 13 ল্যাপটপের দাম কমে এখন $499.99 হয়েছে, সাথে স্টোরেজ দ্বিগুণ হয়ে 512GB হয়েছে। এই গভীর ছাড়টি যারা প্রিমিয়াম আল্ট্রাবুক কিনতে চান তাদের জন্য একটি আকর্ষণীয় সুযোগ, বিশেষ করে বাজেট-সচেতন ক্রেতাদের জন্য।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
+      {
+        "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron - Yahoo Finance",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanNjbk5ranlOdXVXY09KdEVFTlhGMVphOVNudnU2a1AxNzNUWEpsYzZkNkdYaFhuQlhXU2pMSG15eDFoRUtqM0Zadk13ZTNQVVFyMU91emh3NWRfekZ6REdCcjlmZEtYMzZvUDZBajEwcHBJb1k5LTFfZldTdUtBeVlwVWhmRHNTQUFyU1pMb19UM3NfMVFobVdPaw?oc=5",
+        "source": "Yahoo Finance",
+        "image": "",
+        "published_ts": 1795978698,
+        "published": "30 Nov, 12:58 AM",
+        "bn_summary": "স্যামসাং এলন মাস্কের মেমোরি ফ্যাব নির্মাণে অর্থায়নের প্রস্তাব প্রত্যাখ্যান করেছে, যা মাইক্রনের জন্য ভালো খবর হিসেবে দেখা হচ্ছে। এর ফলে মেমোরি বাজারে প্রতিযোগিতা কমতে পারে এবং মাইক্রনের বাজার অবস্থান শক্তিশালী হতে পারে, যা সেমিকন্ডাক্টর শেয়ারগুলির জন্য গুরুত্বপূর্ণ।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
+      {
+        "title": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens - Crypto Briefing",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MkZHTktlU3g3TUxua1NYdXJqQ2tEZFJHQ2psSURPdWZxb1pTd25hdUQ5VS1fSTdOSDdGWFhOcFpWTDVYWVJYc1UxcS1PTEpJQl8xTjBXcHk5ME9CUmcwaVlhWmR0bHppUVRrUHFBcElrdF9rNUIyNC1za3A?oc=5",
+        "source": "Crypto Briefing",
+        "image": "",
+        "published_ts": 1795977953,
+        "published": "30 Nov, 12:45 AM",
+        "bn_summary": "মাইক্রন এবং এসকে হাইনিক্স প্রায় ৮০% মার্জিন রিপোর্ট করেছে কারণ AI মেমোরির ঘাটতি আরও গভীর হচ্ছে। এই উচ্চ মার্জিন মেমোরি চিপ নির্মাতাদের জন্য অসাধারণ লাভজনকতা নির্দেশ করে, যা AI শিল্পের চাহিদা এবং সেমিকন্ডাক্টর সেক্টরের ভবিষ্যৎ প্রবৃদ্ধির জন্য গুরুত্বপূর্ণ সংকেত।",
+        "added_at_ts": 1795987656,
+        "expires_at_ts": 1796074056,
+        "batch_label": "03:27 AM BDT",
+        "batch_edition": 54,
+        "is_new": true
+      },
       {
         "title": "HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off",
         "summary": "Snag HP's Omen 35L Gaming Desktop for $3,000 on Black Friday/Cyber Monday, now just $3,499. You get a Core Ultra i9-285K, 64GB DDR5, an RTX 5080 16GB, and 2TB storage. It's an awesome price for a potent gaming system.",
@@ -1704,7 +1653,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
@@ -1719,7 +1668,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper? - AOL.com",
@@ -1734,7 +1683,7 @@
         "expires_at_ts": 1796066736,
         "batch_label": "01:25 AM BDT",
         "batch_edition": 53,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "A 128GB DDR5 RAM kit is on sale in the US for $4599,99. - GameGPU",
@@ -2139,51 +2088,6 @@
         "expires_at_ts": 1795993715,
         "batch_label": "05:08 AM BDT",
         "batch_edition": 43,
-        "is_new": false
-      },
-      {
-        "title": "This 2TB MSI Spatium SSD is only 7 cents per GB in terrific Cyber Monday deal",
-        "summary": "The 2TB MSI Spatium M560 NVMe SSD at $279.99 might just be the best value in PCIe 5.0 storage right now, and at $160 off, it's a deal that's unlikely to stick around for long.",
-        "url": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/y753sgp7FBsSvmZ4HJKvSB-1920-80.jpg",
-        "published_ts": 1795892615,
-        "published": "29 Nov, 01:03 AM",
-        "bn_summary": "2TB MSI Spatium M560 NVMe SSD-এর দাম $২৭৯.৯৯, যা প্রতি গিগাবাইটে মাত্র ৭ সেন্ট। PCIe 5.0 স্টোরেজের জন্য এটি অসাধারণ মূল্য, তাই দ্রুত বিক্রি হয়ে যেতে পারে।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "We built the best all-around DIY PC we could from Cyber Monday deals, and it's pretty sweet",
-        "summary": "PC parts are more expensive than ever, but we dug through the best Cyber Monday deals around to build the best bang-for-the-buck PC we could in 2026 — and it's pretty sweet.",
-        "url": "https://www.tomshardware.com/pc-components/we-built-the-best-all-around-diy-pc-we-could-from-cyber-monday-deals-and-its-pretty-sweet-get-core-ultra-7-270k-plus-cpu-power-and-rx-9070-xt-gaming-prowess-for-less-than-usd2500-this-black-friday-weekend",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/nGhkLfsxxcLiYTAXHTapZ5-1920-80.jpg",
-        "published_ts": 1795874963,
-        "published": "28 Nov, 08:09 PM",
-        "bn_summary": "Cyber Monday ডিল থেকে সেরা পারফরম্যান্স-প্রতি-মূল্যের একটি ডেস্কটপ পিসি বানানো হয়েছে। ২০২৬ সালে পিসি পার্টসের দাম বেড়ে যাওয়ায় এই বিল্ডটি বাজেট-সচেতন গেমার ও ক্রিয়েটরদের জন্য গুরুত্বপূর্ণ।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-        "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/kqVBuGYgUcKMkyHTYZKSNC-1920-80.jpg",
-        "published_ts": 1795874400,
-        "published": "28 Nov, 08:00 PM",
-        "bn_summary": "একজন মডার পুরনো মাইনিং রিগ ব্যবহার করে ৭২GB VRAM জুড়ে লোকাল AI চালিয়েছেন। PCIe x1 স্লটও যথেষ্ট, কারণ লিংক ১০% ব্যস্ত — এটি দেখায় যে এআই ওয়ার্কলোডের জন্য ব্যান্ডউইথের চেয়ে ক্ষমতা বেশি গুরুত্বপূর্ণ।",
-        "added_at_ts": 1795899996,
-        "expires_at_ts": 1795986396,
-        "batch_label": "03:06 AM BDT",
-        "batch_edition": 42,
         "is_new": false
       }
     ]
