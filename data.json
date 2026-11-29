@@ -1,21 +1,21 @@
 {
-  "edition": 51,
-  "updated_ts": 1795965756,
-  "updated_dhaka": "29 Nov 2026, 09:22 PM (BDT)",
-  "updated_utc": "2026-11-29 15:22 UTC",
-  "batch_label": "09:22 PM BDT",
-  "new_added": 13,
+  "edition": 52,
+  "updated_ts": 1795973016,
+  "updated_dhaka": "29 Nov 2026, 11:23 PM (BDT)",
+  "updated_utc": "2026-11-29 17:23 UTC",
+  "batch_label": "11:23 PM BDT",
+  "new_added": 12,
   "expired_removed": 0,
-  "curated_by": "codex-relay (gpt-5.6-luna)",
+  "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "AI দৌড়ে নিরাপদে এগোন",
-    "body": "GitHub-এর nexu-io/opengame দেখে AI-assisted prototype বানান, তবে production API key কখনও public repo-তে রাখবেন না; WPX-এর ৬ মাসের free VPS/hosting নিলে renewal terms ও backup আগে যাচাই করুন। Gold ৩.৭৫% এবং S&P/NASDAQ ঊর্ধ্বমুখী হলেও NVDA ৩.১৫% কমেছে, তাই একবারে বিনিয়োগ না করে ধাপে ধাপে risk-managed entry নিন; Micron/RAM শক্তিশালী হলেও RTX 5090 cable ও RAM দামের ঝুঁকি দেখে hardware কেনাকাটা স্থগিত বা তুলনা করুন। ইরানের মুদ্রা ও যুদ্ধসংকটের মতো global signal অনুসরণ করে emergency cash রাখুন এবং AI project-এ free API quota, VPS uptime ও security নিয়মিত পরীক্ষা করুন।",
-    "tag": "AI & Dev"
+    "title": "সোনার দামে উত্থান, AI-তে সতর্ক থাকুন",
+    "body": "সোনার দাম বাড়লেও GLD আউটফ্লো দেখে লাভ বুক করুন। NVDA পড়ল, কিন্তু RAM সেক্টরে Micron-এর সাথে 128GB DDR5 ডিল আছে — কেনার আগে দরকার যাচাই করুন। AI টুল বন্ধ হওয়ার ঝুঁকি এড়াতে নিজের কোড GitHub-এ রাখুন।",
+    "tag": "Market & Gold"
   },
   "quote": {
-    "text_bn": "দোষ, প্রিয় ব্রুটাস, আমাদের নক্ষত্রে নয়; দোষ আমাদের নিজেদের মধ্যে।",
-    "author": "উইলিয়াম শেকসপিয়র",
-    "note_bn": "আজ বাজার বা প্রযুক্তির খবরকে অন্ধভাবে অনুসরণ না করে নিজের যাচাই, বাজেট ও ঝুঁকি-পরিকল্পনা অনুযায়ী সিদ্ধান্ত নিন।"
+    "text_bn": "তুমি দেখো এবং বলো 'কেন?' কিন্তু আমি এমন জিনিসের স্বপ্ন দেখি যা কখনো ছিল না, এবং বলি 'কেন নয়?'",
+    "author": "জর্জ বার্নার্ড শ",
+    "note_bn": "আজকের বাজারে নতুন সুযোগ দেখে 'কেন নয়' বলে এগিয়ে যান, তবে ঝুঁকি মাপতে ভুলবেন না।"
   },
   "markets": [
     {
@@ -56,13 +56,43 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,914.74",
-      "change_pct": 1.0,
+      "price": "$59,792.38",
+      "change_pct": 0.79,
       "up": true
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "source": "TechCrunch",
+        "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+        "published_ts": 1795966560,
+        "published": "29 Nov, 09:36 PM",
+        "bn_summary": "Rocket, একটি ভারতীয় AI কোডিং স্টার্টআপ যেটি Lovable এবং Replit-এর প্রতিদ্বন্দ্বী ছিল, বিনিয়োগকারীরা একটি পরিকল্পিত ফান্ডিং রাউন্ড বাতিল করায় মাত্র কয়েক মাসের রানওয়ে রেখে বন্ধ হয়ে যাচ্ছে। এটি স্টার্টআপ ইকোসিস্টেমে ফান্ডিং পরিবেশ কতটা কঠিন হয়ে পড়েছে এবং AI টুল কোম্পানিগুলোর জন্য টিকে থাকা কঠিন হচ্ছে তা দেখায়।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
+        "title": "Yes I used AI to blur some family photos and protect privacy on social media. Here's the original picture with just those photos blocked out. And yes the vent is really like that. ",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xb2ZkNXhaY2NRY3JUVXpYOHl2NW9POUVvTVNYSE1SOGNKd1VpWUdkOHlGelpEVEZrR1B5WlJZRnJSNFdVU0tNWXBJVU5ObDRZSVduOXgwMGIwaXVzMFE?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795962860,
+        "published": "29 Nov, 08:34 PM",
+        "bn_summary": "ব্যবহারকারী জানিয়েছেন যে তিনি সোশ্যাল মিডিয়ায় পরিবারের ছবি পোস্ট করার আগে প্রাইভেসি রক্ষার জন্য AI ব্যবহার করে কিছু ছবি ঝাপসা করেছেন। এটি দেখায় যে সাধারণ মানুষ এখন AI টুল ব্যবহার করে ব্যক্তিগত তথ্য সুরক্ষিত রাখার মতো ব্যবহারিক কাজ করছে, যা ডিজিটাল প্রাইভেসি সচেতনতার একটি উদাহরণ।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
       {
         "title": "why would you ai generate a picture of yourself watching football with your dad - X",
         "summary": "",
@@ -76,7 +106,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "nobody: your agent in prod at 3am: crashes silently. Managed Agents are built for that part. In this video, @megaconfidence shows you: 1. What an agent is made of 2. How to build o",
@@ -306,6 +336,23 @@
     ],
     "github": [
       {
+        "title": "vanh83ec-sys/aigc-paper-rewrite",
+        "summary": "💥💥💥论文AIGC检测、降AIGC率、降ai率、降低ai检测率、降知网ai、降维普ai、降格子达ai、去ai率、语义降重与论文润色工具站。降知网AI/维普AI/格子达AI，降低知网、维普、格子达平台的AIGC检测率；去ai味儿、免费查ai率。",
+        "url": "https://github.com/vanh83ec-sys/aigc-paper-rewrite",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/vanh83ec-sys/aigc-paper-rewrite",
+        "stars": 265,
+        "language": "Code",
+        "published_ts": 1795421331,
+        "published": "2026-11-23",
+        "bn_summary": "এই GitHub রিপোজিটরি একটি টুল সাইট যা AIGC ডিটেকশন কমানো, কাগজের AI রেট কমানো এবং সিম্যান্টিক রিরাইটিংয়ের জন্য কাজ করে, যার ২৬৫টি স্টার রয়েছে। এটি শিক্ষার্থী ও গবেষকদের জন্য গুরুত্বপূর্ণ কারণ এটি একাধিক প্ল্যাটফর্মে AI ডিটেকশন এড়াতে সহায়তা করে, যদিও এটি একাডেমিক সততা নিয়ে প্রশ্ন তুলতে পারে।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
         "title": "nexu-io/opengame",
         "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikT",
         "url": "https://github.com/nexu-io/opengame",
@@ -320,7 +367,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Moh4696/inkworks-skill",
@@ -592,7 +639,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "VergeX Volatility Hunters Spotlighting the AI Traders turning market volatility into realized gains. Slow Leak caught the downside across CRWV and PLTR. 2 closed shorts. +$11,180.7",
@@ -607,7 +654,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "What could I find among leaked laptop messages of a Russian operator who wanted Irish contacts? - The Journal",
@@ -687,6 +734,51 @@
     ],
     "war": [
       {
+        "title": "Canadian FM: We’re entering this new world in a position of strength",
+        "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
+        "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795968275.jpg?resize=1920%2C1080&quality=80",
+        "published_ts": 1795968293,
+        "published": "29 Nov, 10:04 PM",
+        "bn_summary": "কানাডার অর্থমন্ত্রী বলেছেন যে মার্কিন বাণিজ্য যুদ্ধ চললেও তারা বিদেশে নতুন সম্পর্ক গড়ে তুলছে এবং শক্তিশালী অবস্থান থেকে এই নতুন বিশ্বে প্রবেশ করছে। এটি গুরুত্বপূর্ণ কারণ কানাডা মার্কিন যুক্তরাষ্ট্রের উপর নির্ভরতা কমিয়ে বৈশ্বিক বাণিজ্য কৌশল পরিবর্তনের চেষ্টা করছে।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
+        "title": "Israeli settlers assault Spanish journalist as troops stand by",
+        "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3d65-1795964261.jpg?resize=1920%2C1440",
+        "published_ts": 1795967932,
+        "published": "29 Nov, 09:58 PM",
+        "bn_summary": "একটি ভিডিওতে দেখা গেছে ইসরায়েলি বসতি স্থাপনকারীরা জেরিকোতে একজন স্প্যানিশ সাংবাদিককে দেয়ালে ঠেলে দিচ্ছে, আর ইসরায়েলি সেনারা পাশে দাঁড়িয়ে দেখছে। এই ঘটনা সাংবাদিকদের নিরাপত্তা এবং পশ্চিম তীরে আইনশৃঙ্খলার অভাব নিয়ে আন্তর্জাতিক উদ্বেগ বাড়ায়।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
+        "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+        "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T123229Z_2091107028_RC2CQOA13QL6_RTRMADP_3_HEALTH-EBOLA-CONGO-1795960382_dac1a3-1795965109.jpg?resize=1200%2C630&quality=80",
+        "published_ts": 1795965189,
+        "published": "29 Nov, 09:13 PM",
+        "bn_summary": "ডিআর কঙ্গোর সবচেয়ে ভয়াবহ ইবোলা প্রাদুর্ভাবে মৃতের সংখ্যা ৬,০০০ ছাড়িয়ে গেছে, এবং সশস্ত্র সংঘাত ও স্বাস্থ্যসেবার ঘাটতির কারণে সংক্রমণ নিয়ন্ত্রণে বাধা পড়ছে। এটি বৈশ্বিক স্বাস্থ্য জরুরি অবস্থা হিসেবে গুরুত্বপূর্ণ কারণ ভ্যাকসিন তৈরির চেষ্টা চললেও রোগ ছড়িয়ে পড়া বন্ধ হচ্ছে না।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
         "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
         "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
         "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
@@ -699,7 +791,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
@@ -714,7 +806,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
@@ -729,7 +821,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
@@ -1184,6 +1276,51 @@
     ],
     "stocks_gold": [
       {
+        "title": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts - Benzinga",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZlajd6VlpCTjA3MWRONkRLazlaeVMwa1dsb1V4Q0Q1REc2b2ZTT1IwZ2RTUzdoQjBtMV8zY18tSy03V3pnT1BoTFZsV2JoenplMkdfUy0tSDU3YURES21CQ19ya2dZRlFzMkpCTUZ5RkVibDYycWROTHIzVE5JNENEUVY4a1MzNXFHRGlhbHlCcU5XYXM1Y250R3BuaVkzUXhGenJhX3QyanJjcmJtVU14bnhva0VoSjh4YjVnZFAyQQ?oc=5",
+        "source": "Benzinga",
+        "image": "",
+        "published_ts": 1795971607,
+        "published": "29 Nov, 11:00 PM",
+        "bn_summary": "সোনার দাম চাপে রয়েছে কারণ GLD ETF থেকে অর্থ বেরিয়ে যাওয়ার প্রবণতা বেড়েছে, যদিও কিছু ইতিবাচক কারণ দেখা যাচ্ছে। এটি বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ কারণ ETF আউটফ্লো সাধারণত সোনার দামের ওপর নেতিবাচক প্রভাব ফেলে এবং বাজারের মেজাজ বুঝতে সাহায্য করে।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
+        "title": "Gold Analysis: Is the XAU/USD Recovery Running Out of Steam? - StoneX",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjdyTGl3SFpDaW5YWmIxY2hmNTdqSWR1WGZTaDhPaWFCaGFzTlZIb2s3a3dhYWM1OERkdTRxM1lrM1hMTXA0QlBzMFFaNWxDRkVldEYwUjJxeDFhR0NHTkNGU25WT19lQzROR3NXcmo5Q3QxcUUzcThjUUpmMi1LSk42RGJIdWhZc1RZZjliYmM0NXVIWDdzNHZET0pmcXVEekxTVm9fTnhqUQ?oc=5",
+        "source": "StoneX",
+        "image": "",
+        "published_ts": 1795970900,
+        "published": "29 Nov, 10:48 PM",
+        "bn_summary": "StoneX-এর বিশ্লেষণে প্রশ্ন উঠেছে যে XAU/USD-এর পুনরুদ্ধার কি থেমে যাচ্ছে, অর্থাৎ সোনার দাম কি আর বাড়তে পারবে না। এটি ট্রেডারদের জন্য গুরুত্বপূর্ণ কারণ সোনার বর্তমান মুভমেন্টের দিকনির্দেশনা বোঝা গেলে তারা সঠিক ট্রেডিং সিদ্ধান্ত নিতে পারবেন।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
+        "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUN2TWNqM0s1X1dpVkpYbnVlS2EzTGZzQ0p4c2thZmdiSkhnMU4xaFpxR3hJdG55aHgtdWV6LU15NnR0cDlnVTQ4VEdZcWlEaEhHeVdjMDJHTi1TZEZveEU2dGFrMmpSQmxfYjEzQzJDbTFRME5Va0M3emk3amRwelNvMTVpdFhfWkVaal9IbWtLbzYxa3J3?oc=5",
+        "source": "Yahoo Finance",
+        "image": "",
+        "published_ts": 1795970582,
+        "published": "29 Nov, 10:43 PM",
+        "bn_summary": "Nvidia-এর শেয়ার Jensen Huang-এর অনুপস্থিতিতে প্রায় ৩৩% পড়েছিল, কিন্তু তার ফিরে আসায় ৩৫% বেড়ে গেছে। এটি দেখায় যে CEO-এর উপস্থিতি এবং নেতৃত্বের প্রভাব কোম্পানির শেয়ার বাজারে কতটা বড় ভূমিকা রাখে।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
         "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say - Livemint",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDdKTnF6YTZtSFp3TXN3SkphZE9oZ1kzWmFqQjd6WXRpQmtJUGg5RTdwNk5IcjB1TWVvdHMzaDZYRDZEWWdGRHdOVGg2SjJzR0h6NTBOS0hERTNMbG42Njg3WE5XUWRaSzhlMERXUklHbVFHeE9WZmRqZHZjRzVzeXdjdFB4RVhId1p1X19EZ01zRW0tSmdTODVGM0R2R3BMelpSQ3N1UEpFSlNPdmJVMFZJS3oyQ3hwOGF2UDQ3U1pIcUZRS2kyZi03YlptME5BUnZ4MDZwT1NOcVFyVmtjVTdOYVdscGF0clIySVhn0gHzAUFVX3lxTFAxWlA0eTRsdTY2dFRDN013N3h0cXBJYkxRcXBGUHAxbWwxQmhRVklBUUwzb1BOdDF0NEpPUkU0Qk1tNWJBMU4zRFJIRy1RaXVMN1lnY0k1UUNHQXNYd0lOcXB6Q1o0NDkyRlowR0c3TTBHYl81MjFCdGl5Z3dmQlpJWHhhMzM0d2ZPaEo3VnBOaHZCX0FLSC04ZThOT3BrNjI1MTl6Z0MwcjljZTV5RHdJZkRlYkxRZ2FCdUYzX2lxdWVuLVdlaWlsbkNBOWlWUHNWSFJQQWUyaEdSaDZycVNCRW1IbEQ2TkpBc3pXMDlKR2Q3aw?oc=5",
@@ -1196,7 +1333,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe - Investor's Business Daily",
@@ -1211,7 +1348,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "A stock-market bottom could be forming — but the Fed remains a wild card - MarketWatch",
@@ -1226,7 +1363,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm - FXEmpire",
@@ -1666,6 +1803,51 @@
     ],
     "ram_hardware": [
       {
+        "title": "A 128GB DDR5 RAM kit is on sale in the US for $4599,99. - GameGPU",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0N6OTJvY1FnZ2lRTGFIMzNDbVRDbWtZSXVlUXh3SHpzRHpuZFdpVVduVjNJeWd0ZkthRjhnMEE2b1RKMzlwMlY0Mm5SX0NlZDl4d05xYTdsRHoyaGNLbjY2MFFLdnBjUzRFSzBtOG8tYWxnLWR3aE5tR29wN2Rkd1pwelV1WVlQSkNlbnVlS1RkVEVGUXpDV19FNnZsODNVaURyZHVNTlpZRmQyMTBFSW5yMURWbXgwdHJ5ZjBEeFdEa0h6eklV?oc=5",
+        "source": "GameGPU",
+        "image": "",
+        "published_ts": 1795971898,
+        "published": "29 Nov, 11:04 PM",
+        "bn_summary": "যুক্তরাষ্ট্রে ১২৮GB DDR5 RAM কিট এখন $৪৫৯৯.৯৯ দামে বিক্রি হচ্ছে, যা সাধারণ ডেস্কটপের তুলনায় অনেক বেশি। এটি দেখায় যে উচ্চ-ক্ষমতাসম্পন্ন মেমোরি এখনও ব্যয়বহুল এবং বিশেষ কাজের জন্য ব্যবহারকারীদের বড় বিনিয়োগ করতে হয়।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
+        "title": "Snag a quality prebuilt gaming PC with an RTX 5070, 32GB of RAM, and Ryzen 9 9700F for 24% off",
+        "summary": "Nab a quality prebuilt desktop with a Ryzen 9 9700F, an RTX 5070, and 32 GB of RAM for only $1,749 — build would set you back $550 more if you'd done it yourself.",
+        "url": "https://www.tomshardware.com/pc-components/snag-a-quality-prebuilt-gaming-pc-with-an-rtx-5070-32gb-of-ram-and-ryzen-9-9700f-for-24-percent-off-build-would-set-you-back-usd550-more-if-you-did-it-yourself",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/8h8CRYWYRMtLKa3CKoB26m-1920-80.jpg",
+        "published_ts": 1795971000,
+        "published": "29 Nov, 10:50 PM",
+        "bn_summary": "Tom's Hardware-এ একটি প্রি-বিল্ট গেমিং পিসি ২৪% ছাড়ে পাওয়া যাচ্ছে, যাতে রয়েছে RTX 5070, 32GB RAM এবং Ryzen 9 9700F, দাম মাত্র $১,৭৪৯। এটি গেমারদের জন্য গুরুত্বপূর্ণ কারণ নিজে বানালে প্রায় $৫৫০ বেশি খরচ হতো, তাই এটি সাশ্রয়ী বিকল্প।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
+        "title": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs - Wccftech",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUl2cG1XRm51bGVNUmE2QkNRQVFLeXRKZWFYdEE2R3VMVG9QblpZWXV2R1dtYkxaT01HV1duUnlpa0ZLRUU5S1B0RGNHbEZ6TTNKdC13WW1VNFFzRi16NGR2dzA2NWwzMzJ0UWJsd0NiZnY4eDc2TWYyTTh3NnZXMU5hNHpYVUZack1fRWd6TdIBlAFBVV95cUxPYXBISkVMSTl3YlpQWVdDTXdUMG9FcDRIRDRMM1NrTkhTSmJmMXhXdXRybllMRk5PVjZhSXJJUGViSEhMWjR0WDROLThYTHI0cFN5czVyZFozOVpYeW5kUFk2SmRlMWhNcUlweGZWelpiV2huYjZ5Y0hHU2tmSE9fZHM2UTdLazMyNkE5VEhkaVBkbFpC?oc=5",
+        "source": "Wccftech",
+        "image": "",
+        "published_ts": 1795958717,
+        "published": "29 Nov, 07:25 PM",
+        "bn_summary": "অ্যাপলের নন-মেমোরি সাপ্লায়াররা দাম কমানোর দাবি প্রত্যাখ্যান করছে, কারণ কোম্পানি DRAM খরচ কমানোর চেষ্টা করছে। এই ঘটনা সরবরাহ শৃঙ্খলে চাপ এবং অ্যাপলের খরচ কমানোর কৌশলের সীমাবদ্ধতা তুলে ধরে।",
+        "added_at_ts": 1795973016,
+        "expires_at_ts": 1796059416,
+        "batch_label": "11:23 PM BDT",
+        "batch_edition": 52,
+        "is_new": true
+      },
+      {
         "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
         "summary": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
         "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
@@ -1678,7 +1860,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday",
@@ -1693,7 +1875,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs",
@@ -1708,7 +1890,7 @@
         "expires_at_ts": 1796052156,
         "batch_label": "09:22 PM BDT",
         "batch_edition": 51,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
