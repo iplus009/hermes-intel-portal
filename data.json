@@ -1,21 +1,21 @@
 {
-  "edition": 47,
-  "updated_ts": 1795936536,
-  "updated_dhaka": "29 Nov 2026, 01:15 PM (BDT)",
-  "updated_utc": "2026-11-29 07:15 UTC",
-  "batch_label": "01:15 PM BDT",
-  "new_added": 7,
+  "edition": 48,
+  "updated_ts": 1795943855,
+  "updated_dhaka": "29 Nov 2026, 03:17 PM (BDT)",
+  "updated_utc": "2026-11-29 09:17 UTC",
+  "batch_label": "03:17 PM BDT",
+  "new_added": 11,
   "expired_removed": 0,
   "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "Gold-এ লাভ, RAM-এ সুযোগ, AI-তে ভবিষ্যৎ",
-    "body": "সোনার দাম ৩.৭৫% বেড়েছে, আর বিশ্লেষকরা ২০৩০-এ $১০,০০০ টার্গেট দিচ্ছে—ডলার-কস্ট অ্যাভারেজিং শুরু করুন। NVDA-তে দরপতন হলেও মাইক্রন ও HBM-এ চাহিদা বাড়ছে, তাই RAM/AI হার্ডওয়্যার স্টকে নজর রাখুন। GitHub Actions, ফ্রি API আর সস্তা VPS দিয়ে আজই একটি AI সাইড প্রজেক্ট লাইভ করুন—বিশ্বের অস্থিরতায় দক্ষতাই আসল পুঁজি।",
-    "tag": "Market & Gold"
+    "title": "সোনা-স্টকে চড়া, RAM-এ ছাড়, প্রজেক্ট শুরু করুন!",
+    "body": "সোনা ও S&P 500 আজ ভালো লাভ দেখাচ্ছে, কিন্তু NVDA-র পতন ইঙ্গিত দেয় টেক সেক্টরে সতর্ক থাকুন। RAM/SSD-এর সাইবার মানডে ডিলে আপনার ডেভেলপমেন্ট মেশিন আপগ্রেড করুন। ফ্রি LLM API ও কম খরচের VPS-এ ছোট AI প্রজেক্ট বানিয়ে অভিজ্ঞতা নিন।",
+    "tag": "AI & Dev"
   },
   "quote": {
-    "text_bn": "মনই সবকিছুর পূর্বে, মনই প্রধান, সবকিছু মন দিয়ে তৈরি।",
-    "author": "গৌতম বুদ্ধ",
-    "note_bn": "আজকের সোনা ও RAM-এর উত্থানে আবেগ নয়, তথ্য দিয়ে সিদ্ধান্ত নিন।"
+    "text_bn": "আমরা যা বারবার করি, তাই আমরা; শ্রেষ্ঠত্ব তাই কোনো কাজ নয়, একটি অভ্যাস।",
+    "author": "অ্যারিস্টটল",
+    "note_bn": "আজকের বাজারে ধৈর্য ধরে শেখার অভ্যাসই দীর্ঘমেয়াদে সাফল্য এনে দেবে।"
   },
   "markets": [
     {
@@ -56,9 +56,9 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,461.78",
-      "change_pct": 0.24,
-      "up": true
+      "price": "$58,803.55",
+      "change_pct": -0.87,
+      "up": false
     }
   ],
   "categories": {
@@ -501,6 +501,36 @@
     ],
     "free_deals": [
       {
+        "title": "What could I find among leaked laptop messages of a Russian operator who wanted Irish contacts? - The Journal",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFRrY2JJUU9hLUFKMzE2MUs5eks4ZEdORVJSVHpWTC1FemJ3Ry11V2x0U0RmWVU2WXItc3BfcE8yWHNzbm02TFNqbWQwZFQ1bmhVRjF5OHd5LWZ4dWZUMzl0UnJXSnlPVHRjMVg2VjJzZ3Z4YlAtSlE3Mkg1d1V0anpXcDk3Y0FWVTFkNzBSbG81SHlXeGFtOGNycw?oc=5",
+        "source": "The Journal",
+        "image": "",
+        "published_ts": 1795939260,
+        "published": "29 Nov, 02:01 PM",
+        "bn_summary": "রুশ এক অপারেটরের ফাঁস হওয়া ল্যাপটপ বার্তায় আয়ারল্যান্ডের যোগাযোগ বা পরিচিতি খোঁজার বিষয়টি উঠে এসেছে। এতে সম্ভাব্য গুপ্তচরবৃত্তি বা প্রভাব বিস্তারের প্রচেষ্টা সম্পর্কে গুরুত্বপূর্ণ সূত্র মিলতে পারে, তাই নিরাপত্তা মহলে ঘটনাটি তাৎপর্যপূর্ণ।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
+        "title": "Free LLM API: Open Weights $0, Hosting From $0.15 - shattered.io",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY01jblM2ZFRVMW1yNmdzaUZIQ3pxSVFNaUZJT0h1NWNjTXgxQkF1ekE1QjdhNDI4LVlHaHFHTkptMDRKR0lSanI0THNYdHJOdU9NR1dxTGp0aWEtdGFUQnEtNHNKWlk2V1lWQndENDlBdVNRVE1PT1lVX21tY3hsMlpRcUlpUTlfZGxHclZHRkpQdDA?oc=5",
+        "source": "shattered.io",
+        "image": "",
+        "published_ts": 1795932020,
+        "published": "29 Nov, 12:00 PM",
+        "bn_summary": "এই অফারে ওপেন-ওয়েট LLM বিনামূল্যে ব্যবহারের সুযোগ এবং ০.১৫ ডলার থেকে হোস্টিং খরচের কথা বলা হয়েছে। কম বাজেটে AI মডেল চালু করতে চাওয়া ডেভেলপারদের জন্য এটি খরচ কমানোর সম্ভাবনা তৈরি করে।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
         "title": "5 free LLM APIs for 2026, with their limits: GroqCloud for speed, OpenRouter for variety, Cloudflare Workers AI, Mistral and Gemini. Enough to build real prototypes. https://t.co/0",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Dd0p3dVA1SjhHMXZNUm5zZVdHNVdBLWZELU9vSHdwSk1DN2lrZ2pLY0dNWVFxU0d0QWtQT0dZT2NBVjRFTXRKQ1ZEWnVQMjFQa2VsWkF4ZTRKQWxCUFNn?oc=5",
@@ -548,6 +578,51 @@
     ],
     "war": [
       {
+        "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+        "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-25T135230Z_791261096_RC2D8OAE0FPC_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-AIRFIELD-JETS-1795940702.jpg?resize=1920%2C1440",
+        "published_ts": 1795941003,
+        "published": "29 Nov, 02:30 PM",
+        "bn_summary": "জেলেনস্কি বলেছেন, রুশ জাহাজের হামলার পরও ইউক্রেন লিবিয়ার সার্বভৌমত্বকে সম্মান করে এবং হামলাগুলো লিবিয়ার জনগণ বা বন্দরকে লক্ষ্য করে হয়নি। এই বক্তব্য ইউক্রেনের সামরিক পদক্ষেপকে নির্দিষ্ট রুশ লক্ষ্যবস্তুর মধ্যে সীমাবদ্ধ হিসেবে তুলে ধরে এবং আঞ্চলিক কূটনৈতিক উত্তেজনা কমানোর চেষ্টা নির্দেশ করে।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
+        "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+        "source": "Reuters",
+        "image": "",
+        "published_ts": 1795940913,
+        "published": "29 Nov, 02:28 PM",
+        "bn_summary": "ইরান যুদ্ধ এবং উৎপাদনক্ষমতা নিয়ে সদস্যদের মতভেদ থাকা সত্ত্বেও OPEC+ তেল উৎপাদন অপরিবর্তিত রাখার দিকে এগোচ্ছে। সিদ্ধান্তটি বিশ্ববাজারে তেলের সরবরাহ স্থিতিশীল রাখতে পারে, তবে ভূরাজনৈতিক ঝুঁকি ও অতিরিক্ত সক্ষমতার বিরোধ দামের ওপর চাপ বজায় রাখতে পারে।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
+        "title": "First Lady Melania Trump Hosts Foster Care & Military Family Children - C-SPAN",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDI5YmZyNGk2WG02QU1OS3Q3Q0dOT1FrUmozUUZScG0xY2lGY3pHcGNGV3JkYXVTS3JQZ3h5LWMyRnNOcHpCZVlCdWpGcmI2cFN6M0tPQ191LUt5bl9JWXRaQ2gtTVUzTmpaZjZzVGhwZU0xUWRsNV9aNXdCc2xWb0VsTXZHX210dl9JbTY5bF9YNEJEQlBSaG9ybmttQV9BMzBzaENUaGZBaHlKYlAtMklvQVA3X0ZOc3FsbmdWODNXZw?oc=5",
+        "source": "C-SPAN",
+        "image": "",
+        "published_ts": 1795939676,
+        "published": "29 Nov, 02:07 PM",
+        "bn_summary": "মেলানিয়া ট্রাম্প পালক পরিবারের শিশু এবং সামরিক পরিবারের সন্তানদের জন্য একটি অনুষ্ঠানের আয়োজন করেছেন। এমন আয়োজন তাদের অভিজ্ঞতার প্রতি জনসমর্থন দেখায় এবং পালক যত্ন ও সামরিক পরিবারগুলোর প্রয়োজনীয়তা সম্পর্কে সচেতনতা বাড়াতে পারে।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
         "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
         "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
         "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
@@ -560,7 +635,7 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
@@ -575,7 +650,7 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
@@ -590,7 +665,7 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
@@ -865,6 +940,51 @@
     ],
     "stocks_gold": [
       {
+        "title": "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win. - The Motley Fool",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0l0RDl6Q2NDWU9YUHU3eHlhMjNER3puVnFyb3RrbHZwR1RLWF9MbzR3RGxVWWxrRndLQVRBMGFyYUNJMjV0amU4aFc2XzloSVQ0VndjU3dPQkV2N0dyMEJLV1lJRmJuX3FYNG9BaFNOTjAxNU5xWTNOSGx0SVVBVGhnanJSZkUwSGhhSm5ySHpRUERqRmNxNWhMVHpJMVFiN3o0elhCb1NZVHhJVWk5NVdGNlZIamo5OVd2d0FsRTc?oc=5",
+        "source": "The Motley Fool",
+        "image": "",
+        "published_ts": 1795942922,
+        "published": "29 Nov, 03:02 PM",
+        "bn_summary": "বাজারে সংশোধন বা দরপতনের সময় আতঙ্কে বিক্রি না করে একটি নির্দিষ্ট বিনিয়োগ সিদ্ধান্তে স্থির থাকা দীর্ঘমেয়াদে লাভজনক হতে পারে বলে বিশ্লেষণটি বলছে। ইতিহাসের উদাহরণ ব্যবহার করে বোঝানো হয়েছে যে disciplined investor-রা পুনরুদ্ধারের সময় বেশি সুবিধা পেতে পারেন।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
+        "title": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’ - TradingView",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNd2kwV3hONVFTalg0d1FQUEtmd2JVT25YbXc3NnIzTXJPemM0eDhSWmlhdVMxcllYRFJYVE1Kd1FCVzlZWElEeVRYWTR0ZUQwSW90aVU3eW9lWkhZSm9LMHJsU3JNTUM2MnBnUnk4VzR0Y3VhOWd0Rm1Qc2tTTHRPbWRVemh0MkpjNEpobjlpdmhPU0lidVNFNjcwOFJpdU14LVV5Rlk3U2RMcVVka3NveTJ4S3ptcGZBU3JhUmdTTk9PR3VsUk9Ebnlvc1dITkliNV9tdDVublVmRWExSjE2ejRVTmJQeHJXQkV6Z2FLQ3RmNjh5aFA5Qks0ZVZDVnBFLXJrMzRtNXZwTXlmaEJuX0tKTWsyQQ?oc=5",
+        "source": "TradingView",
+        "image": "",
+        "published_ts": 1795940334,
+        "published": "29 Nov, 02:18 PM",
+        "bn_summary": "একজন ওয়াল স্ট্রিট কৌশলবিদ সতর্ক করেছেন যে সাম্প্রতিক শেয়ারবাজারের rally টেকসই নাও হতে পারে এবং S&P 500 আবার ৭,০০০-এর কাছাকাছি নামতে পারে। এই পূর্বাভাস বিনিয়োগকারীদের অতিরিক্ত আশাবাদ এড়িয়ে ঝুঁকি ব্যবস্থাপনা ও বাজারের দুর্বলতার দিকে নজর দিতে বলছে।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
+        "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
+        "source": "Livemint",
+        "image": "",
+        "published_ts": 1795938469,
+        "published": "29 Nov, 01:47 PM",
+        "bn_summary": "বিশেষজ্ঞরা মূল্য ৪,৫০০ ডলারের দিকে ওঠার পর সোনার সাম্প্রতিক ঊর্ধ্বগতি দীর্ঘস্থায়ী হবে কি না তা নিয়ে মত দিচ্ছেন। সুদের হার, নিরাপদ সম্পদে চাহিদা ও ভূরাজনৈতিক অনিশ্চয়তা নির্ধারণ করবে এই rally সাময়িক নাকি আরও শক্তিশালী প্রবণতার শুরু।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
         "title": "Gold Price Outlook: Analyst Spots 104-Day Pattern and Predicts Gold Could Reach US$10,000 by 2030 - Kotak Neo",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmtVQWpqd0tDN1pDNThRaGVmQnd2WElmelRzTVhNUng1YUs4dkJOdjluZ0QtWGViblp0N1UxM1VhQjZrSi1raGxWUVM2Q1hTOU9rSWFGSEl4cWMzZzNueE9UVkhaZWZnTVUweHRHNXJmMFRhRjZHRjlXTVZnQUp1eFpMSWtOZTFVWTFTMnVRVQ?oc=5",
@@ -877,7 +997,7 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Indonesia's Antam Gold Price on November 28, 2026: Logam Mulia at IDR 2.51 Million, Pegadaian at IDR 2.55 Million per Gram - BigGo Finance",
@@ -892,7 +1012,7 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Psagot Mutual Funds Ltd. - I.B.I. SAL (4D) LBMA Gold Price AM (IBI-F61.TA) Seasonal returns chart - Yahoo Finance UK",
@@ -907,7 +1027,7 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
@@ -1167,6 +1287,51 @@
     ],
     "ram_hardware": [
       {
+        "title": "New deal today: Lexar's fast 4TB Gen 5 SSD is now 35% off",
+        "summary": "Get a $350 discount on this Lexar 4TB NM1090 Pro SSD in the Cyber Monday stretch, taking its price per gigabyte to just 16¢.",
+        "url": "https://www.tomshardware.com/pc-components/ssds/lexars-fast-4tb-gen-5-ssd-is-now-35-percent-off-this-cyber-monday-usd350-discount-makes-this-high-performance-drive-just-16-cents-per-gb",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/HQmWThFgkS994tinpX29iL-1920-80.jpg",
+        "published_ts": 1795943697,
+        "published": "29 Nov, 03:14 PM",
+        "bn_summary": "Lexar-এর ৪TB Gen 5 NM1090 Pro SSD-তে ৩৫ শতাংশ ছাড় দেওয়া হয়েছে, ফলে দাম প্রায় ৩৫০ ডলার কমে প্রতি গিগাবাইটে খরচ ১৬ সেন্টে নেমেছে। দ্রুত PCIe 5.0 স্টোরেজ প্রয়োজন এমন গেমার বা নির্মাতাদের জন্য এটি বড়容量ের পারফরম্যান্স ড্রাইভ কেনার আকর্ষণীয় সুযোগ।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
+        "title": "Best Cyber Monday Gaming PC Deals live — the best RTX 5090, 5070, and 5060 gaming PCs, and more",
+        "summary": "The best Cyber Monday gaming PC deals already available.",
+        "url": "https://www.tomshardware.com/live/news/cyber-monday-gaming-pc-deals-2026",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/bhaUGbuRSDRWSi8m9qQw6-1920-80.jpg",
+        "published_ts": 1795939399,
+        "published": "29 Nov, 02:03 PM",
+        "bn_summary": "Cyber Monday উপলক্ষে RTX 5090, 5070 ও 5060-সহ বিভিন্ন GPU-যুক্ত gaming PC-তে চলমান সেরা ডিলগুলো একত্র করা হয়েছে। নতুন কম্পিউটার কেনার সময় এই তালিকা বিভিন্ন কনফিগারেশন ও দামের তুলনা করে ভালো value বেছে নিতে সাহায্য করতে পারে।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
+        "title": "Best Cyber Monday Gaming laptop deals live",
+        "summary": "The best Cyber Monday gaming laptops you can already buy ahead of Monday's sales.",
+        "url": "https://www.tomshardware.com/live/news/best-cyber-monday-gaming-laptop-deals",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/JiSnXfEeZGGs8Mk93znvua-1920-80.jpg",
+        "published_ts": 1795937332,
+        "published": "29 Nov, 01:28 PM",
+        "bn_summary": "টমস হার্ডওয়্যার সাইবার মানডের আগেই গেমিং ল্যাপটপের সেরা ডিলের তালিকা প্রকাশ করেছে, যা এখনই কেনা যাবে। এটি গুরুত্বপূর্ণ কারণ ক্রেতারা আনুষ্ঠানিক সেলের আগেই দামে ছাড় পেতে পারেন এবং স্টক শেষ হওয়ার আগে বেছে নিতে পারেন।",
+        "added_at_ts": 1795943855,
+        "expires_at_ts": 1796030255,
+        "batch_label": "03:17 PM BDT",
+        "batch_edition": 48,
+        "is_new": true
+      },
+      {
         "title": "HBM Holdings (SEHK:2142) Jumped, What Is Behind The Move? - Yahoo Finance",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEFlVzhZMjU5dmJ4bXZYWlhzY0NIS2E2aU9ZbUJ6ODFaOHZzQjhxejdHWlFhQ1RCWHNJb1ZzblFTZVVnbWNVU3c5V2xuTUYxQUNUQkpHTS1IaF9xdGtBdDNmc2lXLW90VGFXM2dGM1llUG5uX2g1Z2hfQXRYeXM0bUJCTC1tR0REaUVSRDJkTUxHeG1W?oc=5",
@@ -1179,7 +1344,7 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Micron: Wall Street Is Calling The Peak Too Early - Seeking Alpha",
