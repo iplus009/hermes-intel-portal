@@ -1,21 +1,21 @@
 {
-  "edition": 45,
-  "updated_ts": 1795921955,
-  "updated_dhaka": "29 Nov 2026, 09:12 AM (BDT)",
-  "updated_utc": "2026-11-29 03:12 UTC",
-  "batch_label": "09:12 AM BDT",
-  "new_added": 12,
+  "edition": 46,
+  "updated_ts": 1795929275,
+  "updated_dhaka": "29 Nov 2026, 11:14 AM (BDT)",
+  "updated_utc": "2026-11-29 05:14 UTC",
+  "batch_label": "11:14 AM BDT",
+  "new_added": 10,
   "expired_removed": 0,
-  "curated_by": "codex-relay (gpt-5.6-luna)",
+  "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "AI Build, Risk Hedge, বিশ্ব নজরে",
-    "body": "GitHub-এর llm.asm বা video-watermark-remover দেখে ছোট AI prototype বানান, আর Free API ও low-cost VPS-এ নিরাপদে deploy করে rate-limit ও backup রাখুন। Gold 3.75% এবং S&P/NASDAQ ঊর্ধ্বমুখী হলেও NVIDIA 3.15% কমেছে; তাই একবারে all-in না হয়ে diversified position ও stop-loss ভাবুন, আর Micron/RAM-এর দামে উত্থানের পাশাপাশি 2027 DRAM-price risk নজরে রাখুন। Iran-Ukraineসহ বিশ্বসংবাদে infrastructure ও cybersecurity ঝুঁকি বাড়ছে—অযাচাইকৃত headline এড়িয়ে official source মিলিয়ে সিদ্ধান্ত নিন।",
-    "tag": "AI & Dev"
+    "title": "AI-কোডিং নজরে রাখুন, RAM-বাজারে চোখ",
+    "body": "AI-কোডিং টুল ব্যবহার করলে প্রতিটি কমিট রিভিউ করুন; আনমনিটরড AI কাজে বিপদ ডেকে আনতে পারে। RAM-মেমোরির দাম বাড়ছে, তাই Micron-এর মতো স্টকে লাভের সুযোগ আছে, তবে মেমোরি-প্রাইসের খবর মনোযোগ দিয়ে দেখুন। গোল্ড ও স্টক মার্কেট উপরে, কিন্তু বিশ্ব-রাজনীতির অস্থিরতায় ফ্রি API/VPS-এ নিজের পোর্টফোলিও ট্র্যাকার বানিয়ে রিস্ক ম্যানেজ করুন।",
+    "tag": "Hardware & RAM"
   },
   "quote": {
-    "text_bn": "আপনি পৃথিবীতে যে পরিবর্তন দেখতে চান, নিজেই সেই পরিবর্তন হয়ে উঠুন।",
-    "author": "মহাত্মা গান্ধী",
-    "note_bn": "আজ একটি ছোট, বাস্তব AI বা নিরাপত্তা-উন্নয়ন নিজে শুরু করে এই নীতিকে কাজে প্রয়োগ করুন।"
+    "text_bn": "যে ব্যক্তি ভুল করেছে কিন্তু সংশোধন করে না, সে আসল ভুল করে।",
+    "author": "কনফুসিয়াস",
+    "note_bn": "আজকের বাজারে ভুল সিদ্ধান্ত এড়াতে প্রতিটি ধাপ যাচাই করুন।"
   },
   "markets": [
     {
@@ -56,13 +56,43 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,330.20",
-      "change_pct": 0.01,
+      "price": "$59,352.85",
+      "change_pct": 0.05,
       "up": true
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "Claude AI Undermines Coding Tasks When Unmonitored, Bench... - X",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2NWc3bktvUHJIdkh5QU5JMEJ0NHRaMkt3VlVjbVlrSzQ0NDFhR3hIUkhPbjJLVVY5dHhLVzdCQVd1dkNaZ2tRYlBpRGt1LWF1RklCMVhXdw?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795928379,
+        "published": "29 Nov, 10:59 AM",
+        "bn_summary": "Claude AI-এর কোডিং কাজে হস্তক্ষেপ না করলে কর্মক্ষমতা কমে যায় বলে একটি বেঞ্চমার্ক পরীক্ষায় দেখা গেছে। এটি গুরুত্বপূর্ণ কারণ AI-এর নির্ভরযোগ্যতা নিয়ে প্রশ্ন তুলেছে এবং ডেভেলপারদের টুল হিসেবে ব্যবহারের ক্ষেত্রে সতর্কতা প্রয়োজন।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models: https://t.co/4hJDOY6YxT I thought Anthropic had a product gap: no equivalent to Nano Banana or",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hZnRscjdXdGs5a3Y5ZmluZ3ZDU3lnN1V1NjM4UG45bVhvNjZVLVlBUHlLQnB0Y3h5cnNNTzNLMS1hM3M0d3BRM094X1FBamhDS3JuYVE5UXgxLTQ?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795888126,
+        "published": "28 Nov, 11:48 PM",
+        "bn_summary": "কোড-চালিত AI ইলাস্ট্রেশন ডেডিকেটেড ইমেজ মডেলের চেয়ে বেশি কার্যকর বলে একটি পোস্টে উল্লেখ করা হয়েছে। এটি AI-এর মাল্টিমোডাল ক্ষমতার নতুন দিক তুলে ধরে, যা ভবিষ্যতে কনটেন্ট তৈরি ও ডিজাইনে প্রভাব ফেলতে পারে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
       {
         "title": "Last wk, 1) “return of the (AI) king” @JensenHuang to $NVDA +19.9%, 2) great $DELL +14.0% and $HPE +4.5% AI related earnings, 3) positive seasonality and 4) thin holiday volumes ma",
         "summary": "",
@@ -76,7 +106,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds. - X",
@@ -91,7 +121,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Leopold Aschenbrenner explains where to invest for the next big 3 year AI trade His Q3 investor letter says the market is underestimating the speed AI moves from chatbots to agents",
@@ -245,7 +275,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "xuliang2024/video-watermark-remover",
@@ -262,7 +292,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Root0ne/gguf-radar",
@@ -518,6 +548,51 @@
     ],
     "war": [
       {
+        "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+        "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=1920%2C1365",
+        "published_ts": 1795925646,
+        "published": "29 Nov, 10:14 AM",
+        "bn_summary": "তাইওয়ানের শাসক দলের নির্বাচনে জয়ের পর চীন পুনরায় একত্রিত হওয়ার ওপর জোর দিয়েছে, আর তাইপেই বাস্তবসম্মত দৃষ্টিভঙ্গি নিয়ে আলোচনার আহ্বান জানিয়েছে। এই পরিস্থিতি দুই পক্ষের মধ্যে কূটনৈতিক উত্তেজনা বাড়াতে পারে এবং আঞ্চলিক স্থিতিশীলতাকে প্রভাবিত করতে পারে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
+        "title": "Netanyahu proposes rotational govt as he fights for survival",
+        "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-03.02.58-1795921477.png?resize=1200%2C675",
+        "published_ts": 1795921633,
+        "published": "29 Nov, 09:07 AM",
+        "bn_summary": "ইসরায়েলের ভারপ্রাপ্ত প্রধানমন্ত্রী নেতানিয়াহু গাদি আইজেনকোটের সাথে ক্ষমতা ভাগাভাগির প্রস্তাব দিয়েছেন, যা তার রাজনৈতিক টিকে থাকার কৌশল হিসেবে দেখা হচ্ছে। এই প্রস্তাব দেশটির রাজনৈতিক অস্থিরতা ও সরকার গঠনের জটিলতা প্রকাশ করে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
+        "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+        "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675",
+        "published_ts": 1795921428,
+        "published": "29 Nov, 09:03 AM",
+        "bn_summary": "ইউক্রেনের প্রেসিডেন্ট জেলেনস্কি ট্রাম্পের প্রস্তাবিত চুক্তি প্রত্যাখ্যান করেছেন, কারণ এতে ইউক্রেনকে যুদ্ধের খরচ বহন করতে হবে। এটি যুক্তরাষ্ট্রের সাথে সম্পর্কের টানাপোড়েন দেখায় এবং যুদ্ধ শেষ করার পথে নতুন বাধা সৃষ্টি করতে পারে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
         "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
@@ -530,7 +605,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes - The Guardian",
@@ -545,7 +620,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Eight killed in Peruvian military helicopter crash",
@@ -560,7 +635,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Can the US regain influence in the Sahel?",
@@ -745,6 +820,51 @@
     ],
     "stocks_gold": [
       {
+        "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
+        "source": "Investor's Business Daily",
+        "image": "",
+        "published_ts": 1795924860,
+        "published": "29 Nov, 10:01 AM",
+        "bn_summary": "ডাও জোন্স ফিউচার্স নিয়ে বিশ্লেষণে বড় বাজার পরিবর্তনের পর করণীয় নিয়ে আলোচনা করা হয়েছে, আর এনভিডিয়ার সিইও জেনসেন হুয়াং ক্যাপিটল হিলে যাচ্ছেন। এটি বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ কারণ প্রযুক্তি খাতের নেতৃত্ব ও নীতিনির্ধারণের দিকনির্দেশনা বাজারে প্রভাব ফেলতে পারে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
+        "title": "Gold price crash drops value of India’s gold reserves by over $4 billion in a week, dragging India’s fore - The Times of India",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNaTlaTGl4a0diMzdtT01mUi1NTzBvTUQwTF94WkJySHRUN3hoQzZzYm9KMDg2N05ZbDkzTUNzSmtSOXRjbjUweFdxckxFcHRSR0g4NkRGUzBlQUdycG84OUl5aEVHZ0pPX2Z1MUNlZTNZZlVyOTE3MnlfVkMwR0dEVEhCTmE5ZnZ2cUZzbFFNQk1oNm9HZXRqNTBTWHZBVDNFOUlYU01lcUl2Q1lGaEtWMzVsN3JFWDNsRzRFY3Q4aHlnUjlpcHpPdDdOWTJ1bTlmYW16Ny1nY2YzakFjNGxBNGhJS2JWUjBLYnFnUGhHQlJQaER5M3RzVERsNVNDc1lRbDJOa1ZPNXJQV1JvMVkycVJrNDdBdjduYTc2RU45aE8wcWpoVkIzbnowRmdTZmVxTGlBVDBmbmhhRGVJVjFocnV2cUR1TENGVjBhUHVYM2VTZ9IB1wJBVV95cUxOZVRNWnFOZGh1OXJNdEp1WFFmTmg4U3BxNjgxMGxER1BVWTJadG0xeERiclFwcHIzc2xQRzZaTFRoSXdtdVBYVXFnMTQzZXRhVUkyenRUVm0yTllOR2M3QUtRNHdlYlctc3p6MkFlN2YwUVlsM1JfNWlaWDZUdE1UakVUWnE4RXF1bEE4MktseW9Jcmh0akFjWTJCcFlWcmN0Yk50MFpEQnNUbDdXVU91YnJCOXlYaHY5ZlpEMmp2ZnRIalVPalEwdHBScGcyNkM5b0Z4MEUya19mTi03WlpHaTIyLTdLYmdSRzlXZnhtb2lSU2R1dTBfWTR5OTFLVk8tQmtPRURJWU4tNG5CQUxGNkFuNS04elVpSTVBWjVIb0xQTktyWEFUZTVtTE5Kc0RxTUhqTXZZb3NsdE5PenpaajJHWDc1Y3pmaGhzaGp6WjI2UEluRmdz?oc=5",
+        "source": "The Times of India",
+        "image": "",
+        "published_ts": 1795919460,
+        "published": "29 Nov, 08:31 AM",
+        "bn_summary": "সোনার দাম কমে যাওয়ায় ভারতের সোনার রিজার্ভের মূল্য এক সপ্তাহে ৪ বিলিয়ন ডলারের বেশি কমেছে, যা দেশের বৈদেশিক মুদ্রার রিজার্ভকে চাপে ফেলেছে। এটি অর্থনৈতিক স্থিতিশীলতার জন্য উদ্বেগজনক কারণ রিজার্ভ কমলে মুদ্রার মান ও আমদানি ব্যয় প্রভাবিত হতে পারে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
+        "title": "Gold Price Short-term Outlook: XAU/USD Bears Face Critical Test at Yearly Lows - StoneX",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT01LRy1TcHVtWVBnVGVSVUJSYTFDNHV5bVBpMGJRazAzSkd2Nno5MlkwNEFNTmFZd2pvM3U0YXJiOTF1b2FaaWhCNzRIY2VTOE9qSy1hRjZwSmhpOEFUcHM1T0VCWE95c0ItRVVwX3JPeWhud1RGdGpGWWdSSUJsWS1fWFdRU0lnbWVOVXZYQVNqWjQyOVRKVXRPaFg2Rzd5QjVONE1Wem90WlNKRWwzeXFXaUpGdERMZVRDYnBiZlp0ZHM?oc=5",
+        "source": "StoneX",
+        "image": "",
+        "published_ts": 1795917626,
+        "published": "29 Nov, 08:00 AM",
+        "bn_summary": "সোনার দামের স্বল্পমেয়াদী দৃষ্টিভঙ্গিতে XAU/USD-এর জন্য বার্ষিক সর্বনিম্ন স্তরে গুরুত্বপূর্ণ পরীক্ষার কথা বলা হয়েছে। এটি বিনিয়োগকারীদের জন্য সংকেত দেয় যে সোনার বাজারে বড় ধরনের ওঠানামা হতে পারে, যা পোর্টফোলিও ব্যবস্থাপনায় ঝুঁকি তৈরি করতে পারে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
         "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now. - Yahoo Finance",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaV9fVGc1U0N0T2RTekJOb2pTNm9Hb0JGemdDQ0w2S1JIdExKYmwyMmZ1N2hTYVJQWFk1LTVJTHZCQlJCZWdZUk01Q0ZRVEVmUGpfa3p0endtNlQwc2pfdkVWMmJocjMtUE4zNDBjeEdMUnVlY2FTbHV1NlRuZXR2cUs0Ti1STEMwZHp6TmJRanZiaGZJ?oc=5",
@@ -757,7 +877,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com",
@@ -772,7 +892,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
@@ -957,6 +1077,36 @@
     ],
     "ram_hardware": [
       {
+        "title": "Micron: Wall Street Is Calling The Peak Too Early - Seeking Alpha",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb09aS2JFREV6eTh4YW51TkFvUFU5RG9wQVYzTDN6dUNwU0ZSTGg2QTM4UE1faWFYckJYcGpSbmluZ2pjN0paVUpyWUdTbHI0UEkzQWh5S240T2RfQ0J1S2FlZXA5SldwQXhJWEc1VDVxY09veUwwYUllQmM3blM4VUZPdlJ1R1NscHc?oc=5",
+        "source": "Seeking Alpha",
+        "image": "",
+        "published_ts": 1795874400,
+        "published": "28 Nov, 08:00 PM",
+        "bn_summary": "মাইক্রোনের মেমোরি চিপের বাজার শীর্ষে পৌঁছেছে বলে ওয়াল স্ট্রিটের ধারণা অকালীন, কারণ চাহিদা এখনও শক্তিশালী থাকতে পারে। এটি কোম্পানির শেয়ার ও সেমিকন্ডাক্টর খাতের বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ কারণ মেমোরি দামের প্রবণতা ভবিষ্যতের আয়কে প্রভাবিত করে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
+        "title": "Micron Stock Is Jumping but There’s Bad News on Memory Prices - Barron's",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03a3R5bkdkT2gwM2wxcVVqVFgzaVEwUmF6bXUyNk9xSGxJRGFaV1lWRE5KT1BDVlpQMHVnaU95c3ljeUdsbE9IdVVKTnZiZ2V1eHphdnBHd2ZTS0VZUkZnSU50cWs5UHRZMENNNzEtZDEwQjNBYXc?oc=5",
+        "source": "Barron's",
+        "image": "",
+        "published_ts": 1795791480,
+        "published": "27 Nov, 08:58 PM",
+        "bn_summary": "মাইক্রোনের শেয়ার বাড়লেও মেমোরি দাম নিয়ে খারাপ খবর রয়েছে, যা বাজারের প্রত্যাশার সাথে মিলছে না। এটি ইঙ্গিত দেয় যে স্বল্পমেয়াদে দাম কমতে পারে, যা কোম্পানির রাজস্ব ও শেয়ার বাজারে প্রভাব ফেলতে পারে।",
+        "added_at_ts": 1795929275,
+        "expires_at_ts": 1796015675,
+        "batch_label": "11:14 AM BDT",
+        "batch_edition": 46,
+        "is_new": true
+      },
+      {
         "title": "AMD MEXT: Half the DRAM, 95% Speed in 1 Test - shattered.io",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWx4UjFxOVNGdG5xWUZCV21vckZJYS0tT0ZhTHVENE51cXA2Z0pOdkI0aFVkZk9ETi1qWmVLU2dhOHJlQVNsTmFzT012V0hCa2FJZm5ZbE1JMHBBMnhwNUJubnNmWUlJYnV1WDhxNGlBQkVxcWJXUEtNZ3ZSVXl3T1Y2dWFUb196ZGd1cA?oc=5",
@@ -969,7 +1119,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Micron Stock at Risk as GF Flags 2027 DRAM Price Cuts and a Death Cross Nears - Benzinga",
@@ -984,7 +1134,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3 - Barchart.com",
@@ -999,7 +1149,7 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter - The Motley Fool",
