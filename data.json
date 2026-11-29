@@ -1,21 +1,21 @@
 {
-  "edition": 52,
-  "updated_ts": 1795973016,
-  "updated_dhaka": "29 Nov 2026, 11:23 PM (BDT)",
-  "updated_utc": "2026-11-29 17:23 UTC",
-  "batch_label": "11:23 PM BDT",
-  "new_added": 12,
-  "expired_removed": 0,
-  "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
+  "edition": 53,
+  "updated_ts": 1795980336,
+  "updated_dhaka": "30 Nov 2026, 01:25 AM (BDT)",
+  "updated_utc": "2026-11-29 19:25 UTC",
+  "batch_label": "01:25 AM BDT",
+  "new_added": 10,
+  "expired_removed": 17,
+  "curated_by": "codex-relay (gpt-5.6-luna)",
   "advice": {
-    "title": "সোনার দামে উত্থান, AI-তে সতর্ক থাকুন",
-    "body": "সোনার দাম বাড়লেও GLD আউটফ্লো দেখে লাভ বুক করুন। NVDA পড়ল, কিন্তু RAM সেক্টরে Micron-এর সাথে 128GB DDR5 ডিল আছে — কেনার আগে দরকার যাচাই করুন। AI টুল বন্ধ হওয়ার ঝুঁকি এড়াতে নিজের কোড GitHub-এ রাখুন।",
-    "tag": "Market & Gold"
+    "title": "সিগন্যাল বুঝে স্মার্ট এগোন",
+    "body": "AI প্রজেক্টে GitHub-এর ওপেন-সোর্স মডেল ও ফ্রি API দিয়ে ছোট MVP বানিয়ে কম খরচের VPS-এ ডেপ্লয় করুন, তবে GTA VI-তে generative AI ব্যবহারের দাবি যাচাই না করে বিশ্বাস করবেন না। Gold 3.75% ও S&P 500 1.34% ওপরে থাকলেও NVIDIA 3.15% নেমেছে, Micron RAM 2.72% উঠেছে—তাই একসঙ্গে সব কিনবেন না; যুদ্ধ-ঝুঁকির খবরে নগদ резерв ও বৈচিত্র্য বজায় রাখুন।",
+    "tag": "AI & Dev"
   },
   "quote": {
-    "text_bn": "তুমি দেখো এবং বলো 'কেন?' কিন্তু আমি এমন জিনিসের স্বপ্ন দেখি যা কখনো ছিল না, এবং বলি 'কেন নয়?'",
-    "author": "জর্জ বার্নার্ড শ",
-    "note_bn": "আজকের বাজারে নতুন সুযোগ দেখে 'কেন নয়' বলে এগিয়ে যান, তবে ঝুঁকি মাপতে ভুলবেন না।"
+    "text_bn": "জীবনে ভয় পাওয়ার কিছু নেই, কেবল বোঝার আছে।",
+    "author": "মেরি কুরি",
+    "note_bn": "আজ ভয়ের বদলে ডেটা, খরচ ও ঝুঁকি বুঝে একটি ছোট পদক্ষেপ নিন।"
   },
   "markets": [
     {
@@ -56,13 +56,28 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,792.38",
-      "change_pct": 0.79,
+      "price": "$60,358.85",
+      "change_pct": 1.75,
       "up": true
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "Take Two CEO confirms there was no generative AI used in the development of Grand Theft Auto VI - X",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82Ry1EMmlqNWhyNU5FRHp6ZmdKR3E1S0RPNHdHQ0s1ay1yMldBZzBOZ1VMOWI3Zk5faWlBMFdLQkNCanA2cUdNb1ZKS05hTnloMmhpVjFlNnlwV0tsYU43UlRCSQ?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795967100,
+        "published": "29 Nov, 09:45 PM",
+        "bn_summary": "Take Two-এর CEO নিশ্চিত করেছেন যে GTA VI-এর ডেভেলপমেন্টে কোনো generative AI ব্যবহার করা হয়নি। এটি গুরুত্বপূর্ণ কারণ গেমিং ইন্ডাস্ট্রিতে AI-এর ভূমিকা নিয়ে উদ্বেগের মধ্যে এই ঘোষণা ঐতিহ্যবাহী গেম নির্মাণের প্রতি আস্থা বাড়ায়।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
       {
         "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
         "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
@@ -76,7 +91,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Yes I used AI to blur some family photos and protect privacy on social media. Here's the original picture with just those photos blocked out. And yes the vent is really like that. ",
@@ -91,7 +106,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "why would you ai generate a picture of yourself watching football with your dad - X",
@@ -287,51 +302,6 @@
         "batch_label": "03:06 AM BDT",
         "batch_edition": 42,
         "is_new": false
-      },
-      {
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-        "source": "TechCrunch",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
-        "published_ts": 1795888007,
-        "published": "28 Nov, 11:46 PM",
-        "bn_summary": "Apple-এর বিরুদ্ধে মামলা করে OpenAI পাল্টা অভিযোগ করেছে যে Apple বিভিন্ন vendor-কে বেআইনিভাবে চাপ দিয়ে প্রতিযোগিতা সীমিত করছে। এই বিরোধ চলতে থাকলে অ্যাপ স্টোরে AI অ্যাপের বিতরণ, ব্যবসায়িক অংশীদারিত্ব এবং দুই প্রতিষ্ঠানের বাজারক্ষমতা প্রভাবিত হতে পারে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "source": "TechCrunch",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
-        "published_ts": 1795874400,
-        "published": "28 Nov, 08:00 PM",
-        "bn_summary": "Sakana AI জাপানের নিজস্ব AI মডেল তৈরি করে শুধু national security নয়, দেশের শিল্প ও প্রযুক্তিগত প্রতিযোগিতাও শক্তিশালী করতে চায়। এর গুরুত্ব হলো বিদেশি মডেলের ওপর নির্ভরতা কমিয়ে জাপানি ভাষা, শিল্পক্ষেত্র ও অর্থনীতির জন্য উপযোগী AI অবকাঠামো গড়ে তোলা।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "The most important assumption in the SALP letter is that RSI creates an oligopoly at the frontier with real pricing power. TLDR; market structure at the frontier might be the singl",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfTmVJTTdfNFV6VDN2YnluMXhCaS1acVVFWWVOQ1UxNDBXUGRuUUZKelZYb0pVeVAwS0dmQ0JiMHZ6aUNjUWhfRUNKTVV5WkxWT085dU1RS1Q1WXgwRXJxT2pR?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795872900,
-        "published": "28 Nov, 07:35 PM",
-        "bn_summary": "SALP চিঠির মূল অনুমান হলো frontier AI-তে recursive self-improvement বা RSI ঘটলে অল্প কয়েকটি প্রতিষ্ঠান দীর্ঘমেয়াদি প্রযুক্তিগত সুবিধা পেয়ে oligopoly গঠন করবে। তখন তাদের মডেল ও compute-এর ওপর pricing power বাড়তে পারে, যদিও পোস্টটির সংক্ষিপ্ত অংশে এই দাবির প্রমাণ বা বিস্তারিত ব্যাখ্যা নেই।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
       }
     ],
     "github": [
@@ -350,7 +320,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "nexu-io/opengame",
@@ -572,57 +542,6 @@
         "batch_label": "03:06 AM BDT",
         "batch_edition": 42,
         "is_new": false
-      },
-      {
-        "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-        "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-        "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/Red2076-arch/waifu2x-image-upscaler-windows",
-        "stars": 1117,
-        "language": "C++",
-        "published_ts": 1795792676,
-        "published": "2026-11-27",
-        "bn_summary": "waifu2x-image-upscaler-windows হলো Windows-এর জন্য বিনামূল্যের AI image upscaler ও photo denoiser, যা Vulkan GPU acceleration এবং ncnn neural network ব্যবহার করে। ফলে ব্যবহারকারীরা স্থানীয়ভাবে ছবি বড় ও পরিষ্কার করতে পারেন, cloud-এ ফাইল না পাঠিয়েই দ্রুত ফল পাওয়ার সম্ভাবনা থাকে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "sol1560/Captae",
-        "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-        "url": "https://github.com/sol1560/Captae",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/sol1560/Captae",
-        "stars": 554,
-        "language": "Rust",
-        "published_ts": 1795714127,
-        "published": "2026-11-26",
-        "bn_summary": "Captae macOS, Windows ও Linux-এর জন্য local media downloader এবং library, যার সঙ্গে browser extension ও AI assistant-এর জন্য MCP server রয়েছে। এটি বিভিন্ন উৎস থেকে মিডিয়া নামানো, সংগঠিত করা এবং AI-কে সেই লাইব্রেরির সঙ্গে কাজ করানোর সুবিধা একত্র করে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "51bodila/Gemini-TradingAgents",
-        "summary": "Trending open-source repository on GitHub",
-        "url": "https://github.com/51bodila/Gemini-TradingAgents",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/51bodila/Gemini-TradingAgents",
-        "stars": 270,
-        "language": "Python",
-        "published_ts": 1795646849,
-        "published": "2026-11-25",
-        "bn_summary": "Gemini-TradingAgents একটি open-source trading project, যা Gemini-ভিত্তিক AI agent ব্যবহার করে বাজার বিশ্লেষণ বা trading workflow সহায়তা করার লক্ষ্য রাখে। Repository-টি trending হওয়ায় বোঝা যায় AI ও algorithmic trading-এর সংযোগে আগ্রহ বাড়ছে, তবে বাস্তব বিনিয়োগের আগে এর accuracy ও ঝুঁকি যাচাই জরুরি।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
       }
     ],
     "free_deals": [
@@ -700,39 +619,54 @@
         "batch_label": "03:06 AM BDT",
         "batch_edition": 42,
         "is_new": false
-      },
-      {
-        "title": "Kimi just announced free API credits for scientific research, and honestly, this is exactly what the AI industry should be doing. They are giving researchers access to their latest",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80RkpQbG95NlNkZy1hN2VfLTFtMlZ5UTdHeWZ0SEpoNEpubmhrYTJUbWxQUlppbmFMVmlwbTV1TW5iVW52UHViaGhyVkZ3M1ZnOEZEaUI4QVJrU3dYSlkxOQ?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795806395,
-        "published": "28 Nov, 01:06 AM",
-        "bn_summary": "Kimi বৈজ্ঞানিক গবেষণার জন্য free API credits দেওয়ার ঘোষণা করেছে বলে পোস্টটিতে দাবি করা হয়েছে। এমন সুবিধা গবেষকদের API খরচ কমিয়ে experiment ও prototype চালাতে সাহায্য করতে পারে, তবে eligibility, credit limit এবং অফারের শর্ত আলাদা করে যাচাই করা দরকার।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "12 Python libraries for free market data everyone should know: - X",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xTWl1TWhkcE9YMGR1ZzZFeUN4ZWhIZGlZTW13c1BLaTFMN3FvRjF0S1F3WF9vdjlOQklEVG92Wi1rVkszc3ZJYkZqc0NiVjNZeDZFZUxUd3d0Tkx2OXpfTUlfc1Q?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795698845,
-        "published": "26 Nov, 07:14 PM",
-        "bn_summary": "পোস্টটি free market data পাওয়ার জন্য ১২টি Python library-এর তালিকা দেওয়ার কথা বলছে। এগুলো ব্যবহার করে developer-রা কম খরচে market analysis বা trading prototype বানাতে পারেন, কিন্তু data coverage, rate limit এবং licensing প্রতিটি library-র ক্ষেত্রে আলাদা হতে পারে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
       }
     ],
     "war": [
+      {
+        "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure - Politico",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3pEb3o5Z3QxdGZhblJiXzhoUGRLT0VMYzdtYkppVjlFdmhsaENmbjYzaTN1SlpZRmV4ZFB1d3dJLUN3UkVIbm1RZzM0ZjZqblBkRW1aQ1ZDVi0wVTM5NVVidGpDcnZ3VUtRb1N0RzlVYzlZd09NTDBQdW9GTDFWR0Zzb0ZjRUdvNzVtZ2pfNXJPVGYxNzF1b1BMdW10bktnY0tFNC1n?oc=5",
+        "source": "Politico",
+        "image": "",
+        "published_ts": 1795977000,
+        "published": "30 Nov, 12:30 AM",
+        "bn_summary": "নবনির্বাচিত ডেমোক্র্যাটিক ভেটেরানরা ইরান যুদ্ধ বন্ধ এবং হেগসেথের মেয়াদ শেষ করার আহ্বান জানিয়েছেন। এটি প্রতিরক্ষা নীতিতে সম্ভাব্য পরিবর্তন এবং দলীয় চাপের ইঙ্গিত দেয়, যা প্রশাসনের সিদ্ধান্তে প্রভাব ফেলতে পারে।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
+      {
+        "title": "US military says it disabled another ship that tried to breach naval blockade on Iranian ports - Alabama Daily News",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdXphZGxRemg3OUJGM2ZxLUFBcm5nZVg2WEFqemlaR3Zld0ZQeHBINTh2NzNDc01xRlpIUmttQ0FvSkdQNG4tT2FYRUJ3aUt5b1FBb2tGdVZCX2FUV3Ntc0tuNmJ5TERkRE4tY3RHVGNZMVV6cUR2ZWVoM2o3b0lsQ3Q3bnR2T0RuT0lSbzNyeEhxdHZwNm8xV3hpYlMxdWh5el91aTBpRVFsLXBvMWJvQ3lha0RJQ0lhOEIw?oc=5",
+        "source": "Alabama Daily News",
+        "image": "",
+        "published_ts": 1795976677,
+        "published": "30 Nov, 12:24 AM",
+        "bn_summary": "মার্কিন সামরিক বাহিনী ইরানি বন্দরগুলোর নৌ অবরোধ ভাঙার চেষ্টা করা আরেকটি জাহাজকে অক্ষম করেছে। এটি ইরানের ওপর নিষেধাজ্ঞা প্রয়োগ এবং অঞ্চলে ক্রমবর্ধমান সামরিক উত্তেজনা দেখায়।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
+      {
+        "title": "Myanmar air raids kill at least 70 civilians, including children",
+        "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0c4d2df1b2-1795968302.jpg?resize=1920%2C1440",
+        "published_ts": 1795973573,
+        "published": "29 Nov, 11:32 PM",
+        "bn_summary": "মিয়ানমারের সামরিক বাহিনীর বিমান হামলায় কমপক্ষে ৭০ জন বেসামরিক নাগরিক নিহত হয়েছে, যার মধ্যে শিশুও রয়েছে; বিবাহের অনুষ্ঠান, আবাসিক এলাকা এবং একটি স্কুলও লক্ষ্যবস্তু ছিল। এই ঘটনা দেশটিতে ক্রমবর্ধমান সহিংসতা ও মানবিক সংকটকে আরও প্রকট করে তুলেছে।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
       {
         "title": "Canadian FM: We’re entering this new world in a position of strength",
         "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
@@ -746,7 +680,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Israeli settlers assault Spanish journalist as troops stand by",
@@ -761,7 +695,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
@@ -776,7 +710,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
@@ -1227,54 +1161,54 @@
         "batch_label": "03:06 AM BDT",
         "batch_edition": 42,
         "is_new": false
-      },
-      {
-        "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
-        "summary": "Saturday night's offer comes after Netanyahu proposed a shared rotating premiership with Eisenkot.",
-        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af6a665-1794549349.jpg?resize=1200%2C675",
-        "published_ts": 1795891732,
-        "published": "29 Nov, 12:48 AM",
-        "bn_summary": "ইসরায়েলের Eisenkot প্রধানমন্ত্রী Netanyahu-কে তাৎক্ষণিক আলোচনার প্রস্তাব দিয়েছেন, যাতে Netanyahu-র shared rotating premiership পরিকল্পনা বাস্তব ও আন্তরিক কি না তা পরীক্ষা করা যায়। এই প্রস্তাব ইসরায়েলের রাজনৈতিক নেতৃত্বের ভেতরের মতবিরোধ প্রকাশ করে এবং গ্রহণ করা হলে ক্ষমতা ভাগাভাগি নিয়ে আলোচনার পথ খুলতে পারে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-        "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-        "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440",
-        "published_ts": 1795889170,
-        "published": "29 Nov, 12:06 AM",
-        "bn_summary": "রাশিয়া ও ইউক্রেন উভয় পক্ষের হামলায় energy infrastructure ক্ষতিগ্রস্ত হয়েছে এবং মোট ১০ জন নিহত হওয়ার খবর পাওয়া গেছে। সংঘাতের পঞ্চম বার্ষিকী ঘনিয়ে আসায় নিয়মিত missile, drone ও hybrid attack বিদ্যুৎ সরবরাহ এবং সাধারণ মানুষের নিরাপত্তার ওপর চাপ আরও বাড়াচ্ছে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "Dozens reported killed in series of Myanmar air attacks",
-        "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-        "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b0154c98b-1795883348.jpg?resize=1920%2C1440",
-        "published_ts": 1795886968,
-        "published": "28 Nov, 11:29 PM",
-        "bn_summary": "মিয়ানমারে বিয়ের অনুষ্ঠান, স্কুল, মঠ, বাজার ও বাস্তুচ্যুতদের শিবিরে ধারাবাহিক বিমান হামলায় কয়েক ডজন মানুষ নিহত হয়েছে বলে খবর পাওয়া গেছে। বেসামরিক স্থাপনাগুলোতে হামলার এই অভিযোগ দেশটির চলমান সংঘাতের মানবিক বিপর্যয় আরও গভীর হওয়ার ইঙ্গিত দেয়।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
       }
     ],
     "stocks_gold": [
+      {
+        "title": "Khanna denies knowing Huang allegations before selling Nvidia stock - The Hill",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUtxNHF6ZUw5ZnFxdUNOcUhTSWFxNHdlcXltel9vM1VOWGpmTHRYbEZETUFxYTlOQ0lHVENmMUc4ZmN0OVQ5LVlDeHRtSjd0bUN3bi1xeGFsWWRhOTNjVHM1X29fa25ieUNpU3pyN1FKbV91TGttaVBrVzRnd3JicUxEOHByQlHSAYwBQVVfeXFMTWdGUjBLWUVVMk9HOHRpdEZjaklQWkFmZnF4Q09sUC1qUVNYSHBwOWpCcDlMZDZkS3g0VEtpa1JwOXRoZGJpZ3B1SVl2Ym9JR0FudGw3cDBGWkRWam5BOGN6d2VmclBlTnVta0s4LVN1VmJBM1g3S2MwbDZLc3pwZmdfbFhXS0s1aExZNTY?oc=5",
+        "source": "The Hill",
+        "image": "",
+        "published_ts": 1795974900,
+        "published": "29 Nov, 11:55 PM",
+        "bn_summary": "খান্না এনভিডিয়া স্টক বিক্রির আগে হুয়াং-এর অভিযোগ সম্পর্কে জানার কথা অস্বীকার করেছেন। এই বিষয়টি ইনসাইডার ট্রেডিং তদন্ত এবং রাজনৈতিক নৈতিকতা নিয়ে প্রশ্ন তুলেছে, যা বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
+      {
+        "title": "OANDA:XAUUSD Chart Image by Elite_Market_GOLD_Club - TradingView",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kdWFCRGdZRHNzYWIwRDU5azhTUzNSNEhKNU0ySm9CR3VsUXhDY18yNm8xZXdwbDY1ZDRFZnREWW55bkN4N3g3dm5kZW00cFE?oc=5",
+        "source": "TradingView",
+        "image": "",
+        "published_ts": 1795974598,
+        "published": "29 Nov, 11:49 PM",
+        "bn_summary": "এটি TradingView-এ Elite_Market_GOLD_Club-এর XAUUSD চার্ট, যা সোনার দামের প্রযুক্তিগত বিশ্লেষণ দেখায়। বিনিয়োগকারীরা নিরাপদ আশ্রয়স্থল হিসেবে সোনার গতিবিধি বুঝতে এই চার্ট ব্যবহার করতে পারেন।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
+      {
+        "title": "4 big things we're watching in the stock market in the week ahead - CNBC",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVFxZ19PZFpzR1RzcVVaZUZKM2FxZnZRYTV0M3NtcnhhN05iR3pRTi1vaFh3OFI3TDQ5dG1tUHYxVVFzWGVlVGZHMVNBTGFucnp0MV9Oc2RPMllHYTZhVU80dTJqWEJqS3haMFRaTGIxVTlhcFZZV0tkdDdrc1RKV2NIR0FjTWZZdW9MMGR3cnR6ZDF1TTFRRmc0RkdUYzU0TFJ6SVNmbWhocWpudGd6ZlZmM2pGZw?oc=5",
+        "source": "CNBC",
+        "image": "",
+        "published_ts": 1795967359,
+        "published": "29 Nov, 09:49 PM",
+        "bn_summary": "CNBC আগামী সপ্তাহে স্টক মার্কেটে নজর রাখার মতো ৪টি বড় বিষয় তুলে ধরেছে। বাজারের অস্থিরতার মধ্যে বিনিয়োগকারীদের জন্য এই তথ্য গুরুত্বপূর্ণ দিকনির্দেশনা দিতে পারে।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
       {
         "title": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts - Benzinga",
         "summary": "",
@@ -1288,7 +1222,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Gold Analysis: Is the XAU/USD Recovery Running Out of Steam? - StoneX",
@@ -1303,7 +1237,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Nvidia Stock Fell Nearly 33% Without Jensen Huang, Then Jumped 35% on His Return - Yahoo Finance",
@@ -1318,7 +1252,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say - Livemint",
@@ -1754,54 +1688,54 @@
         "batch_label": "03:06 AM BDT",
         "batch_edition": 42,
         "is_new": false
-      },
-      {
-        "title": "Gold price crosses Tk 200,000 per bhari again - New Age BD",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1F0dzRTVHVqc25VMzlGbHN4bW9kYW9VQW9aUGgzMjUtZ0Z6Tk5iTF9YOXpyVGZBQ0kyODhaN2lyYWJNaFVsSUFRTm5XN3NRbUtoZ19NM2dUeTVTWTFsZEtXU0Z5akFNVGNwZlBhYmFnM1E5cFQ2S3BkeTV6VzlBWnJTM001T3hWRmx2Zk9OSkR3dlpKRDZVN1hhVXBtU3BTN2xB?oc=5",
-        "source": "New Age BD",
-        "image": "",
-        "published_ts": 1795890151,
-        "published": "29 Nov, 12:22 AM",
-        "bn_summary": "বাংলাদেশে প্রতি ভরি সোনার দাম আবার ২ লাখ টাকার সীমা পেরিয়েছে। এতে গয়না কেনা আরও ব্যয়বহুল হবে এবং সঞ্চয়কারী ও স্বর্ণ ব্যবসায়ীদের ওপর বাজারদরের প্রভাব বাড়বে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "Stock Market Week Ahead: Follow Throughs And Footholds - Investor's Business Daily",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnR4VE9Ga2RGdWx2S3oxWkhKRjdBajFGYzZqVVd4UUZnT1hEay0tUktCX0RUaWhocFhRWlZ4ZG1tWm9LaC1GRlZYd1RHNk5CZDl6YjBuQ252NXE1TUJNUXVTNGVXcDVuRkJIRVAzbzBtMF9FSTRRUXNJQzdySUhPOTFlN1g0RXZYdW1yX2wzSGw1bEZJSTUxNTAwTGxwRXVXQjNHclRfMjVjOVFpT045OA?oc=5",
-        "source": "Investor's Business Daily",
-        "image": "",
-        "published_ts": 1795885140,
-        "published": "28 Nov, 10:59 PM",
-        "bn_summary": "আগামী সপ্তাহে বিনিয়োগকারীরা শেয়ারবাজারের সাম্প্রতিক উত্থান টেকসই হচ্ছে কি না এবং নতুন কেনার সুযোগ তৈরি হচ্ছে কি না, সেদিকে নজর রাখবেন। বাজারের দিক নির্ধারণে কোম্পানির ফলাফল, অর্থনৈতিক তথ্য ও মূল্যস্তর গুরুত্বপূর্ণ ভূমিকা রাখতে পারে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "Nasdaq Turns Red For The Year - WSJ",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaUhWLVdDQi05aHVLU1hiMkdFRnIyYmNObm9fNV93R3Z5ZEt1b0QzTHdUSmVJOWZaNGlheDdnckJWNWNKcW5zNkMtOUJHWmg3Q1hNUkFyTUwxSFNlMUVacV95dGllbkM1MlUxV2FlUVl3YmRMdXpjdWxWemV1Zw?oc=5",
-        "source": "WSJ",
-        "image": "",
-        "published_ts": 1795883420,
-        "published": "28 Nov, 10:30 PM",
-        "bn_summary": "Nasdaq সূচকটি চলতি বছরে প্রথমবারের মতো সামগ্রিকভাবে লোকসানের অঞ্চলে নেমেছে। প্রযুক্তি শেয়ারে বিক্রি বাড়লে বিনিয়োগকারীদের ঝুঁকি নেওয়ার আগ্রহ কমতে পারে এবং বাজারে অস্থিরতা বাড়তে পারে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
       }
     ],
     "ram_hardware": [
+      {
+        "title": "HP Omen 35L gaming desktop with RTX 5080 and 64GB of RAM is $3,000 off",
+        "summary": "Snag HP's Omen 35L Gaming Desktop for $3,000 on Black Friday/Cyber Monday, now just $3,499. You get a Core Ultra i9-285K, 64GB DDR5, an RTX 5080 16GB, and 2TB storage. It's an awesome price for a potent gaming system.",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/hp-omen-35l-gaming-desktop-with-rtx-5080-and-64gb-of-ram-is-usd3-000-off-deep-46-percent-discount-makes-this-285k-based-system-one-of-the-best-5080-prebuilt-deals-at-usd3-499-99",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/QsaonHrwszdxnP8VScLsLM-1920-80.png",
+        "published_ts": 1795979878,
+        "published": "30 Nov, 01:17 AM",
+        "bn_summary": "HP Omen 35L গেমিং ডেস্কটপ RTX 5080 এবং 64GB RAM সহ $3,000 ছাড়ে এখন $3,499-এ বিক্রি হচ্ছে। এটি ব্ল্যাক ফ্রাইডে/সাইবার মানডেতে হাই-এন্ড গেমিং পিসির জন্য অসাধারণ একটি ডিল।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
+      {
+        "title": "Intel's flagship Core i9-14900K drops to all-time low price of $359.99",
+        "summary": "The Intel Core i9-14900K is down to its lowest price ever for Cyber Monday at $359.99, beating its previous all-time low by around $40.",
+        "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/zLK9YZoRuPgnbfYdGVpQhA-1920-80.jpg",
+        "published_ts": 1795978800,
+        "published": "30 Nov, 01:00 AM",
+        "bn_summary": "Intel-এর ফ্ল্যাগশিপ Core i9-14900K প্রসেসর এখন $359.99-এ সর্বনিম্ন দামে পাওয়া যাচ্ছে। এটি পিসি বিল্ডারদের জন্য একটি বড় সুযোগ, কারণ আগের সর্বনিম্ন দামের চেয়ে প্রায় $40 কম।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
+      {
+        "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper? - AOL.com",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CdG1BMXBFOXFWQVZUUlhWd1Y4S0UydXdNTmE2UXFFZnRGVnVjLUxUVzhDTkxHUzVDVFdUY19Ca1g5NmcydWcydE9Ud0Z2V1MzV3B5azE4NHJuQjNJZWV0a3k2NW9CUlVZYTlvZGpkNWtDVGxDNEMyZw?oc=5",
+        "source": "AOL.com",
+        "image": "",
+        "published_ts": 1795978621,
+        "published": "30 Nov, 12:57 AM",
+        "bn_summary": "Micron এবং SK Hynix দুটোই 80% মার্জিন দেখাচ্ছে, কিন্তু একটির স্টক অনেক সস্তা। মেমোরি চিপ শেয়ারে বিনিয়োগকারীদের জন্য এই পার্থক্য বোঝা গুরুত্বপূর্ণ, কারণ এটি ভ্যালুয়েশন ও বাজারের সুযোগ নির্দেশ করে।",
+        "added_at_ts": 1795980336,
+        "expires_at_ts": 1796066736,
+        "batch_label": "01:25 AM BDT",
+        "batch_edition": 53,
+        "is_new": true
+      },
       {
         "title": "A 128GB DDR5 RAM kit is on sale in the US for $4599,99. - GameGPU",
         "summary": "",
@@ -1815,7 +1749,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Snag a quality prebuilt gaming PC with an RTX 5070, 32GB of RAM, and Ryzen 9 9700F for 24% off",
@@ -1830,7 +1764,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs - Wccftech",
@@ -1845,7 +1779,7 @@
         "expires_at_ts": 1796059416,
         "batch_label": "11:23 PM BDT",
         "batch_edition": 52,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
@@ -2250,51 +2184,6 @@
         "expires_at_ts": 1795986396,
         "batch_label": "03:06 AM BDT",
         "batch_edition": 42,
-        "is_new": false
-      },
-      {
-        "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
-        "summary": "The Taiwan-based market research firm is bringing good news for gamers, enthusiasts, and PC builders, but it might take just a bit longer before we can feel relief.",
-        "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/FSpmYWVM4titL3D7pdfTkj-1920-80.jpg",
-        "published_ts": 1795886455,
-        "published": "28 Nov, 11:20 PM",
-        "bn_summary": "TrendForce-এর পূর্বাভাস অনুযায়ী, মেমোরির ঘাটতি RAM নির্মাতাদের ধারণার চেয়ে কয়েক বছর আগেই কমতে পারে এবং ২০২৭ সালে RAM-এর দাম স্থিতিশীল হওয়ার সম্ভাবনা আছে। পরে দাম কমলে গেমার, পিসি নির্মাতা ও আপগ্রেড করতে চাওয়া ক্রেতাদের খরচ কমতে পারে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "Get a 34-inch 180Hz Samsung ultrawide gaming monitor at an all-time low $179 for Cyber Monday — Odyssey G5 hits a historic low",
-        "summary": "Ditch that old, boring monitor for a big-screen experience and add Samsung's Odyssey G55H to your setup at 36% off. Jason and Lucia will thank you.",
-        "url": "https://www.tomshardware.com/monitors/gaming-monitors/get-a-34-inch-180hz-samsung-ultrawide-gaming-monitor-at-an-all-time-low-usd179-for-cyber-monday-odyssey-g5-hits-a-historic-low",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/24VqucPx3SErdGa3onJJUh-1920-80.jpg",
-        "published_ts": 1795885334,
-        "published": "28 Nov, 11:02 PM",
-        "bn_summary": "Samsung-এর ৩৪ ইঞ্চি ১৮০Hz Odyssey G5 আল্ট্রাওয়াইড মনিটরটি Cyber Monday-তে ১৭৯ ডলারে নেমেছে, যা এর সর্বনিম্ন দামের রেকর্ড। ৩৬ শতাংশ ছাড়ের এই অফারটি বড় স্ক্রিন ও মসৃণ গেমিং অভিজ্ঞতা চাওয়া ক্রেতাদের জন্য আকর্ষণীয়।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
-        "is_new": false
-      },
-      {
-        "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-        "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-        "source": "Tom's Hardware",
-        "image": "https://cdn.mos.cms.futurecdn.net/iaLn9eep6ryDrWj6V9zkb9-1920-80.jpg",
-        "published_ts": 1795879352,
-        "published": "28 Nov, 09:22 PM",
-        "bn_summary": "চীনের একটি ডেটা সেন্টারে নিষেধাজ্ঞাপ্রাপ্ত Nvidia Blackwell AI সার্ভার ব্যবহারের অভিযোগ উঠেছে, এবং প্রতিষ্ঠানটির সঙ্গে ১৪ মিলিয়ন ডলারের ঋণ ও কথিত গুপ্তচর Alice Huang-এর যোগসূত্রের কথা বলা হচ্ছে। অভিযোগ সত্য হলে এটি উন্নত AI চিপ রপ্তানি নিয়ন্ত্রণের কার্যকারিতা এবং চীনে প্রযুক্তি পাচার নিয়ে নতুন উদ্বেগ তৈরি করবে।",
-        "added_at_ts": 1795892676,
-        "expires_at_ts": 1795979076,
-        "batch_label": "01:04 AM BDT",
-        "batch_edition": 41,
         "is_new": false
       }
     ]
