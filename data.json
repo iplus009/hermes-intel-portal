@@ -1,21 +1,21 @@
 {
-  "edition": 46,
-  "updated_ts": 1795929275,
-  "updated_dhaka": "29 Nov 2026, 11:14 AM (BDT)",
-  "updated_utc": "2026-11-29 05:14 UTC",
-  "batch_label": "11:14 AM BDT",
-  "new_added": 10,
+  "edition": 47,
+  "updated_ts": 1795936536,
+  "updated_dhaka": "29 Nov 2026, 01:15 PM (BDT)",
+  "updated_utc": "2026-11-29 07:15 UTC",
+  "batch_label": "01:15 PM BDT",
+  "new_added": 7,
   "expired_removed": 0,
   "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "AI-কোডিং নজরে রাখুন, RAM-বাজারে চোখ",
-    "body": "AI-কোডিং টুল ব্যবহার করলে প্রতিটি কমিট রিভিউ করুন; আনমনিটরড AI কাজে বিপদ ডেকে আনতে পারে। RAM-মেমোরির দাম বাড়ছে, তাই Micron-এর মতো স্টকে লাভের সুযোগ আছে, তবে মেমোরি-প্রাইসের খবর মনোযোগ দিয়ে দেখুন। গোল্ড ও স্টক মার্কেট উপরে, কিন্তু বিশ্ব-রাজনীতির অস্থিরতায় ফ্রি API/VPS-এ নিজের পোর্টফোলিও ট্র্যাকার বানিয়ে রিস্ক ম্যানেজ করুন।",
-    "tag": "Hardware & RAM"
+    "title": "Gold-এ লাভ, RAM-এ সুযোগ, AI-তে ভবিষ্যৎ",
+    "body": "সোনার দাম ৩.৭৫% বেড়েছে, আর বিশ্লেষকরা ২০৩০-এ $১০,০০০ টার্গেট দিচ্ছে—ডলার-কস্ট অ্যাভারেজিং শুরু করুন। NVDA-তে দরপতন হলেও মাইক্রন ও HBM-এ চাহিদা বাড়ছে, তাই RAM/AI হার্ডওয়্যার স্টকে নজর রাখুন। GitHub Actions, ফ্রি API আর সস্তা VPS দিয়ে আজই একটি AI সাইড প্রজেক্ট লাইভ করুন—বিশ্বের অস্থিরতায় দক্ষতাই আসল পুঁজি।",
+    "tag": "Market & Gold"
   },
   "quote": {
-    "text_bn": "যে ব্যক্তি ভুল করেছে কিন্তু সংশোধন করে না, সে আসল ভুল করে।",
-    "author": "কনফুসিয়াস",
-    "note_bn": "আজকের বাজারে ভুল সিদ্ধান্ত এড়াতে প্রতিটি ধাপ যাচাই করুন।"
+    "text_bn": "মনই সবকিছুর পূর্বে, মনই প্রধান, সবকিছু মন দিয়ে তৈরি।",
+    "author": "গৌতম বুদ্ধ",
+    "note_bn": "আজকের সোনা ও RAM-এর উত্থানে আবেগ নয়, তথ্য দিয়ে সিদ্ধান্ত নিন।"
   },
   "markets": [
     {
@@ -56,8 +56,8 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,352.85",
-      "change_pct": 0.05,
+      "price": "$59,461.78",
+      "change_pct": 0.24,
       "up": true
     }
   ],
@@ -76,7 +76,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Code-driven AI illustrations are more useful than images from dedicated image models: https://t.co/4hJDOY6YxT I thought Anthropic had a product gap: no equivalent to Nano Banana or",
@@ -91,7 +91,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Last wk, 1) “return of the (AI) king” @JensenHuang to $NVDA +19.9%, 2) great $DELL +14.0% and $HPE +4.5% AI related earnings, 3) positive seasonality and 4) thin holiday volumes ma",
@@ -548,6 +548,51 @@
     ],
     "war": [
       {
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+        "published_ts": 1795918651,
+        "published": "29 Nov, 08:17 AM",
+        "bn_summary": "তাইপেইয়ের মেয়র পদে তাইওয়ানের বিরোধী দল বেইজিংয়ের সমালোচক প্রার্থীকে হারিয়ে নিয়ন্ত্রণ ধরে রেখেছে। তবে অন্যান্য বিরোধী-ঘাঁটি এলাকায় ক্ষমতাসীন DPP জয় পাওয়ায় ফলাফলটি জাতীয় রাজনীতিতে মিশ্র বার্তা দিচ্ছে এবং চীন-তাইওয়ান সম্পর্কের উত্তেজনা আরও গুরুত্বপূর্ণ হয়ে উঠছে।",
+        "added_at_ts": 1795936536,
+        "expires_at_ts": 1796022936,
+        "batch_label": "01:15 PM BDT",
+        "batch_edition": 47,
+        "is_new": true
+      },
+      {
+        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+        "published_ts": 1795907695,
+        "published": "29 Nov, 05:14 AM",
+        "bn_summary": "রদ্রিগো দুতার্তের মাদকবিরোধী অভিযানে সংঘটিত হত্যাকাণ্ড নিয়ে তার সাবেক প্রেসিডেন্টের বিচার আবার শুরু হচ্ছে। এই পুনর্বিচার হাজারো ভুক্তভোগী ও পরিবারের জন্য দীর্ঘদিনের জবাবদিহির দাবি সামনে আনতে পারে, কারণ হত্যাকাণ্ড শুরুর পর তারা ন্যায়বিচার পায়নি।",
+        "added_at_ts": 1795936536,
+        "expires_at_ts": 1796022936,
+        "batch_label": "01:15 PM BDT",
+        "batch_edition": 47,
+        "is_new": true
+      },
+      {
+        "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+        "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
+        "published_ts": 1795899471,
+        "published": "29 Nov, 02:57 AM",
+        "bn_summary": "গাজায় ইসরায়েলের কর্মকাণ্ডের সোচ্চার সমালোচক জাতিসংঘের বিশেষ দূত ফ্রানচেস্কা আলবানিজকে একটি সম্মানসূচক বিশ্ববিদ্যালয় ডিগ্রি নিতে কোস্টারিকায় ঢুকতে দেওয়া হয়নি। বিমানবন্দরে তাকে আটকে দেওয়ার ঘটনা মতপ্রকাশের স্বাধীনতা, মানবাধিকার সমালোচনা এবং রাষ্ট্রীয় প্রবেশাধিকার ব্যবহারের প্রশ্ন তুলেছে।",
+        "added_at_ts": 1795936536,
+        "expires_at_ts": 1796022936,
+        "batch_label": "01:15 PM BDT",
+        "batch_edition": 47,
+        "is_new": true
+      },
+      {
         "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
         "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
         "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
@@ -560,7 +605,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Netanyahu proposes rotational govt as he fights for survival",
@@ -575,7 +620,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
@@ -590,7 +635,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
@@ -820,6 +865,51 @@
     ],
     "stocks_gold": [
       {
+        "title": "Gold Price Outlook: Analyst Spots 104-Day Pattern and Predicts Gold Could Reach US$10,000 by 2030 - Kotak Neo",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmtVQWpqd0tDN1pDNThRaGVmQnd2WElmelRzTVhNUng1YUs4dkJOdjluZ0QtWGViblp0N1UxM1VhQjZrSi1raGxWUVM2Q1hTOU9rSWFGSEl4cWMzZzNueE9UVkhaZWZnTVUweHRHNXJmMFRhRjZHRjlXTVZnQUp1eFpMSWtOZTFVWTFTMnVRVQ?oc=5",
+        "source": "Kotak Neo",
+        "image": "",
+        "published_ts": 1795934329,
+        "published": "29 Nov, 12:38 PM",
+        "bn_summary": "একজন বিশ্লেষক সোনার দামে ১০৪ দিনের পুনরাবৃত্ত প্যাটার্ন শনাক্ত করে ২০৩০ সালের মধ্যে প্রতি আউন্সে ১০,০০০ মার্কিন ডলারে পৌঁছানোর সম্ভাবনা দেখিয়েছেন। এটি নিশ্চিত পূর্বাভাস নয়, বরং দীর্ঘমেয়াদি চাহিদা, বাজারের গতি ও বিনিয়োগকারীদের ঝুঁকি বিবেচনার ওপর নির্ভরশীল একটি আশাবাদী অনুমান।",
+        "added_at_ts": 1795936536,
+        "expires_at_ts": 1796022936,
+        "batch_label": "01:15 PM BDT",
+        "batch_edition": 47,
+        "is_new": true
+      },
+      {
+        "title": "Indonesia's Antam Gold Price on November 28, 2026: Logam Mulia at IDR 2.51 Million, Pegadaian at IDR 2.55 Million per Gram - BigGo Finance",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHaDVGcFdXdnZLUGxpaWVuYTE3WThqQktJekhHaV8zejBydGhJMlJyd0pVaGx3ckwtZFFxTFhlaVMweEs1bHRVTHdTRExCbHJ0RkNqZnFRMElCNzU4a25zaXNrcDdBZURpLXJvRDdmNkM5cGdwOEE?oc=5",
+        "source": "BigGo Finance",
+        "image": "",
+        "published_ts": 1795907100,
+        "published": "29 Nov, 05:05 AM",
+        "bn_summary": "ইন্দোনেশিয়ায় ২৮ নভেম্বর ২০২৬ তারিখে Antam-এর সোনার দাম প্রতি গ্রামে প্রায় ২.৫১ মিলিয়ন রুপিয়া এবং Pegadaian-এ প্রায় ২.৫৫ মিলিয়ন রুপিয়া দেখানো হয়েছে। দুই বিক্রেতার দামের পার্থক্য থেকে বোঝা যায় যে ব্র্যান্ড, বিক্রয়চ্যানেল ও লেনদেনের শর্ত অনুযায়ী একই পরিমাণ সোনার দাম বদলাতে পারে।",
+        "added_at_ts": 1795936536,
+        "expires_at_ts": 1796022936,
+        "batch_label": "01:15 PM BDT",
+        "batch_edition": 47,
+        "is_new": true
+      },
+      {
+        "title": "Psagot Mutual Funds Ltd. - I.B.I. SAL (4D) LBMA Gold Price AM (IBI-F61.TA) Seasonal returns chart - Yahoo Finance UK",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YalY5WTJfbHpQY0UwYk1adFo0eTBhMEgtTHBtOFhoUTNEMVlqMGlXVlZVdXJVSFN1am9hRE01OXZwQkpUWTc1WUxhUUNrNFVTQWlDU1lVa1ZPWFpKbVZjMllMdXBUeGk2M1E?oc=5",
+        "source": "Yahoo Finance UK",
+        "image": "",
+        "published_ts": 1795899750,
+        "published": "29 Nov, 03:02 AM",
+        "bn_summary": "Yahoo Finance UK-র তালিকাটি I.B.I. SAL-এর LBMA Gold Price AM-ভিত্তিক মিউচুয়াল ফান্ডের মৌসুমি রিটার্নের চার্ট তুলে ধরেছে। এতে বছরের বিভিন্ন সময়ে তহবিলটির ঐতিহাসিক কর্মদক্ষতার ধরণ দেখা যায়, তবে মৌসুমি প্রবণতা ভবিষ্যৎ রিটার্নের নিশ্চয়তা দেয় না।",
+        "added_at_ts": 1795936536,
+        "expires_at_ts": 1796022936,
+        "batch_label": "01:15 PM BDT",
+        "batch_edition": 47,
+        "is_new": true
+      },
+      {
         "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
@@ -832,7 +922,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Gold price crash drops value of India’s gold reserves by over $4 billion in a week, dragging India’s fore - The Times of India",
@@ -847,7 +937,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Gold Price Short-term Outlook: XAU/USD Bears Face Critical Test at Yearly Lows - StoneX",
@@ -862,7 +952,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now. - Yahoo Finance",
@@ -1077,6 +1167,21 @@
     ],
     "ram_hardware": [
       {
+        "title": "HBM Holdings (SEHK:2142) Jumped, What Is Behind The Move? - Yahoo Finance",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOEFlVzhZMjU5dmJ4bXZYWlhzY0NIS2E2aU9ZbUJ6ODFaOHZzQjhxejdHWlFhQ1RCWHNJb1ZzblFTZVVnbWNVU3c5V2xuTUYxQUNUQkpHTS1IaF9xdGtBdDNmc2lXLW90VGFXM2dGM1llUG5uX2g1Z2hfQXRYeXM0bUJCTC1tR0REaUVSRDJkTUxHeG1W?oc=5",
+        "source": "Yahoo Finance",
+        "image": "",
+        "published_ts": 1795922100,
+        "published": "29 Nov, 09:15 AM",
+        "bn_summary": "SEHK:2142 হিসেবে তালিকাভুক্ত HBM Holdings-এর শেয়ারে হঠাৎ উত্থানের কারণ অনুসন্ধান করছে প্রতিবেদনটি। এমন বৃদ্ধি HBM মেমরি ও কৃত্রিম বুদ্ধিমত্তা-সম্পর্কিত চিপের চাহিদা, কোম্পানির খবর বা বাজারের জল্পনার সঙ্গে যুক্ত হতে পারে, তাই বিনিয়োগের আগে নির্দিষ্ট চালক যাচাই করা জরুরি।",
+        "added_at_ts": 1795936536,
+        "expires_at_ts": 1796022936,
+        "batch_label": "01:15 PM BDT",
+        "batch_edition": 47,
+        "is_new": true
+      },
+      {
         "title": "Micron: Wall Street Is Calling The Peak Too Early - Seeking Alpha",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb09aS2JFREV6eTh4YW51TkFvUFU5RG9wQVYzTDN6dUNwU0ZSTGg2QTM4UE1faWFYckJYcGpSbmluZ2pjN0paVUpyWUdTbHI0UEkzQWh5S240T2RfQ0J1S2FlZXA5SldwQXhJWEc1VDVxY09veUwwYUllQmM3blM4VUZPdlJ1R1NscHc?oc=5",
@@ -1089,7 +1194,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Micron Stock Is Jumping but There’s Bad News on Memory Prices - Barron's",
@@ -1104,7 +1209,7 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "AMD MEXT: Half the DRAM, 95% Speed in 1 Test - shattered.io",
