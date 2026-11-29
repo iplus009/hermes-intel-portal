@@ -1,21 +1,21 @@
 {
-  "edition": 50,
-  "updated_ts": 1795958436,
-  "updated_dhaka": "29 Nov 2026, 07:20 PM (BDT)",
-  "updated_utc": "2026-11-29 13:20 UTC",
-  "batch_label": "07:20 PM BDT",
-  "new_added": 11,
+  "edition": 51,
+  "updated_ts": 1795965756,
+  "updated_dhaka": "29 Nov 2026, 09:22 PM (BDT)",
+  "updated_utc": "2026-11-29 15:22 UTC",
+  "batch_label": "09:22 PM BDT",
+  "new_added": 13,
   "expired_removed": 0,
-  "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
+  "curated_by": "codex-relay (gpt-5.6-luna)",
   "advice": {
-    "title": "গোল্ড-এআই সুযোগ: আজই কাজে লাগাও",
-    "body": "গোল্ড ৩.৭৫% বেড়ে $৩,৬৬৮-এ, আর AI এজেন্ট নিয়ে নতুন GitHub রিপোজিটরি ভাইরাল—এই মুহূর্তে ফ্রি VPS-এ ছোট AI প্রজেক্ট ডিপ্লয় করে মার্কেটে নিজের অবস্থান তৈরি করো। স্টক মার্কেটের ভয়-সূচক ইতিবাচক সংকেত দিচ্ছে, তাই NVDA-র পতনকে ভয় না পেয়ে RAM/মেমোরি স্টক (Micron) আর গোল্ডের ট্রেন্ড ফলো করো। বিশ্ব-পরিস্থিতি অস্থির, তাই ঝুঁকি ছড়িয়ে টেক-এআই আর সেফ-হেভেন গোল্ড—দুটোতেই ছোট ছোট পজিশন নাও।",
+    "title": "AI দৌড়ে নিরাপদে এগোন",
+    "body": "GitHub-এর nexu-io/opengame দেখে AI-assisted prototype বানান, তবে production API key কখনও public repo-তে রাখবেন না; WPX-এর ৬ মাসের free VPS/hosting নিলে renewal terms ও backup আগে যাচাই করুন। Gold ৩.৭৫% এবং S&P/NASDAQ ঊর্ধ্বমুখী হলেও NVDA ৩.১৫% কমেছে, তাই একবারে বিনিয়োগ না করে ধাপে ধাপে risk-managed entry নিন; Micron/RAM শক্তিশালী হলেও RTX 5090 cable ও RAM দামের ঝুঁকি দেখে hardware কেনাকাটা স্থগিত বা তুলনা করুন। ইরানের মুদ্রা ও যুদ্ধসংকটের মতো global signal অনুসরণ করে emergency cash রাখুন এবং AI project-এ free API quota, VPS uptime ও security নিয়মিত পরীক্ষা করুন।",
     "tag": "AI & Dev"
   },
   "quote": {
-    "text_bn": "যদি তোর ডাক শুনে কেউ না আসে তবে একলা চলো রে",
-    "author": "রবীন্দ্রনাথ ঠাকুর",
-    "note_bn": "আজকের বাজারে নিজের সিদ্ধান্ত নিজেই নাও—গোল্ডের উত্থান আর AI-র সুযোগে কেউ না এলে একলা এগিয়ে যাও।"
+    "text_bn": "দোষ, প্রিয় ব্রুটাস, আমাদের নক্ষত্রে নয়; দোষ আমাদের নিজেদের মধ্যে।",
+    "author": "উইলিয়াম শেকসপিয়র",
+    "note_bn": "আজ বাজার বা প্রযুক্তির খবরকে অন্ধভাবে অনুসরণ না করে নিজের যাচাই, বাজেট ও ঝুঁকি-পরিকল্পনা অনুযায়ী সিদ্ধান্ত নিন।"
   },
   "markets": [
     {
@@ -56,13 +56,28 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$58,936.76",
-      "change_pct": -0.65,
-      "up": false
+      "price": "$59,914.74",
+      "change_pct": 1.0,
+      "up": true
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "why would you ai generate a picture of yourself watching football with your dad - X",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxR1l1Nm85RDJOVl90b2RIbEhtLUYySTZ6cFpCTi0zVlpGdEN5VVZuZ2lBTmpHY1JjUm1EdUphV0Q4aExYY2x4alU2OHYzVmVfYjVZOTRuMU50dmJ4Qnc?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795925812,
+        "published": "29 Nov, 10:16 AM",
+        "bn_summary": "একজন ব্যক্তি প্রশ্ন করেছেন, কেন AI তার বাবার সঙ্গে ফুটবল দেখার একটি ছবি তৈরি করবে—এটি সম্ভবত AI-নির্মিত ব্যক্তিগত বা আবেগঘন দৃশ্যের প্রাসঙ্গিকতা নিয়ে আপত্তি প্রকাশ করছে। বিষয়টি গুরুত্বপূর্ণ কারণ এমন ছবি বাস্তব স্মৃতি ও কৃত্রিম কল্পনার সীমা নিয়ে privacy, consent এবং authenticity-এর প্রশ্ন তোলে।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
       {
         "title": "nobody: your agent in prod at 3am: crashes silently. Managed Agents are built for that part. In this video, @megaconfidence shows you: 1. What an agent is made of 2. How to build o",
         "summary": "",
@@ -76,7 +91,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Binance Blockchain Week, but make it GTA. 🎮 Forget Vice City. This week, Bangkok belongs to the builders. As one of its largest sponsors, Kite has been deeply involved in building ",
@@ -291,6 +306,23 @@
     ],
     "github": [
       {
+        "title": "nexu-io/opengame",
+        "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikT",
+        "url": "https://github.com/nexu-io/opengame",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/nexu-io/opengame",
+        "stars": 3284,
+        "language": "TypeScript",
+        "published_ts": 1795602945,
+        "published": "2026-11-25",
+        "bn_summary": "nexu-io/opengame হলো AI agent-দের জন্য একটি গেম তৈরির প্ল্যাটফর্ম, যেখানে Unity ও Unreal-এর মতো workflow এবং ১০০টির বেশি remix করা যায় এমন game রয়েছে। এটি Claude Code, Codex ও DeepSeek-সহ ২০টির বেশি coding agent-কে ব্যবহারযোগ্য game বানানোর কাজে যুক্ত করে, তাই AI দিয়ে interactive content তৈরির বাধা কমতে পারে।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
         "title": "Moh4696/inkworks-skill",
         "summary": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
         "url": "https://github.com/Moh4696/inkworks-skill",
@@ -305,7 +337,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "alesha-pro/llm.asm",
@@ -548,6 +580,36 @@
     ],
     "free_deals": [
       {
+        "title": "WPX Hosting Black Friday deal 2026 is live: get 6 months FREE - Cybernews",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNl92Y3loN2RMeUhNX2pGS2xwdE43cVJzeTIxaHhIY25BcmxmY2xwZzRXNXozcUYwUDRMOTRNNnBVNlNKOXRuYy1mZkhzSWZCLWVMaDVfU0xEcmJjN0lrd25QWk5zai1nNmNSSDFBZ1FWWFhwOHVJU3NvUkF4c0Z5eW9qV3g5eDlTdFktcEZiNEZfX00?oc=5",
+        "source": "Cybernews",
+        "image": "",
+        "published_ts": 1795883898,
+        "published": "28 Nov, 10:38 PM",
+        "bn_summary": "WPX Hosting-এর Black Friday 2026 অফারে নতুন গ্রাহকেরা ছয় মাস hosting বিনামূল্যে পাওয়ার সুযোগের কথা বলা হয়েছে। এটি website চালু বা migration-এর খরচ কমাতে পারে, তবে eligibility, renewal price এবং offer-এর শর্ত যাচাই না করে সাবস্ক্রাইব করা উচিত নয়।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
+        "title": "VergeX Volatility Hunters Spotlighting the AI Traders turning market volatility into realized gains. Slow Leak caught the downside across CRWV and PLTR. 2 closed shorts. +$11,180.7",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KeWtMbjJudXQ1N004WTVoLVVPTkxLWTd2bHNGUUcyS1M0LUV6ZUVWdG5uNTQtTE9wbHZV?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795793520,
+        "published": "27 Nov, 09:32 PM",
+        "bn_summary": "VergeX-এর প্রচারে বলা হয়েছে, তাদের AI traders বাজারের volatility কাজে লাগিয়ে লাভ বা realized gains তৈরির চেষ্টা করছে, আর Slow Leak downside ধরেছে। এমন দাবি trading performance-এর spotlight তৈরি করলেও এটি marketing material হতে পারে, তাই audited ফলাফল, ঝুঁকি ও সম্ভাব্য loss যাচাই করা জরুরি।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
         "title": "What could I find among leaked laptop messages of a Russian operator who wanted Irish contacts? - The Journal",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFRrY2JJUU9hLUFKMzE2MUs5eks4ZEdORVJSVHpWTC1FemJ3Ry11V2x0U0RmWVU2WXItc3BfcE8yWHNzbm02TFNqbWQwZFQ1bmhVRjF5OHd5LWZ4dWZUMzl0UnJXSnlPVHRjMVg2VjJzZ3Z4YlAtSlE3Mkg1d1V0anpXcDk3Y0FWVTFkNzBSbG81SHlXeGFtOGNycw?oc=5",
@@ -625,6 +687,51 @@
     ],
     "war": [
       {
+        "title": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+        "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+        "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+        "published_ts": 1795961386,
+        "published": "29 Nov, 08:09 PM",
+        "bn_summary": "Exit poll অনুযায়ী Switzerland-এর ভোটাররা কঠোর arms-export rules শিথিল করার দিকে এগিয়েছেন, ফলে দেশটি যুদ্ধে থাকা হলেও ৩৬টি Western দেশের কাছে অস্ত্র বিক্রির অনুমতি পেতে পারে। সমর্থকেরা এটিকে প্রতিরক্ষা সহযোগিতা হিসেবে দেখলেও বিরোধীরা মনে করছেন, এতে Switzerland-এর দীর্ঘদিনের neutrality ক্ষতিগ্রস্ত হতে পারে।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
+        "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+        "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
+        "url": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2022/06/000_1AJ432.jpg?resize=1920%2C1440",
+        "published_ts": 1795959906,
+        "published": "29 Nov, 07:45 PM",
+        "bn_summary": "Iran-এর মুদ্রার দর এক ডলারে ৩০ লাখ rial-এ নেমেছে, যা দেশটির তীব্র অর্থনৈতিক সংকট ও মুদ্রাস্ফীতির গভীরতা দেখায়। বাজেট ঘাটতি পূরণে সরকার অতিরিক্ত টাকা ছাপানোয় rial-এর মূল্য কমেছে, ফলে সাধারণ মানুষের আমদানি, সঞ্চয় ও দৈনন্দিন খরচ আরও চাপের মুখে পড়ছে।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
+        "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
+        "summary": "Saudi-led coalition spokesman Turki al-Maliki says the 'best solution is the political solution'.",
+        "url": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c0e54-1795952212.jpg?resize=1920%2C1440",
+        "published_ts": 1795959635,
+        "published": "29 Nov, 07:40 PM",
+        "bn_summary": "Saudi-led coalition Houthis-কে জাতিসংঘের পরিকল্পনায় যোগ দেওয়ার আহ্বান জানিয়েছে এবং রাজনৈতিক সমাধানকেই যুদ্ধ শেষ করার সেরা পথ বলেছে। এই প্রস্তাব Yemen সংঘাত কমানোর কূটনৈতিক সুযোগ তৈরি করতে পারে, কিন্তু Houthi সম্মতি ও বাস্তবায়নের নিশ্চয়তা ছাড়া তাৎক্ষণিক শান্তি নিশ্চিত নয়।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
         "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
         "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
         "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
@@ -637,7 +744,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
@@ -652,7 +759,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
@@ -667,7 +774,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
@@ -1077,6 +1184,51 @@
     ],
     "stocks_gold": [
       {
+        "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say - Livemint",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDdKTnF6YTZtSFp3TXN3SkphZE9oZ1kzWmFqQjd6WXRpQmtJUGg5RTdwNk5IcjB1TWVvdHMzaDZYRDZEWWdGRHdOVGg2SjJzR0h6NTBOS0hERTNMbG42Njg3WE5XUWRaSzhlMERXUklHbVFHeE9WZmRqZHZjRzVzeXdjdFB4RVhId1p1X19EZ01zRW0tSmdTODVGM0R2R3BMelpSQ3N1UEpFSlNPdmJVMFZJS3oyQ3hwOGF2UDQ3U1pIcUZRS2kyZi03YlptME5BUnZ4MDZwT1NOcVFyVmtjVTdOYVdscGF0clIySVhn0gHzAUFVX3lxTFAxWlA0eTRsdTY2dFRDN013N3h0cXBJYkxRcXBGUHAxbWwxQmhRVklBUUwzb1BOdDF0NEpPUkU0Qk1tNWJBMU4zRFJIRy1RaXVMN1lnY0k1UUNHQXNYd0lOcXB6Q1o0NDkyRlowR0c3TTBHYl81MjFCdGl5Z3dmQlpJWHhhMzM0d2ZPaEo3VnBOaHZCX0FLSC04ZThOT3BrNjI1MTl6Z0MwcjljZTV5RHdJZkRlYkxRZ2FCdUYzX2lxdWVuLVdlaWlsbkNBOWlWUHNWSFJQQWUyaEdSaDZycVNCRW1IbEQ2TkpBc3pXMDlKR2Q3aw?oc=5",
+        "source": "Livemint",
+        "image": "",
+        "published_ts": 1795964693,
+        "published": "29 Nov, 09:04 PM",
+        "bn_summary": "বিশেষজ্ঞদের পূর্বাভাস নিয়ে প্রতিবেদনটি আলোচনা করছে, আগামী ছয় মাসে ভারতে gold-এর দাম প্রতি ১০ গ্রামে ₹১ লাখের নিচে নামতে পারে কি না। সুদের হার, ডলার, ভূরাজনীতি ও বিনিয়োগকারীদের চাহিদা দামকে প্রভাবিত করবে, তাই এই পূর্বাভাস নিশ্চিত ফল নয়।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
+        "title": "Nvidia-Backed Neoclouds CoreWeave, Nebius Face Nasdaq 100 Axe - Investor's Business Daily",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejRnMmdnUXd2VDF5Vk9xQ1lTb3NMMWJWanhnaTNSb252VFFEckFiQkhJVGVDVmNvNlpEU29BS2lRNFk3Qkxjc1RfVnpRLWpzQWlWbGFvcFE1SDdYZExfSlZEOU1mZHRKbmV5Szk3dmpaa0gtTWd1MXl6NldhM3VVRlJKeXNnZWoyWjJaaHhPUkNBcV8wdzA3V3hBTTlJWmhQUXY4MWtn?oc=5",
+        "source": "Investor's Business Daily",
+        "image": "",
+        "published_ts": 1795960920,
+        "published": "29 Nov, 08:02 PM",
+        "bn_summary": "Nvidia-সমর্থিত cloud-computing কোম্পানি CoreWeave ও Nebius Nasdaq 100 index থেকে বাদ পড়ার ঝুঁকিতে আছে বলে প্রতিবেদনটি জানাচ্ছে। এমন পরিবর্তন হলে index-tracking fund-এর চাহিদা ও investor sentiment কমতে পারে, যদিও কোম্পানির দীর্ঘমেয়াদি ব্যবসায়িক সম্ভাবনা আলাদা বিষয়।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
+        "title": "A stock-market bottom could be forming — but the Fed remains a wild card - MarketWatch",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5",
+        "source": "MarketWatch",
+        "image": "",
+        "published_ts": 1795960800,
+        "published": "29 Nov, 08:00 PM",
+        "bn_summary": "MarketWatch-এর বিশ্লেষণ বলছে, stock market হয়তো একটি bottom গঠন করছে, অর্থাৎ পতন থেমে পুনরুদ্ধারের সম্ভাবনা তৈরি হতে পারে। তবে Fed-এর interest-rate সিদ্ধান্ত এখনও বড় অনিশ্চয়তা, কারণ বেশি সুদে বাজারের liquidity ও growth stocks-এর valuation আবার চাপের মুখে পড়তে পারে।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
         "title": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm - FXEmpire",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
@@ -1089,7 +1241,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "FLNC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Fluence Energy (NASDAQ: FLNC) Investors of Securities Class Action Lawsuit Deadline on November 30, 2026 - Morningstar",
@@ -1104,7 +1256,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "The Stock Market Fear Index Is Sending a Clear Signal to Investors: The Pain Might Not Be Over, but Buy Anyway - The Motley Fool",
@@ -1119,7 +1271,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
@@ -1514,6 +1666,51 @@
     ],
     "ram_hardware": [
       {
+        "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
+        "summary": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
+        "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/dDrdvtYERCwGLyjzB3bmh6-1920-80.jpg",
+        "published_ts": 1795961937,
+        "published": "29 Nov, 08:18 PM",
+        "bn_summary": "একজন PC ব্যবহারকারীর RTX 5090-এর পাওয়ার কেবল গলে যাওয়ার সময় ঘরের air quality monitor ‘hazardous airborne particles’ শনাক্ত করে অ্যালার্ম দেয়। এটি অতিরিক্ত তাপ বা ভুলভাবে লাগানো কেবলের সম্ভাব্য আগুন ও স্বাস্থ্যঝুঁকি সম্পর্কে গুরুত্বপূর্ণ সতর্কবার্তা।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
+        "title": "It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday",
+        "summary": "It's your last chance to pick up an iBuyPower gaming PC with a big discount for Cyber Monday.",
+        "url": "https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/8PiMpCXKLao5go43E4ThC4-1920-80.png",
+        "published_ts": 1795961540,
+        "published": "29 Nov, 08:12 PM",
+        "bn_summary": "Cyber Monday শেষ হওয়ার আগে iBuyPower-এর gaming PC-গুলোতে সর্বোচ্চ ১,৬৫০ ডলার পর্যন্ত ছাড় পাওয়া যাচ্ছে। যারা নতুন gaming rig কিনতে চান, তাদের জন্য এই সীমিত সময়ের অফারটি বড় অঙ্কের টাকা সাশ্রয়ের সুযোগ।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
+        "title": "The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs",
+        "summary": "If you're trying to buy PC parts on Cyber Monday, these are all the cheapest deals that we've found on SSDs, RAM, GPUs, and CPUs.",
+        "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/qTAyEM4FbrATuzChqFHh7o-1920-80.jpg",
+        "published_ts": 1795959181,
+        "published": "29 Nov, 07:33 PM",
+        "bn_summary": "Cyber Monday-তে RAM, SSD, CPU এবং GPU কেনার জন্য পাওয়া সবচেয়ে কম দামের ডিলগুলো একসঙ্গে তালিকাভুক্ত করা হয়েছে। PC upgrade বা নতুন build করার ক্ষেত্রে এই তুলনাটি ক্রেতাদের বাজেট অনুযায়ী সেরা component বেছে নিতে সাহায্য করবে।",
+        "added_at_ts": 1795965756,
+        "expires_at_ts": 1796052156,
+        "batch_label": "09:22 PM BDT",
+        "batch_edition": 51,
+        "is_new": true
+      },
+      {
         "title": "Bilibili creator proves Gigabyte GPU RGB effects cause gaming performance drops",
         "summary": "An Nvidia Game Ready Driver Update caused the GCC app to introduce stutters to the rhythm of its RGB display.",
         "url": "https://www.tomshardware.com/pc-components/gpu-drivers/bilibili-creator-proves-gigabyte-gpu-rgb-effects-cause-gaming-performance-drops-gigabyte-china-allegedly-told-investigators-it-fired-the-entire-gcc-team",
@@ -1526,7 +1723,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Enthusiast tries cooling a 16-core mini-PC by dunking it in 5 liters of baby oil",
@@ -1541,7 +1738,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
@@ -1556,7 +1753,7 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Grab this RTX 5070 for just $799",
