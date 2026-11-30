@@ -1,28 +1,28 @@
 {
-  "edition": 56,
-  "updated_ts": 1796002296,
-  "updated_dhaka": "30 Nov 2026, 07:31 AM (BDT)",
-  "updated_utc": "2026-11-30 01:31 UTC",
-  "batch_label": "07:31 AM BDT",
-  "new_added": 12,
-  "expired_removed": 14,
+  "edition": 57,
+  "updated_ts": 1796009556,
+  "updated_dhaka": "30 Nov 2026, 09:32 AM (BDT)",
+  "updated_utc": "2026-11-30 03:32 UTC",
+  "batch_label": "09:32 AM BDT",
+  "new_added": 11,
+  "expired_removed": 12,
   "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "সোনার র্যালিতে বিনিয়োগ, AI-তে সতর্ক থাকুন",
-    "body": "সোনার দাম ৫% বেড়ে $৩,৭১৮-এ, তাই লাভ বুক করুন। AI কোম্পানিগুলোর নিয়ন্ত্রণ-দখল ও 'এনশিটিফিকেশন' এড়াতে GitHub-এর ওপেন সোর্স টুল ও ফ্রি VPS ব্যবহার করুন। Micron-এর RAM স্টক ৪৭% পড়েছে, তাই হার্ডওয়্যার ডিলের আগে ভালোভাবে গবেষণা করুন।",
+    "title": "AI আর গোল্ডে আজ ডাবল চান্স!",
+    "body": "গোল্ড ৪.৭% বেড়ে $৩,৭০৩-এ, আর Micron-এর RAM স্টকও ২.৭% উপরে—মার্কেটে momentum আছে। GitHub-এ Gemma-3, GPT-SoVITS-এর মতো ফ্রি local AI টুলস দিয়ে একটা side project বানান, এতে VPS/API খরচও বাঁচবে। Nvidia-র দর কমেছে, কিন্তু AI-তে long-term চাহিদা শক্ত, তাই ডিপ বায়িং ভাবা যেতে পারে।",
     "tag": "Market & Gold"
   },
   "quote": {
-    "text_bn": "কল্পনা জ্ঞানের চেয়ে বেশি গুরুত্বপূর্ণ।",
-    "author": "আলবার্ট আইনস্টাইন",
-    "note_bn": "আজকের অস্থির বাজারে নতুন সুযোগ খুঁজতে কল্পনাশক্তিকে কাজে লাগান।"
+    "text_bn": "সবকিছুই অসম্ভব মনে হয়, যতক্ষণ না তা সম্পন্ন হয়।",
+    "author": "নেলসন ম্যান্ডেলা",
+    "note_bn": "আজকের বাজারের অস্থিরতায় ধৈর্য ধরুন, ছোট ছোট পদক্ষেপই বড় সাফল্য আনে।"
   },
   "markets": [
     {
       "symbol": "GC=F",
       "label": "Gold (XAU)",
-      "price": "$3,718.40",
-      "change_pct": 5.16,
+      "price": "$3,703.20",
+      "change_pct": 4.73,
       "up": true
     },
     {
@@ -56,9 +56,9 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,951.35",
-      "change_pct": -0.0,
-      "up": false
+      "price": "$60,294.79",
+      "change_pct": 0.57,
+      "up": true
     }
   ],
   "categories": {
@@ -76,7 +76,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "There’s lately been a steady stream of speculation on social media about AI labs breaking cryptography. Some are blown up, others flat out wrong. Let's instead step back and think ",
@@ -91,7 +91,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Yes, we used AI to blur out one of the family pictures for privacy! But my Dad and I did watch most of the blowout, even though he was tempted to turn off the TV at halftime. - X",
@@ -106,7 +106,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -287,39 +287,60 @@
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
         "is_new": false
-      },
-      {
-        "title": "Last wk, 1) “return of the (AI) king” @JensenHuang to $NVDA +19.9%, 2) great $DELL +14.0% and $HPE +4.5% AI related earnings, 3) positive seasonality and 4) thin holiday volumes ma",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3dWdwbW8xT01WcXctTS1udklWUmUwMVJXXzRrQUZNYVlmYU9ra3dhSVY2RngwMWF3c2tfWG5jRmIyM3BYXzhEME9zelJ5WUcwRnRBUEhENDA0b0V5VTd0RW1KVQ?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795906944,
-        "published": "29 Nov, 05:02 AM",
-        "bn_summary": "গত সপ্তাহে জেনসেন হুয়াং-এর প্রত্যাবর্তন এবং এআই-সম্পর্কিত আয়ের সুবাদে এনভিডিয়া, ডেল ও এইচপিই-এর শেয়ার বেড়েছে। এটি দেখায় যে এআই চাহিদা এখনও শক্তিশালী, যা বিনিয়োগকারীদের আস্থা বাড়ায়।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds. - X",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40bWpDRHB2clhTMVVBVzd0VUM5TGdkcEw2TENCVm9lbXhocWxCNXZrcGpIYjYwUFAtWXN5T1NkUWNDcmwxVkRZaHJvZE9rYmg4a3VoalhqTXAwc2tNdEJEV1FXT08?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795904243,
-        "published": "29 Nov, 04:17 AM",
-        "bn_summary": "এআই/এসআই ঝাঁক নিয়ন্ত্রণে রাখতে 'হল মনিটর'-ধরনের এআই কার্যকর হতে পারে বলে আলোচনা হচ্ছে। এআই যত স্বায়ত্তশাসিত হচ্ছে, তত্ত্বাবধান ও নিরাপত্তা নিশ্চিত করা ক্রমশ গুরুত্বপূর্ণ হয়ে উঠছে।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
       }
     ],
     "github": [
+      {
+        "title": "chunkbuffer/gemma-3-local-ai-win64",
+        "summary": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+        "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/chunkbuffer/gemma-3-local-ai-win64",
+        "stars": 793,
+        "language": "Python",
+        "published_ts": 1796006473,
+        "published": "2026-11-30",
+        "bn_summary": "এটি একটি স্ট্যান্ডঅ্যালোন উইন্ডোজ টুল যা Gemma 3 মডেলকে লোকালি চালানোর জন্য CUDA 12.8 এবং FP8 সাপোর্ট দেয়। এর ফলে ব্যবহারকারীরা ক্লাউড ছাড়াই নিজের কম্পিউটারে দ্রুত ও প্রাইভেসি-সহ AI ইনফারেন্স করতে পারবেন।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
+        "title": "Kirkh805/roop-unleashed-local-ai-x64",
+        "summary": "Roop Unleashed — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.8.3).",
+        "url": "https://github.com/Kirkh805/roop-unleashed-local-ai-x64",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/Kirkh805/roop-unleashed-local-ai-x64",
+        "stars": 324,
+        "language": "Python",
+        "published_ts": 1796004525,
+        "published": "2026-11-30",
+        "bn_summary": "Roop Unleashed একটি লোকাল ফেস-সোয়াপ টুল যা CUDA 12.8 ব্যবহার করে উইন্ডোজে দ্রুত কাজ করে। এটি ব্যবহারকারীদের ডেটা সার্ভারে না পাঠিয়েই প্রাইভেসি রক্ষা করে ফেস-সোয়াপ করতে দেয়।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
+        "title": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+        "summary": "GPT-SoVITS — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.5.6).",
+        "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+        "stars": 395,
+        "language": "Python",
+        "published_ts": 1796004490,
+        "published": "2026-11-30",
+        "bn_summary": "GPT-SoVITS একটি লোকাল ভয়েস সিন্থেসিস টুল যা উইন্ডোজে CUDA 12.8 এবং FP8 সাপোর্টে চলে। এটি অফলাইনেই উচ্চমানের স্পিচ জেনারেট করার সুযোগ দেয়, যা কনটেন্ট ক্রিয়েটরদের জন্য গুরুত্বপূর্ণ।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
       {
         "title": "Clasponpierce/pokerwise-ai-trainer",
         "summary": "AI poker coach that reads your hand histories: why you lose from the small blind, leak reports in bb/100, and drills built from your own hands.",
@@ -335,7 +356,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "gary23w/f-ck_data_brokers",
@@ -352,7 +373,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "es-ine/mcp",
@@ -369,7 +390,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "vanh83ec-sys/aigc-paper-rewrite",
@@ -420,40 +441,6 @@
         "expires_at_ts": 1796044836,
         "batch_label": "07:20 PM BDT",
         "batch_edition": 50,
-        "is_new": false
-      },
-      {
-        "title": "alesha-pro/llm.asm",
-        "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-        "url": "https://github.com/alesha-pro/llm.asm",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/alesha-pro/llm.asm",
-        "stars": 3055,
-        "language": "Assembly",
-        "published_ts": 1795591731,
-        "published": "2026-11-25",
-        "bn_summary": "llm.asm প্রকল্পটি মাত্র ১২ কিলোবাইটে Qwen3-0.6B ইনফারেন্স এবং ৩২ কিলোবাইটে মিনি-জিপিটি ট্রেনার চালাতে পারে, যা সম্পূর্ণ অ্যাসেম্বলি ভাষায় লেখা। এটি প্রমাণ করে যে অত্যন্ত সীমিত সম্পদেও এআই মডেল চালানো সম্ভব, যা লো-পাওয়ার ডিভাইসে নতুন সুযোগ খুলে দেয়।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "xuliang2024/video-watermark-remover",
-        "summary": "AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted stud",
-        "url": "https://github.com/xuliang2024/video-watermark-remover",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/xuliang2024/video-watermark-remover",
-        "stars": 249,
-        "language": "TypeScript",
-        "published_ts": 1795560527,
-        "published": "2026-11-24",
-        "bn_summary": "ভিডিও-ওয়াটারমার্ক-রিমুভার টুলটি এআই ইনপেইন্টিংয়ের মাধ্যমে ভিডিও থেকে লোগো ও হার্ডকোডেড সাবটাইটেল মুছে ফেলতে পারে। এটি কনটেন্ট ক্রিয়েটরদের জন্য উপকারী হলেও কপিরাইট নিয়ে উদ্বেগও তৈরি করে।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
         "is_new": false
       }
     ],
@@ -521,6 +508,51 @@
     ],
     "war": [
       {
+        "title": "Kim Jong Un to visit China, says state media",
+        "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+        "published_ts": 1796006505,
+        "published": "30 Nov, 08:41 AM",
+        "bn_summary": "কিম জং-উন চীন সফরে যাবেন বলে রাষ্ট্রীয় গণমাধ্যম জানিয়েছে। এটি এ বছর শি জিনপিংয়ের সাথে তার দ্বিতীয় সাক্ষাৎ হবে, যা দুই দেশের কূটনৈতিক সম্পর্কের ধারাবাহিকতা দেখায়।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
+        "title": "Israel to seek death penalty for Palestinian in first case under new law",
+        "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+        "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440",
+        "published_ts": 1796004251,
+        "published": "30 Nov, 08:04 AM",
+        "bn_summary": "ইসরায়েল নতুন আইনের অধীনে প্রথম মামলায় একজন ফিলিস্তিনির জন্য মৃত্যুদণ্ড চাওয়ার পরিকল্পনা করছে। এটি পশ্চিম তীরে ইসরায়েলি নীতিতে একটি গুরুত্বপূর্ণ পরিবর্তন নির্দেশ করে।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
+        "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+        "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+        "published_ts": 1795994375,
+        "published": "30 Nov, 05:19 AM",
+        "bn_summary": "উত্তর কোরিয়ায় ব্যয়বহুল বারবিকিউ রেস্তোরাঁর সংখ্যা বাড়ছে, যা ভোগ শ্রেণির উত্থানের ইঙ্গিত দেয়। এই অর্থপ্রবাহ যুদ্ধ ও সাইবার অপরাধ থেকে আসছে বলে মনে করা হচ্ছে, যা দেশের অর্থনীতিতে পরিবর্তন দেখায়।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
         "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
         "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
         "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
@@ -533,7 +565,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
@@ -548,7 +580,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
@@ -563,7 +595,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "News - Bridging the Distance: JBPHH’s Military and Family Support Center Assists Island Families - DVIDS",
@@ -1014,54 +1046,54 @@
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
         "is_new": false
-      },
-      {
-        "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
-        "source": "The Washington Post",
-        "image": "",
-        "published_ts": 1795921908,
-        "published": "29 Nov, 09:11 AM",
-        "bn_summary": "ওয়াশিংটন পোস্টের রিপোর্ট অনুযায়ী, ইরান মার্কিন বিরুদ্ধে হামলায় ইলন মাস্কের স্টারলিংক ব্যবহার করেছে। এটি স্টারলিংকের দ্বৈত-ব্যবহারের ঝুঁকি এবং ভূ-রাজনৈতিক প্রভাব দেখায়।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes - The Guardian",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTi0xSXdTODFvVE5QNm80b0NGN2Juc0Fnc2twOXVOYlNjZlF0SjVtaE9WWUtHemJlemVHRmxWTEhic2ZwYTJpTWp4VzQtSEVhQ2VRWjZaSzZUbVhvbl9KaVFjSlYwZE1zZHlMNC1WamYxY0tpSG1JTDEyNnRkblJ5OHo5QldWZWtITkdBdXIwUkVMX19tR24tUHIwSndiYWJpdG1aTE9Xd3pIQVFkS2VCZUNmRHlFZ1BxRHFfWWd2eG43YmxjLVRIcEZXei1Nc1JKTGx0VUlsUXpMazYyZ3J1cjFHa0Y?oc=5",
-        "source": "The Guardian",
-        "image": "",
-        "published_ts": 1795917600,
-        "published": "29 Nov, 08:00 AM",
-        "bn_summary": "ইউক্রেন রাশিয়ার হামলায় গুরুত্বপূর্ণ অবকাঠামোর ক্ষয়ক্ষতির খবর মিডিয়ায় প্রকাশে বিধিনিষেধ আরোপ করেছে। যুদ্ধের সময় নিরাপত্তা ও স্বচ্ছতার মধ্যে ভারসাম্য রাখার চেষ্টা হিসেবে এটি দেখা হচ্ছে।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "Eight killed in Peruvian military helicopter crash",
-        "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-        "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg",
-        "published_ts": 1795839556,
-        "published": "28 Nov, 10:19 AM",
-        "bn_summary": "পেরুর সামরিক হেলিকপ্টার দুর্ঘটনায় আটজন নিহত হয়েছেন, পাইলট একমাত্র জীবিত। দূরবর্তী মাদক-পাচার এলাকায় উদ্ধার অভিযানের সময় এই দুর্ঘটনা ঘটে, যা সামরিক অভিযানের ঝুঁকি তুলে ধরে।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
       }
     ],
     "stocks_gold": [
+      {
+        "title": "Nvidia stock is dancing around $150. What should investors make of it? - investingLive",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFlzWGpTYl9sdHFFMEVQUzVYcHY5YlMtWndkRHhEX0t0cmVTY0V2NmczUm1YUkNhODB3LVBITC1Ga3Ftb2pzaXc3ZFFfd2dxVzFqcTNITGZRckhwZ0FCa2l3dVNBdm1ua01JWFNuS2ZNZ2Nud0F0WGNVN0NWTVRQLXFuWXlrcDd5RlNhN0VVT09oSXRZMDNRM1JrbGhvdmlkOXZZ?oc=5",
+        "source": "investingLive",
+        "image": "",
+        "published_ts": 1796006000,
+        "published": "30 Nov, 08:33 AM",
+        "bn_summary": "এনভিডিয়ার স্টক প্রায় $১৫০-এর কাছাকাছি ঘোরাফেরা করছে, যা বিনিয়োগকারীদের মধ্যে প্রশ্ন তুলেছে। এনভিডিয়া AI শিল্পের একটি প্রধান কোম্পানি হওয়ায় এর স্টকের গতিবিধি প্রযুক্তি খাতে প্রভাব ফেলে।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
+        "title": "FOREXCOM:XAUUSD Chart Image by Trader_X_Alpha_Official - TradingView",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZm5mSFB6bVFuN1M1eDRleHAycGhkSE4wZG02TE9rUlBUdTdTTEJhVDVkTzdNMktPcnFSNWpSYnFRbUtyOUdMN2FxeWhPbHc?oc=5",
+        "source": "TradingView",
+        "image": "",
+        "published_ts": 1796005695,
+        "published": "30 Nov, 08:28 AM",
+        "bn_summary": "একজন বিশ্লেষক TradingView-এ XAUUSD (সোনার দাম) এর একটি চার্ট শেয়ার করেছেন। সোনার দামের টেকনিক্যাল প্যাটার্ন ট্র্যাক করতে যারা চান তাদের জন্য এটি গুরুত্বপূর্ণ।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
+        "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - Yahoo Finance",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+        "source": "Yahoo Finance",
+        "image": "",
+        "published_ts": 1796003460,
+        "published": "30 Nov, 07:51 AM",
+        "bn_summary": "ডাও, এসঅ্যান্ডপি ৫০০ এবং নাসডাক ফিউচার থ্যাংকসগিভিং র্যালির ধারাবাহিকতা বজায় রাখছে। বিনিয়োগকারীরা এনভিডিয়ার শুনানি এবং জবস রিপোর্টের দিকে নজর রাখছেন, যা বাজারের দিক নির্ধারণ করবে।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
       {
         "title": "OANDA:XAUUSD Chart Image by Trader_Lady_Becky - TradingView",
         "summary": "",
@@ -1511,39 +1543,39 @@
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
         "is_new": false
-      },
-      {
-        "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now. - Yahoo Finance",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaV9fVGc1U0N0T2RTekJOb2pTNm9Hb0JGemdDQ0w2S1JIdExKYmwyMmZ1N2hTYVJQWFk1LTVJTHZCQlJCZWdZUk01Q0ZRVEVmUGpfa3p0endtNlQwc2pfdkVWMmJocjMtUE4zNDBjeEdMUnVlY2FTbHV1NlRuZXR2cUs0Ti1STEMwZHp6TmJRanZiaGZJ?oc=5",
-        "source": "Yahoo Finance",
-        "image": "",
-        "published_ts": 1795919160,
-        "published": "29 Nov, 08:26 AM",
-        "bn_summary": "এসঅ্যান্ডপি ৫০০ সূচক ২০২২ সালের বেয়ার মার্কেটের পর সর্বনিম্ন স্তরে নেমে গেছে। ইতিহাস বলছে, এমন সময়ে বিনিয়োগকারীদের উচিত দীর্ঘমেয়াদে সিদ্ধান্ত নেওয়া, কারণ বাজার পুনরুদ্ধারের সম্ভাবনা থাকে।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1BnbXdsa0tWQmtrd19rdE5fYUtTWVJ2NUpDYWR6UUIxeWZ1Y1I4bFBJZHR3dmZEUC11U2FiXzRSZVJZd0U4cjBXTENDdUhHRFFrT0ZNQi1EZHNYS1NweFRxUEdaNGVYbnNrZlhLS2VKVjdfUjhyUXBOaVZSbURVUmxyM3BRMUtCcjIzR2QxVVhHZ2otVWtiUWdta19OQm1fbDhHSGlhOEplOC02eXd4aGZNY1c?oc=5",
-        "source": "Bloomberg.com",
-        "image": "",
-        "published_ts": 1795914000,
-        "published": "29 Nov, 07:00 AM",
-        "bn_summary": "বিশ্বের সেরা স্টক মার্কেট হওয়া সত্ত্বেও অপশন বাজার সংশয় প্রকাশ করছে। এর অর্থ বিনিয়োগকারীরা সম্ভাব্য অস্থিরতা বা পতনের বিরুদ্ধে হেজিং করছেন, যা বাজারের গতিপথ নিয়ে অনিশ্চয়তা নির্দেশ করে।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
       }
     ],
     "ram_hardware": [
+      {
+        "title": "Micron Earnings Dec. 17: $54.23B Quarter vs NAND Slide - shattered.io",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2ZMbGRYaDNFa2VfOG5DQ0xlNjJTM0pneWZfSDRHZENiUlFSSFF5NUN3OVV0WWFqQ3JPeHQ1NVdmWHFiVTZUM3hLeU8wUnd5MC1UVkhvSEhsTXF1Y2VBRUVqSzJyb1lrMjdCbzdITV9OSGlQUTc3R3BoWWx6NEJ0OG9BVEhna3NtWFZHdQ?oc=5",
+        "source": "shattered.io",
+        "image": "",
+        "published_ts": 1796005200,
+        "published": "30 Nov, 08:20 AM",
+        "bn_summary": "মাইক্রন ১৭ ডিসেম্বর তাদের আর্থিক ফলাফল ঘোষণা করবে, যেখানে $৫৪.২৩ বিলিয়ন কোয়ার্টার আয়ের আশা করা হচ্ছে। NAND ফ্ল্যাশের দাম কমার কারণে এটি মাইক্রনের রাজস্ব এবং মেমোরি বাজারে প্রভাব ফেলতে পারে।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
+      {
+        "title": "SK Hynix targets TSMC 3nm talent for customized HBM expansion - Crypto Briefing",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnpYb21RQzdwUjlYUmJhOGdCMWRJTWJ2NGZKcU9xSVZsR0hwSGY2LXRjVXZ4TVFZekRSU3V0WHVYa2xDMjl6ODFQNzlWb0ZUMHBzYzVXYkg0WFh3MWNSMWRSbXEySW1hUDMtVGltc3czanpXUzFaaklRU095V3pZS3NkUVdHcFRzNl9Jdm94RWh4dHM?oc=5",
+        "source": "Crypto Briefing",
+        "image": "",
+        "published_ts": 1796004431,
+        "published": "30 Nov, 08:07 AM",
+        "bn_summary": "SK Hynix TSMC-র 3nm প্রসেসে দক্ষ ইঞ্জিনিয়ারদের নিয়োগ দিয়ে কাস্টমাইজড HBM (High Bandwidth Memory) তৈরির পরিকল্পনা করছে, যা AI চিপের পারফরম্যান্স বাড়াতে গুরুত্বপূর্ণ। এই পদক্ষেপটি মেমরি সেক্টরে প্রতিযোগিতা বাড়াবে এবং SK Hynix-কে NVIDIA-র মতো কোম্পানির চাহিদা অনুযায়ী বিশেষ HBM সলিউশন দিতে সাহায্য করবে, কারণ 3nm প্রযুক্তি আরও দ্রুত ও শক্তি-সাশ্রয়ী মেমরি তৈরি করতে সক্ষম।",
+        "added_at_ts": 1796009556,
+        "expires_at_ts": 1796095956,
+        "batch_label": "09:32 AM BDT",
+        "batch_edition": 57,
+        "is_new": true
+      },
       {
         "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
         "summary": "Plus, a whopping four terabytes of fast solid-state storage.",
@@ -1557,7 +1589,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Z2RAM: A Layered, Twin Take On Single-Transistor DRAM - Hackaday",
@@ -1572,7 +1604,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030. - Yahoo Finance",
@@ -1587,7 +1619,7 @@
         "expires_at_ts": 1796088696,
         "batch_label": "07:31 AM BDT",
         "batch_edition": 56,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Best Cyber Monday gaming GPU deals 2026",
@@ -1992,51 +2024,6 @@
         "expires_at_ts": 1796015675,
         "batch_label": "11:14 AM BDT",
         "batch_edition": 46,
-        "is_new": false
-      },
-      {
-        "title": "AMD MEXT: Half the DRAM, 95% Speed in 1 Test - shattered.io",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWx4UjFxOVNGdG5xWUZCV21vckZJYS0tT0ZhTHVENE51cXA2Z0pOdkI0aFVkZk9ETi1qWmVLU2dhOHJlQVNsTmFzT012V0hCa2FJZm5ZbE1JMHBBMnhwNUJubnNmWUlJYnV1WDhxNGlBQkVxcWJXUEtNZ3ZSVXl3T1Y2dWFUb196ZGd1cA?oc=5",
-        "source": "shattered.io",
-        "image": "",
-        "published_ts": 1795918509,
-        "published": "29 Nov, 08:15 AM",
-        "bn_summary": "AMD-এর MEXT প্রযুক্তি অর্ধেক DRAM ব্যবহার করেও ৯৫% গতি দিতে পারে বলে একটি পরীক্ষায় দেখা গেছে। এটি মেমরি খরচ ও পাওয়ার কমিয়ে কর্মক্ষমতা বজায় রাখতে সাহায্য করবে, যা হার্ডওয়্যার ডিজাইনে গুরুত্বপূর্ণ।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "Micron Stock at Risk as GF Flags 2027 DRAM Price Cuts and a Death Cross Nears - Benzinga",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ3ZNQTh4bFpwcnNrVndzSHNyRWhMOUdJVmhpR3RDMzR2SThNZjBsbXMxYWhON05zaXZkR2hvYVZaaGlZWlRsd2xWUnNEX015ZWNWV1YydjExdGpLU1IwRXpJUUVJZzlEWFpkYmVoVUxObDl1c3NBNG1PU0E1UHVQTl9La0RoQ0JpS1BhMG03Y2pSeGIzME5qWjcwamNybmJSWEx5dUh0am0wZENvclEyUjNaS1B6ejdRNEx5TmdyNlJ3dTFaNGpJalQ2ZzFCQU0?oc=5",
-        "source": "Benzinga",
-        "image": "",
-        "published_ts": 1795895166,
-        "published": "29 Nov, 01:46 AM",
-        "bn_summary": "GlobalFoundries ইঙ্গিত দিয়েছে যে ২০২৭ সালে DRAM দাম কমতে পারে, যা Micron-এর ভবিষ্যৎ আয়ের ওপর চাপ ফেলতে পারে। এর সাথে একটি 'ডেথ ক্রস' প্যাটার্ন তৈরি হওয়ায় শেয়ারের দরপতনের আশঙ্কা বাড়ছে, যা বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ সংকেত।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3 - Barchart.com",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjg2V0FyeDFGdEFjWE9rZTYzZGQ1anplajliU3pIeUN1WGNyWW43LXpaZ3dud0VnMlJMZXVpVzhEdUdqd3FKcDZVN2w1NjBYSlJ3U2Y2cE5LRlFBbU1UME4tZkUyVUVDMTVDQmpQcERPRERpVnFqNTZzSVhPZzZXMTRXaWNYb0xHbjl6NlkzYmk4Z3VQU1lUVXBYTHdlc25lZWtjYXFoYXpxeU0?oc=5",
-        "source": "Barchart.com",
-        "image": "",
-        "published_ts": 1795890603,
-        "published": "29 Nov, 12:30 AM",
-        "bn_summary": "বেশ কিছু বিলিয়নিয়ার-নেতৃত্বাধীন হেজ ফান্ড তৃতীয় প্রান্তিকে Micron-এর শেয়ার কেনা বাড়িয়েছে, যা প্রতিষ্ঠানটির প্রতি তাদের আস্থা দেখায়। এই ক্রয় প্রবণতা বাজারে ইতিবাচক বার্তা দেয় এবং শেয়ারের দামকে সমর্থন করতে পারে।",
-        "added_at_ts": 1795921955,
-        "expires_at_ts": 1796008355,
-        "batch_label": "09:12 AM BDT",
-        "batch_edition": 45,
         "is_new": false
       }
     ]
