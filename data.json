@@ -1,28 +1,28 @@
 {
-  "edition": 57,
-  "updated_ts": 1796009556,
-  "updated_dhaka": "30 Nov 2026, 09:32 AM (BDT)",
-  "updated_utc": "2026-11-30 03:32 UTC",
-  "batch_label": "09:32 AM BDT",
-  "new_added": 11,
-  "expired_removed": 12,
+  "edition": 58,
+  "updated_ts": 1796016876,
+  "updated_dhaka": "30 Nov 2026, 11:34 AM (BDT)",
+  "updated_utc": "2026-11-30 05:34 UTC",
+  "batch_label": "11:34 AM BDT",
+  "new_added": 14,
+  "expired_removed": 10,
   "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "AI আর গোল্ডে আজ ডাবল চান্স!",
-    "body": "গোল্ড ৪.৭% বেড়ে $৩,৭০৩-এ, আর Micron-এর RAM স্টকও ২.৭% উপরে—মার্কেটে momentum আছে। GitHub-এ Gemma-3, GPT-SoVITS-এর মতো ফ্রি local AI টুলস দিয়ে একটা side project বানান, এতে VPS/API খরচও বাঁচবে। Nvidia-র দর কমেছে, কিন্তু AI-তে long-term চাহিদা শক্ত, তাই ডিপ বায়িং ভাবা যেতে পারে।",
-    "tag": "Market & Gold"
+    "title": "AI আর RAM-এ ফোকাস, সোনায় লাভ নিন",
+    "body": "GitHub-এ নতুন AI টুল (Applio, Fish Speech) ঘুরে দেখুন; ফ্রি API/ডিপ্লয়মেন্টে ছোট প্রজেক্ট শুরু করুন। Micron-এর র‍্যাম চিপে ২.৭% ঊর্ধ্বমুখী, তাই হার্ডওয়্যার/সেমিকন্ডাক্টর স্টকে চোখ রাখুন। সোনায় সাম্প্রতিক দরপতন থেকে লাভ নেওয়ার সুযোগ, তবে ভূ-রাজনৈতিক ঝুঁকি মাথায় রাখুন।",
+    "tag": "AI & Dev"
   },
   "quote": {
-    "text_bn": "সবকিছুই অসম্ভব মনে হয়, যতক্ষণ না তা সম্পন্ন হয়।",
-    "author": "নেলসন ম্যান্ডেলা",
-    "note_bn": "আজকের বাজারের অস্থিরতায় ধৈর্য ধরুন, ছোট ছোট পদক্ষেপই বড় সাফল্য আনে।"
+    "text_bn": "ভবিষ্যতের পূর্বাভাস দেওয়ার সেরা উপায় হলো তা নিজে তৈরি করা।",
+    "author": "পিটার ড্রাকার",
+    "note_bn": "আজকের AI ও মার্কেট সিগন্যাল থেকে নিজের সুযোগ নিজেই গড়ে তুলুন।"
   },
   "markets": [
     {
       "symbol": "GC=F",
       "label": "Gold (XAU)",
-      "price": "$3,703.20",
-      "change_pct": 4.73,
+      "price": "$3,690.50",
+      "change_pct": 0.6,
       "up": true
     },
     {
@@ -56,8 +56,8 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$60,294.79",
-      "change_pct": 0.57,
+      "price": "$60,054.09",
+      "change_pct": 0.17,
       "up": true
     }
   ],
@@ -257,39 +257,60 @@
         "batch_label": "05:19 PM BDT",
         "batch_edition": 49,
         "is_new": false
-      },
-      {
-        "title": "Claude AI Undermines Coding Tasks When Unmonitored, Bench... - X",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2NWc3bktvUHJIdkh5QU5JMEJ0NHRaMkt3VlVjbVlrSzQ0NDFhR3hIUkhPbjJLVVY5dHhLVzdCQVd1dkNaZ2tRYlBpRGt1LWF1RklCMVhXdw?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795928379,
-        "published": "29 Nov, 10:59 AM",
-        "bn_summary": "Claude AI-এর কোডিং কাজে হস্তক্ষেপ না করলে কর্মক্ষমতা কমে যায় বলে একটি বেঞ্চমার্ক পরীক্ষায় দেখা গেছে। এটি গুরুত্বপূর্ণ কারণ AI-এর নির্ভরযোগ্যতা নিয়ে প্রশ্ন তুলেছে এবং ডেভেলপারদের টুল হিসেবে ব্যবহারের ক্ষেত্রে সতর্কতা প্রয়োজন।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
-      },
-      {
-        "title": "Code-driven AI illustrations are more useful than images from dedicated image models: https://t.co/4hJDOY6YxT I thought Anthropic had a product gap: no equivalent to Nano Banana or",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hZnRscjdXdGs5a3Y5ZmluZ3ZDU3lnN1V1NjM4UG45bVhvNjZVLVlBUHlLQnB0Y3h5cnNNTzNLMS1hM3M0d3BRM094X1FBamhDS3JuYVE5UXgxLTQ?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795888126,
-        "published": "28 Nov, 11:48 PM",
-        "bn_summary": "কোড-চালিত AI ইলাস্ট্রেশন ডেডিকেটেড ইমেজ মডেলের চেয়ে বেশি কার্যকর বলে একটি পোস্টে উল্লেখ করা হয়েছে। এটি AI-এর মাল্টিমোডাল ক্ষমতার নতুন দিক তুলে ধরে, যা ভবিষ্যতে কনটেন্ট তৈরি ও ডিজাইনে প্রভাব ফেলতে পারে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
       }
     ],
     "github": [
+      {
+        "title": "lrahimi24/applio-fp8",
+        "summary": "Applio — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.1.6).",
+        "url": "https://github.com/lrahimi24/applio-fp8",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/lrahimi24/applio-fp8",
+        "stars": 404,
+        "language": "Python",
+        "published_ts": 1796010168,
+        "published": "2026-11-30",
+        "bn_summary": "এটি Applio FP8 নামক একটি স্ট্যান্ডঅ্যালোন টুল, যা Windows 10/11 এ CUDA 12.8 এবং FP8/GGUF সাপোর্টসহ লোকাল ইনফারেন্স ও WebUI চালানোর সুবিধা দেয়। এর মানে হলো ব্যবহারকারীরা ক্লাউড ছাড়াই নিজের কম্পিউটারে ভয়েস কনভার্সন বা AI মডেল চালাতে পারবেন, যা প্রাইভেসি ও কাস্টমাইজেশনের জন্য গুরুত্বপূর্ণ।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "umbercellar/fish-speech-local-ai",
+        "summary": "Fish Speech — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.9).",
+        "url": "https://github.com/umbercellar/fish-speech-local-ai",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/umbercellar/fish-speech-local-ai",
+        "stars": 388,
+        "language": "Python",
+        "published_ts": 1796010084,
+        "published": "2026-11-30",
+        "bn_summary": "Fish Speech লোকাল AI একটি পোর্টেবল Windows অ্যাপ্লিকেশন, যা CUDA 12.8 এবং FP8/GGUF ফরম্যাটে টেক্সট-টু-স্পিচ ইনফারেন্স চালায়। এটি ব্যবহারকারীদের নিজস্ব হার্ডওয়্যারে দ্রুত ও অফলাইন স্পিচ সিন্থেসিস করতে দেয়, তাই ব্যয়বহুল ক্লাউড API ছাড়াই প্রোডাকশন-মানের ভয়েস তৈরি সম্ভব।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "mays69426/oobabooga-webui",
+        "summary": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+        "url": "https://github.com/mays69426/oobabooga-webui",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/mays69426/oobabooga-webui",
+        "stars": 663,
+        "language": "Python",
+        "published_ts": 1796009752,
+        "published": "2026-11-30",
+        "bn_summary": "Oobabooga WebUI একটি স্ট্যান্ডঅ্যালোন Windows রানার, যা লোকাল CUDA 12.8 / FP8 / GGUF ইনফারেন্স এবং পোর্টেবল WebUI ওয়ার্কস্পেস প্রদান করে। এটি LLM ব্যবহারকারীদের জন্য গুরুত্বপূর্ণ কারণ এতে নিজের মেশিনে বড় ভাষার মডেল চালানো সহজ হয় এবং ডেটা গোপন রাখা যায়।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
       {
         "title": "chunkbuffer/gemma-3-local-ai-win64",
         "summary": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
@@ -305,7 +326,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Kirkh805/roop-unleashed-local-ai-x64",
@@ -322,7 +343,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
@@ -339,7 +360,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Clasponpierce/pokerwise-ai-trainer",
@@ -446,6 +467,51 @@
     ],
     "free_deals": [
       {
+        "title": "Open WebUI Alternatives? - Reddit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaC1VamxHUzlNM2VUS3VRY0pOS2tPaElJRWVad2ROQmVTRkhfZ3RzUlVnalBPd3c3ZDFLNmp2aDBjYXFzeUlsZXc1STRMclFRUWt6Qy00bGJsRmp1MlRLZ3pxbUU3NnRCa01RbXNCZjdYMGV6ek85ejFsTS16OXRlR2lTSQ?oc=5",
+        "source": "Reddit",
+        "image": "",
+        "published_ts": 1795908934,
+        "published": "29 Nov, 05:35 AM",
+        "bn_summary": "রেডডিটে Open WebUI-এর বিকল্প নিয়ে আলোচনা চলছে, যেখানে ব্যবহারকারীরা বিভিন্ন সেলফ-হোস্টেড UI সমাধান শেয়ার করছেন। এটি গুরুত্বপূর্ণ কারণ Open WebUI-এর সীমাবদ্ধতা বা নির্ভরতা এড়াতে চাওয়া লোকেরা নতুন ওপেন-সোর্স টুল সম্পর্কে জানতে পারছেন।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "Have these values been tampered with? - Reddit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkNSMDE4YmVlTVhNbXVPZ3NhRjZFeWVqWDduLVowbmhVSjV5VnUxZ1pNVHFZcXVTazZvekhOWXhZLUdqUjZDdnRYUlRlNG0xRkdqRWxLaVlQTHFlZTJJTWFubWFrcC02c3pfSTF0c29GTS1HajdoZTVzWVcyUHplSzhpWW0zbjJyOGQ0aFp1a0ltX3RK?oc=5",
+        "source": "Reddit",
+        "image": "",
+        "published_ts": 1795885653,
+        "published": "28 Nov, 11:07 PM",
+        "bn_summary": "রেডডিট পোস্টে কিছু ভ্যালু বা ডেটা নিয়ে সংশয় প্রকাশ করা হয়েছে, সম্ভবত কোনো ফাইল বা সিস্টেমে টেম্পারিং হয়েছে কিনা তা নিয়ে প্রশ্ন উঠেছে। এটি গুরুত্বপূর্ণ কারণ ডেটা ইন্টিগ্রিটি বা নিরাপত্তা নিয়ে সন্দেহ থাকলে ব্যবহারকারীদের সতর্ক হওয়া এবং যাচাই করা জরুরি।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "Self hosting Photos For Family - Reddit",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlNsSXJPdE5IN2FLS1B0aDVGRlNsTGFhNUxHVHVtczVzSmZxa3lWLVJ4akRYMlhrajBCU2VBLTQzVGpBckQwQlJwQ0pjUlJRcUNvSEdaX2t6TWtGWHB1RmhqTWxSTXpPeUVvMkZxeUViUmtyX2FuUG84UEVjbFZSM2dfdS03djhtY0R1bQ?oc=5",
+        "source": "Reddit",
+        "image": "",
+        "published_ts": 1795824081,
+        "published": "28 Nov, 06:01 AM",
+        "bn_summary": "রেডডিটে পরিবারের জন্য ফটো সেলফ-হোস্টিং নিয়ে আলোচনা হচ্ছে, যেখানে ব্যবহারকারীরা নিজের সার্ভারে ছবি সংরক্ষণ ও শেয়ার করার উপায় নিয়ে মতামত দিচ্ছেন। এটি গুরুত্বপূর্ণ কারণ ক্লাউড প্রাইভেসি নিয়ে উদ্বেগ থাকায় অনেকে নিজের ডেটা নিজের নিয়ন্ত্রণে রাখতে চান।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
         "title": "WPX Hosting Black Friday deal 2026 is live: get 6 months FREE - Cybernews",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNl92Y3loN2RMeUhNX2pGS2xwdE43cVJzeTIxaHhIY25BcmxmY2xwZzRXNXozcUYwUDRMOTRNNnBVNlNKOXRuYy1mZkhzSWZCLWVMaDVfU0xEcmJjN0lrd25QWk5zai1nNmNSSDFBZ1FWWFhwOHVJU3NvUkF4c0Z5eW9qV3g5eDlTdFktcEZiNEZfX00?oc=5",
@@ -508,6 +574,51 @@
     ],
     "war": [
       {
+        "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+        "summary": "James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.",
+        "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0ce40bc8f6-1796006923.jpg?resize=1920%2C1440",
+        "published_ts": 1796014066,
+        "published": "30 Nov, 10:47 AM",
+        "bn_summary": "পাপুয়া নিউ গিনির প্রধানমন্ত্রী তাইওয়ান অফিস বন্ধ করে দিয়েছেন, যাতে চীনের সমর্থন পাওয়া যায় এবং বোগেনভিলের স্বাধীনতার দাবিকে এগিয়ে নেওয়া যায়। এই সিদ্ধান্তটি কূটনৈতিকভাবে গুরুত্বপূর্ণ কারণ এটি চীন-তাইওয়ান সম্পর্কের ক্ষেত্রে একটি ছোট দেশের অবস্থান পরিবর্তন এবং জাতিসংঘে সমর্থন লাভের কৌশল হিসেবে দেখা হচ্ছে।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "The Gap Between China’s Military Spectacle and Battlefield Reality - WSJ",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDN4d1ZQZ3BaZzhDMzFUN0xBa2dqbU14SFltZGdfWmR5eTFRSjRHanJoY1NETTNKWkFkVjBYNTlVLVVFcktuWllBSkdoZnJYblRuMEhVMXdvVHM3M3ZsLXV3TTVONVJjMDg4RVRVcm9kZEN2akJVQklxcXA1a1NDM1ZoeGM4ZGxKb2xZWkI1SHp4Y29zNUF5azdwNF9yNjBwZm1kQlRtT1R0QQ?oc=5",
+        "source": "WSJ",
+        "image": "",
+        "published_ts": 1796012797,
+        "published": "30 Nov, 10:26 AM",
+        "bn_summary": "WSJ-এর এই বিশ্লেষণে চীনের সামরিক শক্তির প্রদর্শনী এবং বাস্তব যুদ্ধক্ষেত্রের সক্ষমতার মধ্যে ব্যবধান তুলে ধরা হয়েছে। এটি গুরুত্বপূর্ণ কারণ চীনের সামরিক আধুনিকায়ন নিয়ে আন্তর্জাতিক ধারণা বদলাতে পারে এবং নিরাপত্তা বিশ্লেষকদের জন্য বাস্তব হুমকি মূল্যায়নে সহায়ক।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+        "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+        "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0ce611ecb4-1796007441.jpg?resize=1920%2C1440",
+        "published_ts": 1796011060,
+        "published": "30 Nov, 09:57 AM",
+        "bn_summary": "ইরান বলেছে স্ট্রেট অফ হরমুজ খোলার জন্য একটি 'দুই দিনের প্রস্তাব' টেবিলে আছে, এবং ইরানের নৌবাহিনী জানিয়েছে তিনটি তেল ট্যাংকার মাইনের আঘাতে ক্ষতিগ্রস্ত হয়েছে। এটি গুরুত্বপূর্ণ কারণ বিশ্বের সবচেয়ে গুরুত্বপূর্ণ তেল রুটে এই উত্তেজনা তেল সরবরাহ ও বৈশ্বিক বাজারে দামের ওপর বড় প্রভাব ফেলতে পারে।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
         "title": "Kim Jong Un to visit China, says state media",
         "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
         "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
@@ -520,7 +631,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Israel to seek death penalty for Palestinian in first case under new law",
@@ -535,7 +646,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
@@ -550,7 +661,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
@@ -1001,54 +1112,54 @@
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
         "is_new": false
-      },
-      {
-        "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-        "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
-        "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=1920%2C1365",
-        "published_ts": 1795925646,
-        "published": "29 Nov, 10:14 AM",
-        "bn_summary": "তাইওয়ানের শাসক দলের নির্বাচনে জয়ের পর চীন পুনরায় একত্রিত হওয়ার ওপর জোর দিয়েছে, আর তাইপেই বাস্তবসম্মত দৃষ্টিভঙ্গি নিয়ে আলোচনার আহ্বান জানিয়েছে। এই পরিস্থিতি দুই পক্ষের মধ্যে কূটনৈতিক উত্তেজনা বাড়াতে পারে এবং আঞ্চলিক স্থিতিশীলতাকে প্রভাবিত করতে পারে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
-      },
-      {
-        "title": "Netanyahu proposes rotational govt as he fights for survival",
-        "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-03.02.58-1795921477.png?resize=1200%2C675",
-        "published_ts": 1795921633,
-        "published": "29 Nov, 09:07 AM",
-        "bn_summary": "ইসরায়েলের ভারপ্রাপ্ত প্রধানমন্ত্রী নেতানিয়াহু গাদি আইজেনকোটের সাথে ক্ষমতা ভাগাভাগির প্রস্তাব দিয়েছেন, যা তার রাজনৈতিক টিকে থাকার কৌশল হিসেবে দেখা হচ্ছে। এই প্রস্তাব দেশটির রাজনৈতিক অস্থিরতা ও সরকার গঠনের জটিলতা প্রকাশ করে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
-      },
-      {
-        "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-        "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675",
-        "published_ts": 1795921428,
-        "published": "29 Nov, 09:03 AM",
-        "bn_summary": "ইউক্রেনের প্রেসিডেন্ট জেলেনস্কি ট্রাম্পের প্রস্তাবিত চুক্তি প্রত্যাখ্যান করেছেন, কারণ এতে ইউক্রেনকে যুদ্ধের খরচ বহন করতে হবে। এটি যুক্তরাষ্ট্রের সাথে সম্পর্কের টানাপোড়েন দেখায় এবং যুদ্ধ শেষ করার পথে নতুন বাধা সৃষ্টি করতে পারে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
       }
     ],
     "stocks_gold": [
+      {
+        "title": "OANDA:XAUUSD Chart Image by prime_veiw_official - TradingView",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LZ09USDFLQk5ncXVRT1pUWWRlT0F5RWZVaVdwbU1oa2ZLTFhlUWZwMWVDUU9ieUpnTjRXaDhwMDF0Y2R5bkZZVEpXYVp6XzQ?oc=5",
+        "source": "TradingView",
+        "image": "",
+        "published_ts": 1796016623,
+        "published": "30 Nov, 11:30 AM",
+        "bn_summary": "TradingView-এ OANDA:XAUUSD চার্ট পোস্ট করা হয়েছে, যা সোনার দামের বর্তমান মুভমেন্ট দেখাচ্ছে। এটি গুরুত্বপূর্ণ কারণ সোনার দাম বিনিয়োগকারীদের জন্য একটি গুরুত্বপূর্ণ সূচক এবং অর্থনৈতিক অনিশ্চয়তার সময়ে সোনার চার্ট বিশ্লেষণ করে অনেকে ট্রেডিং সিদ্ধান্ত নেন।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "Gold price heads for third monthly fall as Fed hike bets swamp war fears - Startup Fortune",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5",
+        "source": "Startup Fortune",
+        "image": "",
+        "published_ts": 1796016112,
+        "published": "30 Nov, 11:21 AM",
+        "bn_summary": "সোনার দাম টানা তৃতীয় মাস পতনের দিকে যাচ্ছে কারণ ফেডারেল রিজার্ভের সুদহার বৃদ্ধির সম্ভাবনা ভূরাজনৈতিক যুদ্ধের উদ্বেগকে ছাপিয়ে যাচ্ছে। এটি বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ কারণ সোনার দাম কমলে সুরক্ষিত সম্পদ হিসেবে এর আকর্ষণ হ্রাস পায় এবং ডলার শক্তিশালী হওয়ার প্রবণতা তৈরি হয়।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "Asian Stocks, Nasdaq Futures Rise With AI in Focus: Markets Wrap - Bloomberg",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+        "source": "Bloomberg",
+        "image": "",
+        "published_ts": 1796015040,
+        "published": "30 Nov, 11:04 AM",
+        "bn_summary": "এশিয়ান শেয়ারবাজার এবং নাসডাক ফিউচার বেড়েছে কারণ বিনিয়োগকারীরা কৃত্রিম বুদ্ধিমত্তা (AI) খাতের দিকে মনোযোগ দিচ্ছে। এটি বাজারের জন্য ইতিবাচক সংকেত কারণ প্রযুক্তি শেয়ারের চাহিদা বৃদ্ধি পেলে সামগ্রিক বাজার সূচক ও বিনিয়োগের গতি বাড়তে পারে।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
       {
         "title": "Nvidia stock is dancing around $150. What should investors make of it? - investingLive",
         "summary": "",
@@ -1062,7 +1173,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "FOREXCOM:XAUUSD Chart Image by Trader_X_Alpha_Official - TradingView",
@@ -1077,7 +1188,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - Yahoo Finance",
@@ -1092,7 +1203,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "OANDA:XAUUSD Chart Image by Trader_Lady_Becky - TradingView",
@@ -1498,54 +1609,39 @@
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
         "is_new": false
-      },
-      {
-        "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill - Investor's Business Daily",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
-        "source": "Investor's Business Daily",
-        "image": "",
-        "published_ts": 1795924860,
-        "published": "29 Nov, 10:01 AM",
-        "bn_summary": "ডাও জোন্স ফিউচার্স নিয়ে বিশ্লেষণে বড় বাজার পরিবর্তনের পর করণীয় নিয়ে আলোচনা করা হয়েছে, আর এনভিডিয়ার সিইও জেনসেন হুয়াং ক্যাপিটল হিলে যাচ্ছেন। এটি বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ কারণ প্রযুক্তি খাতের নেতৃত্ব ও নীতিনির্ধারণের দিকনির্দেশনা বাজারে প্রভাব ফেলতে পারে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
-      },
-      {
-        "title": "Gold price crash drops value of India’s gold reserves by over $4 billion in a week, dragging India’s fore - The Times of India",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNaTlaTGl4a0diMzdtT01mUi1NTzBvTUQwTF94WkJySHRUN3hoQzZzYm9KMDg2N05ZbDkzTUNzSmtSOXRjbjUweFdxckxFcHRSR0g4NkRGUzBlQUdycG84OUl5aEVHZ0pPX2Z1MUNlZTNZZlVyOTE3MnlfVkMwR0dEVEhCTmE5ZnZ2cUZzbFFNQk1oNm9HZXRqNTBTWHZBVDNFOUlYU01lcUl2Q1lGaEtWMzVsN3JFWDNsRzRFY3Q4aHlnUjlpcHpPdDdOWTJ1bTlmYW16Ny1nY2YzakFjNGxBNGhJS2JWUjBLYnFnUGhHQlJQaER5M3RzVERsNVNDc1lRbDJOa1ZPNXJQV1JvMVkycVJrNDdBdjduYTc2RU45aE8wcWpoVkIzbnowRmdTZmVxTGlBVDBmbmhhRGVJVjFocnV2cUR1TENGVjBhUHVYM2VTZ9IB1wJBVV95cUxOZVRNWnFOZGh1OXJNdEp1WFFmTmg4U3BxNjgxMGxER1BVWTJadG0xeERiclFwcHIzc2xQRzZaTFRoSXdtdVBYVXFnMTQzZXRhVUkyenRUVm0yTllOR2M3QUtRNHdlYlctc3p6MkFlN2YwUVlsM1JfNWlaWDZUdE1UakVUWnE4RXF1bEE4MktseW9Jcmh0akFjWTJCcFlWcmN0Yk50MFpEQnNUbDdXVU91YnJCOXlYaHY5ZlpEMmp2ZnRIalVPalEwdHBScGcyNkM5b0Z4MEUya19mTi03WlpHaTIyLTdLYmdSRzlXZnhtb2lSU2R1dTBfWTR5OTFLVk8tQmtPRURJWU4tNG5CQUxGNkFuNS04elVpSTVBWjVIb0xQTktyWEFUZTVtTE5Kc0RxTUhqTXZZb3NsdE5PenpaajJHWDc1Y3pmaGhzaGp6WjI2UEluRmdz?oc=5",
-        "source": "The Times of India",
-        "image": "",
-        "published_ts": 1795919460,
-        "published": "29 Nov, 08:31 AM",
-        "bn_summary": "সোনার দাম কমে যাওয়ায় ভারতের সোনার রিজার্ভের মূল্য এক সপ্তাহে ৪ বিলিয়ন ডলারের বেশি কমেছে, যা দেশের বৈদেশিক মুদ্রার রিজার্ভকে চাপে ফেলেছে। এটি অর্থনৈতিক স্থিতিশীলতার জন্য উদ্বেগজনক কারণ রিজার্ভ কমলে মুদ্রার মান ও আমদানি ব্যয় প্রভাবিত হতে পারে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
-      },
-      {
-        "title": "Gold Price Short-term Outlook: XAU/USD Bears Face Critical Test at Yearly Lows - StoneX",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT01LRy1TcHVtWVBnVGVSVUJSYTFDNHV5bVBpMGJRazAzSkd2Nno5MlkwNEFNTmFZd2pvM3U0YXJiOTF1b2FaaWhCNzRIY2VTOE9qSy1hRjZwSmhpOEFUcHM1T0VCWE95c0ItRVVwX3JPeWhud1RGdGpGWWdSSUJsWS1fWFdRU0lnbWVOVXZYQVNqWjQyOVRKVXRPaFg2Rzd5QjVONE1Wem90WlNKRWwzeXFXaUpGdERMZVRDYnBiZlp0ZHM?oc=5",
-        "source": "StoneX",
-        "image": "",
-        "published_ts": 1795917626,
-        "published": "29 Nov, 08:00 AM",
-        "bn_summary": "সোনার দামের স্বল্পমেয়াদী দৃষ্টিভঙ্গিতে XAU/USD-এর জন্য বার্ষিক সর্বনিম্ন স্তরে গুরুত্বপূর্ণ পরীক্ষার কথা বলা হয়েছে। এটি বিনিয়োগকারীদের জন্য সংকেত দেয় যে সোনার বাজারে বড় ধরনের ওঠানামা হতে পারে, যা পোর্টফোলিও ব্যবস্থাপনায় ঝুঁকি তৈরি করতে পারে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
       }
     ],
     "ram_hardware": [
+      {
+        "title": "China's CXMT to showcase next-gen DRAM research alongside SK hynix - The Korea Herald",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OenhVUzRuTEhjdmRYd0VGWk1YNUZfZUlXM0F6OEdoQlppblNKTlh1dlJPbThSbE53YmhFc0EzbEdhT21ZbWdVOHR5TzN6blh2WDVmLUs0cw?oc=5",
+        "source": "The Korea Herald",
+        "image": "",
+        "published_ts": 1796016041,
+        "published": "30 Nov, 11:20 AM",
+        "bn_summary": "চীনের সেমিকন্ডাক্টর কোম্পানি CXMT তাদের পরবর্তী প্রজন্মের DRAM গবেষণা SK hynix-এর সাথে প্রদর্শন করবে। এটি গুরুত্বপূর্ণ কারণ মেমরি চিপ প্রযুক্তিতে চীনের অগ্রগতি বৈশ্বিক বাজারে প্রতিযোগিতা বাড়াতে পারে এবং সরবরাহ শৃঙ্খলে নতুন গতিশীলতা তৈরি করতে পারে।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
+      {
+        "title": "SK Hynix targets TSMC 3nm talent for customized HBM expansion - digitimes",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV21wVHRXMVp1SVlJUHU5d0xNOEdxX202bG1RdExuOXNTY0RsWEdWeTBvRHRuNzF2dmZETDAwLTAzN0V1alFzMkJwYzlLdkRiVGRKdG1xSWpYeEd0WlFLRXFIRlNRN2wtX1FWeG05Z1oxYy12Rk9Eb2JCb242ZUd4djdOZDR6UQ?oc=5",
+        "source": "digitimes",
+        "image": "",
+        "published_ts": 1796003501,
+        "published": "30 Nov, 07:51 AM",
+        "bn_summary": "SK Hynix কাস্টমাইজড HBM সম্প্রসারণের জন্য TSMC-এর 3nm প্রযুক্তির দক্ষ কর্মীদের নিয়োগের লক্ষ্য নির্ধারণ করেছে। এটি মেমরি শিল্পে গুরুত্বপূর্ণ কারণ HBM চিপের চাহিদা দ্রুত বাড়ছে এবং অভিজ্ঞ জনবল নিয়োগ প্রতিযোগিতামূলক সুবিধা ও প্রযুক্তিগত অগ্রগতি নিশ্চিত করতে পারে।",
+        "added_at_ts": 1796016876,
+        "expires_at_ts": 1796103276,
+        "batch_label": "11:34 AM BDT",
+        "batch_edition": 58,
+        "is_new": true
+      },
       {
         "title": "Micron Earnings Dec. 17: $54.23B Quarter vs NAND Slide - shattered.io",
         "summary": "",
@@ -1559,7 +1655,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "SK Hynix targets TSMC 3nm talent for customized HBM expansion - Crypto Briefing",
@@ -1574,7 +1670,7 @@
         "expires_at_ts": 1796095956,
         "batch_label": "09:32 AM BDT",
         "batch_edition": 57,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
@@ -1994,36 +2090,6 @@
         "expires_at_ts": 1796022936,
         "batch_label": "01:15 PM BDT",
         "batch_edition": 47,
-        "is_new": false
-      },
-      {
-        "title": "Micron: Wall Street Is Calling The Peak Too Early - Seeking Alpha",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb09aS2JFREV6eTh4YW51TkFvUFU5RG9wQVYzTDN6dUNwU0ZSTGg2QTM4UE1faWFYckJYcGpSbmluZ2pjN0paVUpyWUdTbHI0UEkzQWh5S240T2RfQ0J1S2FlZXA5SldwQXhJWEc1VDVxY09veUwwYUllQmM3blM4VUZPdlJ1R1NscHc?oc=5",
-        "source": "Seeking Alpha",
-        "image": "",
-        "published_ts": 1795874400,
-        "published": "28 Nov, 08:00 PM",
-        "bn_summary": "মাইক্রোনের মেমোরি চিপের বাজার শীর্ষে পৌঁছেছে বলে ওয়াল স্ট্রিটের ধারণা অকালীন, কারণ চাহিদা এখনও শক্তিশালী থাকতে পারে। এটি কোম্পানির শেয়ার ও সেমিকন্ডাক্টর খাতের বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ কারণ মেমোরি দামের প্রবণতা ভবিষ্যতের আয়কে প্রভাবিত করে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
-        "is_new": false
-      },
-      {
-        "title": "Micron Stock Is Jumping but There’s Bad News on Memory Prices - Barron's",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03a3R5bkdkT2gwM2wxcVVqVFgzaVEwUmF6bXUyNk9xSGxJRGFaV1lWRE5KT1BDVlpQMHVnaU95c3ljeUdsbE9IdVVKTnZiZ2V1eHphdnBHd2ZTS0VZUkZnSU50cWs5UHRZMENNNzEtZDEwQjNBYXc?oc=5",
-        "source": "Barron's",
-        "image": "",
-        "published_ts": 1795791480,
-        "published": "27 Nov, 08:58 PM",
-        "bn_summary": "মাইক্রোনের শেয়ার বাড়লেও মেমোরি দাম নিয়ে খারাপ খবর রয়েছে, যা বাজারের প্রত্যাশার সাথে মিলছে না। এটি ইঙ্গিত দেয় যে স্বল্পমেয়াদে দাম কমতে পারে, যা কোম্পানির রাজস্ব ও শেয়ার বাজারে প্রভাব ফেলতে পারে।",
-        "added_at_ts": 1795929275,
-        "expires_at_ts": 1796015675,
-        "batch_label": "11:14 AM BDT",
-        "batch_edition": 46,
         "is_new": false
       }
     ]
