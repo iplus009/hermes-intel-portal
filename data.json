@@ -1,28 +1,28 @@
 {
-  "edition": 55,
-  "updated_ts": 1795994976,
-  "updated_dhaka": "30 Nov 2026, 05:29 AM (BDT)",
-  "updated_utc": "2026-11-29 23:29 UTC",
-  "batch_label": "05:29 AM BDT",
+  "edition": 56,
+  "updated_ts": 1796002296,
+  "updated_dhaka": "30 Nov 2026, 07:31 AM (BDT)",
+  "updated_utc": "2026-11-30 01:31 UTC",
+  "batch_label": "07:31 AM BDT",
   "new_added": 12,
-  "expired_removed": 13,
+  "expired_removed": 14,
   "curated_by": "dahl (deepseek-ai/DeepSeek-V4-Flash-0731)",
   "advice": {
-    "title": "আজই শিখুন AI আর ফ্রি টুলসে",
-    "body": "সোনার দাম রেকর্ড উচ্চতায়, তাই ঝুঁকি নিয়ে শেয়ারে না গিয়ে সোনায় অংশ নিন। আর AI প্রকল্পে GitHub Codespaces আর free API ব্যবহার করে ছোট অ্যাপ বানান; VPS-এ ডেপ্লয় করুন। RAM চিপের দাম বাড়ছে, তাই এখনই PC আপগ্রেড করুন।",
-    "tag": "AI & Dev"
+    "title": "সোনার র্যালিতে বিনিয়োগ, AI-তে সতর্ক থাকুন",
+    "body": "সোনার দাম ৫% বেড়ে $৩,৭১৮-এ, তাই লাভ বুক করুন। AI কোম্পানিগুলোর নিয়ন্ত্রণ-দখল ও 'এনশিটিফিকেশন' এড়াতে GitHub-এর ওপেন সোর্স টুল ও ফ্রি VPS ব্যবহার করুন। Micron-এর RAM স্টক ৪৭% পড়েছে, তাই হার্ডওয়্যার ডিলের আগে ভালোভাবে গবেষণা করুন।",
+    "tag": "Market & Gold"
   },
   "quote": {
-    "text_bn": "মানুষের চেয়ে বড় কিছু নেই, মানুষের চেয়ে বড় কিছু হয় না।",
-    "author": "কাজী নজরুল ইসলাম",
-    "note_bn": "আজকের AI যুগেও মানুষই সব প্রযুক্তির কেন্দ্রে—তাই নিজের দক্ষতা বাড়ান।"
+    "text_bn": "কল্পনা জ্ঞানের চেয়ে বেশি গুরুত্বপূর্ণ।",
+    "author": "আলবার্ট আইনস্টাইন",
+    "note_bn": "আজকের অস্থির বাজারে নতুন সুযোগ খুঁজতে কল্পনাশক্তিকে কাজে লাগান।"
   },
   "markets": [
     {
       "symbol": "GC=F",
       "label": "Gold (XAU)",
-      "price": "$3,704.40",
-      "change_pct": 4.77,
+      "price": "$3,718.40",
+      "change_pct": 5.16,
       "up": true
     },
     {
@@ -56,13 +56,58 @@
     {
       "symbol": "BTC-USD",
       "label": "Bitcoin",
-      "price": "$59,254.78",
-      "change_pct": -0.11,
+      "price": "$59,951.35",
+      "change_pct": -0.0,
       "up": false
     }
   ],
   "categories": {
     "ai": [
+      {
+        "title": "AI companies are speedrunning enshittification, anticompetitive policy imposition, attempted regulatory capture for de facto cartelization, media payola, bug blowback, and politica",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wbVdUcVJ6SEhLb3pnZTF0N1c4OUw1VXFHaXFXaWU2RFpseUx0NHFBMHA5VUtteHIxTEM4LU96Zkw2NzhkUk52VTlHVElrVm5IRUhsWV8yYkVXMmRGZ01KUUlsdkVGZw?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795977318,
+        "published": "30 Nov, 12:35 AM",
+        "bn_summary": "AI companies gulo ekhon enshittification ar anticompetitive policy impose korar dike jor diye jacche, ar regulatory capture er chesta korche. Eta matter kore karon etar fole monopoly barbe ar user der jonno service quality kharap hote pare.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "There’s lately been a steady stream of speculation on social media about AI labs breaking cryptography. Some are blown up, others flat out wrong. Let's instead step back and think ",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jM0NZQzVPV3BKc1NaQjdJYk11MFlXU2V2OXNjMmNTcDRHbE1zeW1fdHRGbk9kZ0F5YUZTYU0yaGhiUm16WjBveTREeDg0bkRmU2hxbkhaN3VvM3pidG5Z?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795960801,
+        "published": "29 Nov, 08:00 PM",
+        "bn_summary": "Somajik media te AI labs je cryptography break kore feleche emn ekta speculation cholche, kintu kichu claim overhyped. Tobe ei alochona AI er capability niye risk barar ekta signal, tai ete dhyan dewa dorkar.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "Yes, we used AI to blur out one of the family pictures for privacy! But my Dad and I did watch most of the blowout, even though he was tempted to turn off the TV at halftime. - X",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90cWdRZ1VQSzl6ZkI1RW1JRWo4TklEYW5GZ0YwcHpvN0M0RVBWakk0cWhWY0xfQzdwVlNva3ZQcjM3bXA5ZXJ0aHdWTWtDOEUwakZDV1lWaHdreDJGVVE?oc=5",
+        "source": "X",
+        "image": "",
+        "published_ts": 1795957060,
+        "published": "29 Nov, 06:57 PM",
+        "bn_summary": "Ekjon user family er ekta chobi privacy er jonno AI diye blur koreche, kintu baba er sathe baki match ta dekheche. Eta dekhte bojha jay AI kivabe personal media handling e practical bhabe use kora jay.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
       {
         "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
         "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
@@ -76,7 +121,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Jensen Huang scheduled to testify before Congress this week",
@@ -91,7 +136,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Whatever you do with AI, don’t use it to secretly record your dates",
@@ -106,7 +151,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Kim Jaejoong questions AI-generated songs being awarded at music shows in South Korea: “What do you think about AI music taking the top spot on music shows? Am I the only one who j",
@@ -272,39 +317,60 @@
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
         "is_new": false
-      },
-      {
-        "title": "Leopold Aschenbrenner explains where to invest for the next big 3 year AI trade His Q3 investor letter says the market is underestimating the speed AI moves from chatbots to agents",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJTUpjUlotbUZfVjZCQ1BGU0NFLV9PQUVoejk5bG45UDJfYUtxNktSdjRIaEY2b2ZuTUttM1NYRmxQdTFOWlJqVUZpNkFGZjc2SDQ3Zm5zWHZKNnRQbXZsdWYyR0tsZ0E?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795849676,
-        "published": "28 Nov, 01:07 PM",
-        "bn_summary": "Leopold Aschenbrenner তার Q3 ইনভেস্টর লেটারে বলেছেন, বাজার AI ট্রেডের সম্ভাবনাকে এখনও পুরোপুরি মূল্যায়ন করছে না, বিশেষ করে পরবর্তী ৩ বছরের বড় সুযোগগুলোকে। এটি গুরুত্বপূর্ণ কারণ তার বিশ্লেষণ ইঙ্গিত দেয় যে বিনিয়োগকারীরা হয়তো AI-চালিত পরিকাঠামো এবং এনার্জি সেক্টরে বড় রিটার্ন মিস করছে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "Google's AI plans page is hilariously frustrating and an awesome example of how big companies routinely cede their power because of Conway's Law. Rule #1 might be your plan ought t",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EcU9JcXcwUG81a3pzRm9hbzREUkpJMDhSa0JMMGU3dUhrQ21BUXlBV2x1LUpsenhSZURHeXI3NVY5Z3l3b3JUYXFPRkRmWXpqaklsUjh6NGZ2bjFRSXc?oc=5",
-        "source": "X",
-        "image": "",
-        "published_ts": 1795826969,
-        "published": "28 Nov, 06:49 AM",
-        "bn_summary": "Google-এর AI প্ল্যান পেজটি এতটাই বিভ্রান্তিকর যে এটি দেখায় বড় কোম্পানিগুলো কীভাবে জটিলতা ও অস্পষ্টতার কারণে তাদের ক্ষমতা হারায়। এই ঘটনা প্রমাণ করে যে ব্যবহারকারীবান্ধব ডিজাইন না থাকলে প্রযুক্তি জায়ান্টও প্রতিযোগিতায় পিছিয়ে পড়তে পারে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
       }
     ],
     "github": [
+      {
+        "title": "Clasponpierce/pokerwise-ai-trainer",
+        "summary": "AI poker coach that reads your hand histories: why you lose from the small blind, leak reports in bb/100, and drills built from your own hands.",
+        "url": "https://github.com/Clasponpierce/pokerwise-ai-trainer",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/Clasponpierce/pokerwise-ai-trainer",
+        "stars": 233,
+        "language": "Rust",
+        "published_ts": 1795904749,
+        "published": "2026-11-28",
+        "bn_summary": "Pokerwise AI trainer pokar er hand history porhe small blind e keno lose hocche, leak report bb/100 e dekhay, ar nijer hands theke drill toiri kore. Eta pokar players der jonno valuable karon eti specific weakness gulo target kore improve korte help kore.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "gary23w/f-ck_data_brokers",
+        "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/gary23w/f-ck_data_brokers",
+        "stars": 1990,
+        "language": "Python",
+        "published_ts": 1795715587,
+        "published": "2026-11-26",
+        "bn_summary": "f*ck_data_brokers script ta ekta free open-source Python tool, ja data brokers der kache opt-out ar deletion request automatic pathay. Eta user der privacy reclaim korar ekta easy upay, karon manual korte onek somoy lagto.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "es-ine/mcp",
+        "summary": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using na",
+        "url": "https://github.com/es-ine/mcp",
+        "source": "GitHub",
+        "image": "https://opengraph.githubassets.com/1/es-ine/mcp",
+        "stars": 224,
+        "language": "Python",
+        "published_ts": 1795681548,
+        "published": "2026-11-26",
+        "bn_summary": "Eta ekta MCP server ja AI assistant der Spanish National Statistics Institute (INE) er public API te connect kore. Er fole AI official demographic, economic ar social statistics access korte pare, ja data-driven application er jonno khub useful.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
       {
         "title": "vanh83ec-sys/aigc-paper-rewrite",
         "summary": "💥💥💥论文AIGC检测、降AIGC率、降ai率、降低ai检测率、降知网ai、降维普ai、降格子达ai、去ai率、语义降重与论文润色工具站。降知网AI/维普AI/格子达AI，降低知网、维普、格子达平台的AIGC检测率；去ai味儿、免费查ai率。",
@@ -389,57 +455,6 @@
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
         "is_new": false
-      },
-      {
-        "title": "Root0ne/gguf-radar",
-        "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-        "url": "https://github.com/Root0ne/gguf-radar",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/Root0ne/gguf-radar",
-        "stars": 243,
-        "language": "Python",
-        "published_ts": 1795797815,
-        "published": "2026-11-27",
-        "bn_summary": "gguf-radar টুলটি LLM মডেল ফাইলগুলো চালানো ছাড়াই লুকানো ম্যালওয়্যার এবং বিষাক্ত চ্যাট টেমপ্লেট শনাক্ত করে, ফলে ব্যবহারকারীরা নিরাপদে মডেল ব্যবহার করতে পারেন। এটি গুরুত্বপূর্ণ কারণ AI মডেল ডাউনলোডের সময় সিকিউরিটি ঝুঁকি ক্রমশ বাড়ছে এবং এই টুল ক্লিন GGUF ফাইল তৈরি করে সেই ঝুঁকি কমায়।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
-        "summary": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
-        "url": "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/AI-FanGe/A-MicroRobot-that-can-Rollerskate",
-        "stars": 241,
-        "language": "Python",
-        "published_ts": 1795602544,
-        "published": "2026-11-25",
-        "bn_summary": "এই প্রজেক্টটি একটি ছোট ডেস্কটপ রোবট তৈরি করেছে যা LLM-ভিত্তিক ইন্টারঅ্যাকশন এবং রিইনফোর্সমেন্ট লার্নিং দিয়ে প্রশিক্ষণ নিতে পারে, এমনকি ব্যবহারকারীকে মনে রাখতে পারে। এটি গুরুত্বপূর্ণ কারণ ব্যক্তিগত রোবট এখন নিজের মতো করে শিখতে এবং ব্যবহারকারীর আচরণের সাথে খাপ খাওয়াতে সক্ষম হচ্ছে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-        "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-        "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-        "source": "GitHub",
-        "image": "https://opengraph.githubassets.com/1/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-        "stars": 244,
-        "language": "Python",
-        "published_ts": 1795487941,
-        "published": "2026-11-24",
-        "bn_summary": "এই গবেষণায় অর্গানয়েড নিউরাল রেকর্ডিংকে LLM এজেন্টের রিইনফোর্সমেন্ট লার্নিং পলিসি ইনপুট হিসেবে ব্যবহার করা হয়েছে, একটি Godot গেমের মাধ্যমে পরীক্ষা করা হয়েছে। এটি গুরুত্বপূর্ণ কারণ জৈবিক সংকেত দিয়ে AI প্রশিক্ষণের ধারণা ভবিষ্যতে আরও বাস্তবসম্মত এবং অভিযোজনযোগ্য এজেন্ট তৈরি করতে সাহায্য করতে পারে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
       }
     ],
     "free_deals": [
@@ -506,6 +521,51 @@
     ],
     "war": [
       {
+        "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+        "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+        "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0ca27af0f0-1795990139.jpg?resize=1920%2C1440",
+        "published_ts": 1795999675,
+        "published": "30 Nov, 06:47 AM",
+        "bn_summary": "Myanmar e hundreds of nationalist, buddhist monk der netrittye, ICJ er Rohingya genocide ruling er biruddhe protest koreche. Tara ei ruling ke anti-Buddhist hisebe dekhe, ja ethnic tension er ghorotar o parosporik dushmanota ke reflect kore.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+        "summary": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+        "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2025/05/AFP__20250520__47DP4T3__v1__HighRes__IsraelPalestinianConflict-1747733659.jpg?resize=1920%2C1440",
+        "published_ts": 1795996954,
+        "published": "30 Nov, 06:02 AM",
+        "bn_summary": "Israel cabinet US-backed International Stabilization Force er first contingent ke Gaza te entry dewar onumodan diyeche, Hamas ke disarm korar jonno. Eta Gaza er security internationalize korar dike ekta significant step, kintu etar proti Palestine der onneshita thakte pare.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+        "summary": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+        "source": "Al Jazeera",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T204103Z_1952920499_RC2QXOAIAC55_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-PORT-1795996155.jpg?resize=1920%2C1080&quality=80",
+        "published_ts": 1795996800,
+        "published": "30 Nov, 06:00 AM",
+        "bn_summary": "Iran er foreign minister Araghchi boleche US er sathe indirect talks e 'no new development' ache, ar Yemen er Ras Isa te attack hoyeche. Eta bujhay conflict ekhono unresolved, ar Saudi-led coalition ar Houthis er moddhe attack palta palti cholche.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
         "title": "News - Bridging the Distance: JBPHH’s Military and Family Support Center Assists Island Families - DVIDS",
         "summary": "",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLThfYzZFNldaT0ktV1hkc0hBWXp5aEZkX1V5eDUxN2ZxS1c2WXlJWXFqYUt3STZkRkp6QXFpLWFveVRFVm1xampWUm90bEEtYjhSNWxad2RBUUFhMWgtQlJuZjhqZnpUMHE4TjNUVWlyLU5ZbndmeTBwMERGc054N1V3eURjc20xM1c0VlVJc2hCdzRROHMwM3B4Qmlzc1p3bHdpYjROZUdLYy0zMnVOU1o2NkJDdzBmZjVBNQ?oc=5",
@@ -518,7 +578,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
@@ -533,7 +593,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
@@ -548,7 +608,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
@@ -999,51 +1059,6 @@
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
         "is_new": false
-      },
-      {
-        "title": "Can the US regain influence in the Sahel?",
-        "summary": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence.",
-        "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2024/03/AP18113333388430-1710657748.jpg?resize=1920%2C1440",
-        "published_ts": 1795913369,
-        "published": "29 Nov, 06:49 AM",
-        "bn_summary": "সাহেলে মার্কিন প্রভাব পুনরুদ্ধারের চেষ্টা চলছে, কিন্তু সামরিক শাসিত দেশগুলোর সাথে সম্পর্ক গড়তে চ্যালেঞ্জের মুখে পড়েছে ওয়াশিংটন। রাশিয়া ও চীনের ক্রমবর্ধমান উপস্থিতির কারণে এই অঞ্চলে যুক্তরাষ্ট্রের কৌশলগত অবস্থান দুর্বল হয়ে পড়েছে, যা বৈশ্বিক ক্ষমতার ভারসাম্য বদলে দিতে পারে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-        "summary": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b60eb5a1dd-1795907819.jpg?resize=1920%2C1440",
-        "published_ts": 1795910447,
-        "published": "29 Nov, 06:00 AM",
-        "bn_summary": "হরমুজ প্রণালীর কাছে একটি তেল ট্যাংকার নৌমাইন আঘাতের পর আগুন ধরে গেছে, আর ইয়েমেনে যুদ্ধও অব্যাহত রয়েছে। এই ঘটনা মধ্যপ্রাচ্যের জ্বালানি সরবরাহের ঝুঁকি আরও বাড়িয়ে দিয়েছে, যা বৈশ্বিক তেলের দাম এবং নিরাপত্তা পরিস্থিতিতে বড় প্রভাব ফেলতে পারে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-        "summary": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
-        "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-        "source": "Al Jazeera",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/2026-09-26T165210Z_1293240810_RC23RNAUJ2WO_RTRMADP_3_IRAN-CRISIS-IRAQ-1790471965.jpg?resize=1920%2C1440",
-        "published_ts": 1795910267,
-        "published": "29 Nov, 05:57 AM",
-        "bn_summary": "ইরান ইরাককে সতর্ক করেছে যে তারা যেন ট্রাম্পের 'অস্ত্র' হয়ে না ওঠে, বিশেষ করে সীমান্তে তেল পাচারবিরোধী অভিযানের প্রেক্ষাপটে। এই হুঁশিয়ারি দুই দেশের সম্পর্কের টানাপোড়েন এবং আঞ্চলিক উত্তেজনা বাড়িয়ে তুলতে পারে, যার প্রভাব মধ্যপ্রাচ্যের রাজনীতিতে পড়বে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
       }
     ],
     "stocks_gold": [
@@ -1060,7 +1075,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Ed Yardeni: S&P 500 Could Rise 8.5% by End of 2026 and Even More in 2027 - The Motley Fool",
@@ -1075,7 +1090,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "What's behind the recent stock market swings, and what's coming next? - NPR",
@@ -1090,7 +1105,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Dow Jones and Nasdaq 100 Outlook: Top 3 Stock Market News This Week - Benzinga",
@@ -1526,54 +1541,54 @@
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
         "is_new": false
-      },
-      {
-        "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5",
-        "source": "The Motley Fool",
-        "image": "",
-        "published_ts": 1795908837,
-        "published": "29 Nov, 05:33 AM",
-        "bn_summary": "স্টক মার্কেটে ১৫৬ বছরে মাত্র ৬ষ্ঠবারের মতো একটি সতর্ক সংকেত দেখা দিয়েছে, যা ইতিহাস অনুযায়ী সাধারণত বড় পতনের পূর্বাভাস দেয়। বিনিয়োগকারীদের জন্য এটি গুরুত্বপূর্ণ কারণ অতীতের এই সংকেতগুলোর পর বাজারের আচরণ সম্পর্কে স্পষ্ট ধারণা পাওয়া যায়, যা পোর্টফোলিও সাজাতে সাহায্য করতে পারে।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "Gold price forecast: Analyst spots a major bottom after 104-day cycle, sees prices hitting $10,000 by 2030 - Livemint",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQjVlZUphaTlZOWZEUnlkNkI2S0ZKQVB4LVE5NzViZTY1TEpMVjRvRjBkVGxVSVF3TnBLNjF2aG44YXZYTnBzWkp4NzlWOV9jdWxVUklOcWxEQnM0QktPUjdmcWtYdjZMZGVSSW1oeG9pYUpnbi1IVl8wM3JoR3Q0bTlsZ3pzc0pRbUdaR3VVQVBWc0tqOVdyemNnRk9aTFlod0xCTUZIUm83YUtHWUtWcy00TjRVMU05eEMtZ1JyOEowSlZycUVXZG4zYU1laUp0ZFNQNkFwTVV0LVVraFZreXpXWHdudllwQk1JeFdUUVRJcnZNel9UV3J6YTY5aTlM0gGGAkFVX3lxTE1ZMkxmTmNjOE04X0ZWeE0xZGJOeU1qWXh0a1VlYUt3YS1FWHZSc2FWNk5TdWtfOTAzMHZEZndCeGRtQTVVR0M5WXM1bzJsSy0tTWpEdUZnejg2a3l2bUNLaEljVGtTZWZ6SU1tRGU1b1RWNFVSME1vNTg0cXBRLUwxbjBHWml3bGR1NWF1SXdhdUpOX3UwSWstWlNFZFV6MWp3eFloRmt5bkdjQTJMSjVnLUNjX21IZW9YM3phRVZzYjRHd3lBekZoOGtyc2NXZUtuOWpocFAyM2QtT1VONVlhckdMQlB0ZUxsVmV4U0xBeWJjQU1wQmYxT1NIS2Q3cEZULWloVEE?oc=5",
-        "source": "Livemint",
-        "image": "",
-        "published_ts": 1795873813,
-        "published": "28 Nov, 07:50 PM",
-        "bn_summary": "একজন বিশ্লেষক ১০৪ দিনের সাইকেলের ভিত্তিতে সোনার দামে বড় ধরনের নিচের স্তর (bottom) শনাক্ত করেছেন এবং ২০৩০ সালের মধ্যে সোনা ১০,০০০ ডলারে পৌঁছাতে পারে বলে পূর্বাভাস দিয়েছেন। এটি গুরুত্বপূর্ণ কারণ সোনার বিনিয়োগকারীরা যদি এই সাইকেল সঠিক হয়, তাহলে বর্তমান সময়ে কেনার সুযোগ তৈরি হতে পারে এবং দীর্ঘমেয়াদে বড় রিটার্ন সম্ভব।",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "Diagnosing health of stock market means looking beyond tech - Star Tribune",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnBGOUY0LUE1VTkwUXczZW56VmdnSWZtdHdBZGQ0OGJ3X2IzNm8tbUtpME81dF9rVHVIWkxKZmJJUDg2R2o4NmpXRldqTEZ0VHBOM3hia2xCdGl0SFRWQ2dWYUNSbk96YzBHZVBsUjRmelRhbTJxZEtGM3k2RnNITllyUE9WUU1MQnJ0ZkNZSmEyeE9MTlM4UGFPcFRpMWpBbVd5Rkd6TEZ6NWYyV0Z4YmlB?oc=5",
-        "source": "Star Tribune",
-        "image": "",
-        "published_ts": 1795867200,
-        "published": "28 Nov, 06:00 PM",
-        "bn_summary": "Stock market er shastho bujhte hole sudhu tech sector dekha cholbe na, onno sectors o important. Ete investor ra diversification korte parbe ebong tech er upor over-reliance komale risk kome.",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
       }
     ],
     "ram_hardware": [
+      {
+        "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
+        "summary": "Plus, a whopping four terabytes of fast solid-state storage.",
+        "url": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
+        "source": "Tom's Hardware",
+        "image": "https://cdn.mos.cms.futurecdn.net/6MTb8iAj23AEwDxRVd3LV7-1920-80.png",
+        "published_ts": 1796000400,
+        "published": "30 Nov, 07:00 AM",
+        "bn_summary": "Corsair er ekta desktop PC, jate RTX 5090, Ryzen 9 9800X3D, 64 GB RAM ar 4TB SSD ache, $2,100 discount e pawa jacche. Eta high-end gaming ar creator der jonno ekta bhalo deal, karon ei configuration diye heavy workload easily manage kora jabe.",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "Z2RAM: A Layered, Twin Take On Single-Transistor DRAM - Hackaday",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3dqakRBaXJURWRMdlp0NXJlYlQ5OU1mSlo5azdfZF9fU2NKY3JLRmVzUnZ3U3J3OEV0RmRpWUZwT2RXTjl2NzktVFFRTFc5Wkh0SGhoZ0N2NmMxVFdkWGhhbEhJbXZoWGZXRC1XbWpwdHlhU2ItenYwMkZaWU5hRFNQbzFGanZSMnFQQw?oc=5",
+        "source": "Hackaday",
+        "image": "",
+        "published_ts": 1795975200,
+        "published": "30 Nov, 12:00 AM",
+        "bn_summary": "Z2RAM একটি নতুন মেমরি সেল ডিজাইন যা একটি ট্রানজিস্টর দিয়ে DRAM-এর মতো কাজ করতে পারে, ফলে ঘনত্ব ও খরচ কমানোর সম্ভাবনা তৈরি হচ্ছে। এটি প্রচলিত DRAM-এর সীমাবদ্ধতা কাটিয়ে উচ্চতর পারফরম্যান্স এবং কম পাওয়ার ব্যবহারের দিকে নিয়ে যেতে পারে, যা ভবিষ্যতের হার্ডওয়্যারে গুরুত্বপূর্ণ।",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
+      {
+        "title": "Micron Stock Has Fallen About 47% Since June. Here's My Price Target for the End of 2030. - Yahoo Finance",
+        "summary": "",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0x2VkQ0d05NZDUybEdaQ0tGc0hYSGdURVZnYnRwZnZIMG85SXhIcC1rNC01dENZMG45bWRZLWtBdlFHc1ZfeDhrYWZQZE9YbHkxcm5XZDVEX2dtQnNkeTRqVGRwcF9JOE54cVlIMHVwYXNwX05fYURPTlRpT0pMek93aWpFWEM1dFF3OTdZdXFqaG5pZnIxMQ?oc=5",
+        "source": "Yahoo Finance",
+        "image": "",
+        "published_ts": 1795943222,
+        "published": "29 Nov, 03:07 PM",
+        "bn_summary": "Micron-এর শেয়ার জুন থেকে প্রায় ৪৭% কমে গেছে, এবং একজন বিশ্লেষক ২০৩০ সালের শেষ নাগাদ একটি নির্দিষ্ট টার্গেট প্রাইস দিয়েছেন। এটি মেমরি চিপ শিল্পের বর্তমান দুর্বলতা এবং দীর্ঘমেয়াদী সম্ভাবনার ইঙ্গিত দেয়, যা বিনিয়োগকারীদের জন্য গুরুত্বপূর্ণ কারণ Micron সেমিকন্ডাক্টর বাজারের একটি বড় খেলোয়াড়।",
+        "added_at_ts": 1796002296,
+        "expires_at_ts": 1796088696,
+        "batch_label": "07:31 AM BDT",
+        "batch_edition": 56,
+        "is_new": true
+      },
       {
         "title": "Best Cyber Monday gaming GPU deals 2026",
         "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Cyber Monday GPU deals across all sales at all retailers.",
@@ -1587,7 +1602,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Top-spec Corsair RTX 5090 gaming desktop drops by $2,400 and includes free MSI monitor",
@@ -1602,7 +1617,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper? - The Motley Fool",
@@ -1617,7 +1632,7 @@
         "expires_at_ts": 1796081376,
         "batch_label": "05:29 AM BDT",
         "batch_edition": 55,
-        "is_new": true
+        "is_new": false
       },
       {
         "title": "Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99",
@@ -2022,51 +2037,6 @@
         "expires_at_ts": 1796008355,
         "batch_label": "09:12 AM BDT",
         "batch_edition": 45,
-        "is_new": false
-      },
-      {
-        "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter - The Motley Fool",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkRBYkxBb2ZPX1AySzJSQTFNZmxNWTJIRXNnd0NkUVB4N2NSaEtRaXV1RmNiX255dUxmdzF0YWk0c1dNVEpoQ2Y3QUFYQkVDRUZmQVUyX1Ezcm5uOGxtS0FTbmFBMDhyTG9iSUJYdDhCWEVTOWx5WFRtTmhpaTA5di1qbTQ1Y0RMU05icWUxTGhlZTNZaHFKME02TlluaThQZXBBTUJUZUlwcUcwRmhkbWdXMGtEeWM?oc=5",
-        "source": "The Motley Fool",
-        "image": "",
-        "published_ts": 1795912620,
-        "published": "29 Nov, 06:37 AM",
-        "bn_summary": "Micron er December 17 er report tar porer quarter er forecast er theke kom important. Karon future guidance e memory chip demand er dharona thake, ja stock er movement e boro bhumika rakhe.",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "Binance to reinvest dividends on SK hynix, Goldman Sachs and Zoom bStocks - Yahoo Finance",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLVB5OUtSLTBlZjh2NHNWWklOdzQ1UVJpOUZVTndlMWdHRF9md3dKcU5QMXlicUhVRGNMYjVIcE5fUXZhNlQ0WVY1T2pjS2ZpVEE3YW5XanVIQUk4ZnVVWWZIa2FtNFRHVWcxX0JXYzVxZGo4ZkREZ1hDNHJ2WndDeF8xZkNQUUpHSFNlTmdiUnk1dW9YUlJRdXEycnQ2R1RrZEE?oc=5",
-        "source": "Yahoo Finance",
-        "image": "",
-        "published_ts": 1795908082,
-        "published": "29 Nov, 05:21 AM",
-        "bn_summary": "Binance SK hynix, Goldman Sachs ar Zoom er dividend gulo reinvest korbe. Ete bujha jay crypto exchange ta traditional stock market e diversification korche, ja dui sector er jonno e significant.",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
-        "is_new": false
-      },
-      {
-        "title": "DRAM ETF Heads for a Fourth Straight Month of Outflows as Memory Risks Linger - Micron Technology (NASDAQ - Benzinga",
-        "summary": "",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUpuLWV4UXE5V0Y2WXJQMk9DSHEzSkQ4V1lvTkowUHpyOWJ2eDFxdC0xbHZROFJ4R1JpX2QxZGFVUFdEQnBUZmg4cnNucXlyNS05My00MGxDNnNLMkxiQ1N0aTJqY2M0VGcxRkZBREwwUGl1VGc1WEpTYWRScjlJRkR3a0hYWmVZQW1ZbEtyZTMxNzI5LWxFa3dkWlhpU0RYblltRUkyMi1BNmVjUFV5ckdYMlRPX2hlT3JndHhsMA?oc=5",
-        "source": "Benzinga",
-        "image": "",
-        "published_ts": 1795905669,
-        "published": "29 Nov, 04:41 AM",
-        "bn_summary": "DRAM ETF te char mash dhore money outflow hocche, karon memory market e risk ache. Ete investor ra memory chip sector niye shongkito, jar prokriyo Micron er moto company gulor upor probesh felle.",
-        "added_at_ts": 1795914635,
-        "expires_at_ts": 1796001035,
-        "batch_label": "07:10 AM BDT",
-        "batch_edition": 44,
         "is_new": false
       }
     ]
